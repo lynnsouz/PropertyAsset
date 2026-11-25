@@ -41,6 +41,7 @@ input:focus, textarea:focus { outline: 3px solid var(--gold); outline-offset: 1p
 .lang-btn .native { font-size: 1.2rem; font-weight: 600; }
 .lang-btn small { color: var(--muted); }
 .lang-btn .resume { color: var(--accent); font-size: .78rem; font-weight: 600; }
+.lang-btn .reviewed { color: var(--sage); font-size: .78rem; font-weight: 600; }
 
 .step { color: var(--accent); font-weight: 600; font-size: .85rem; letter-spacing: .04em; text-transform: uppercase; margin: 0; }
 .source { position: relative; background: var(--surface-2); border-radius: 14px; padding: .9rem 1rem; }

@@ -129,6 +129,9 @@ DEFAULT_FLAGS = [
     ("app", "%@ a year on %@", "Yield, e.g. “5% a year on $300,000”."),
     ("app", "1 %@ in %@", "Exchange-rate label, e.g. “1 USD in EUR”."),
 ]
+# Languages a native speaker has reviewed: code → date. The form tags them as reviewed.
+REVIEWED = {"pt-BR": "2026-11-25"}
+
 # (code, English name, direction); the native name comes from the website's language file.
 EARLIER = [("pt-BR", "Portuguese (Brazil)", "ltr"), ("es", "Spanish", "ltr"), ("fr", "French", "ltr"),
            ("de", "German", "ltr"), ("it", "Italian", "ltr"), ("sv", "Swedish", "ltr"), ("da", "Danish", "ltr"),
@@ -180,7 +183,7 @@ def main() -> None:
                 current, plural = app_text(catalog, key, code)
                 items.append(item("check", "App", key, current, note, plural, key))
         languages.append({"code": code, "native": native, "name": name, "dir": direction,
-                          "site": f"{SITE}{code.lower()}/", "items": items})
+                          "site": f"{SITE}{code.lower()}/", "reviewed": REVIEWED.get(code), "items": items})
     out = ROOT / "review" / "data.json"
     out.write_text(json.dumps({"repo": REPO, "languages": languages}, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
     print(f"✓ Review data: {sum(len(l['items']) for l in languages)} items in {len(languages)} languages")

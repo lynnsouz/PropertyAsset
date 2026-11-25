@@ -35,7 +35,9 @@ function renderStart() {
     const b = document.createElement("button");
     b.type = "button"; b.className = "lang-btn";
     const done = Object.keys(saved.answers?.[l.code] || {}).length;
-    b.innerHTML = `<span class="native"></span><small></small>${done ? `<span class="resume">${done} of ${l.items.length} answered</span>` : ""}`;
+    const tag = l.reviewed ? `<span class="reviewed">Reviewed</span>`
+      : done ? `<span class="resume">${done} of ${l.items.length} answered</span>` : "";
+    b.innerHTML = `<span class="native"></span><small></small>${tag}`;
     b.querySelector(".native").textContent = l.native;
     b.querySelector(".native").lang = l.code;
     b.querySelector("small").textContent = l.name;
