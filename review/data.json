@@ -2787,7 +2787,7 @@
    "name": "German",
    "dir": "ltr",
    "site": "https://lynnsouz.github.io/PropertyAsset/de/",
-   "reviewed": null,
+   "reviewed": "2026-12-05",
    "items": [
     {
      "id": "eebb95a1a0",
@@ -2895,7 +2895,7 @@
      "where": "App",
      "key": "Admin",
      "english": "Admin",
-     "current": "Admin",
+     "current": "Administrator",
      "note": "",
      "plural": false
     },
@@ -2945,7 +2945,7 @@
      "where": "Website",
      "key": "legal_english_only",
      "english": "",
-     "current": "Dieses Dokument ist vorerst nur auf Englisch verfügbar.",
+     "current": "Dieses Dokument ist momentan nur auf Englisch verfügbar.",
      "note": "Notice shown above the Privacy Policy and Terms, which are in English only.",
      "plural": false
     },
@@ -2955,7 +2955,7 @@
      "where": "App",
      "key": "Deleted %@ of %@ on %@ (%@)",
      "english": "Deleted %@ of %@ on %@ (%@)",
-     "current": "%@ von %@ am %@ gelöscht (%@)",
+     "current": "%@ in Höhe von %@ am %@ gelöscht (%@)",
      "note": "Activity history. The placeholders are, in order: income or expense, the amount, the date, the property.",
      "plural": false
     },
@@ -2975,7 +2975,7 @@
      "where": "App",
      "key": "%@ ba",
      "english": "%@ ba",
-     "current": "%@ Bäder",
+     "current": "%@ Badezimmer",
      "note": "Short bathroom label on property cards; it should stay short.",
      "plural": false
     },
@@ -3025,7 +3025,7 @@
      "where": "App",
      "key": "Rents",
      "english": "Rents",
-     "current": "Mietet",
+     "current": "Mietobjekt",
      "note": "On a tenant's page: what the tenant rents.",
      "plural": false
     },
@@ -3055,7 +3055,7 @@
      "where": "App",
      "key": "In %@ · Out %@",
      "english": "In %@ · Out %@",
-     "current": "Ein %@ · Aus %@",
+     "current": "Einnahmen %@ · Ausgaben %@",
      "note": "Money in and money out for a period.",
      "plural": false
     },
@@ -3075,7 +3075,7 @@
      "where": "App",
      "key": "1 %@ in %@",
      "english": "1 %@ in %@",
-     "current": "1 %@ = %@",
+     "current": "1 %@ in %@",
      "note": "Exchange-rate label, e.g. “1 USD in EUR”.",
      "plural": false
     }

@@ -130,7 +130,7 @@ DEFAULT_FLAGS = [
     ("app", "1 %@ in %@", "Exchange-rate label, e.g. “1 USD in EUR”."),
 ]
 # Languages a native speaker has reviewed: code → date. The form tags them as reviewed.
-REVIEWED = {"pt-BR": "2026-11-25", "ru": "2026-11-25"}
+REVIEWED = {"pt-BR": "2026-11-25", "ru": "2026-11-25", "de": "2026-12-05"}
 
 # (code, English name, direction); the native name comes from the website's language file.
 EARLIER = [("pt-BR", "Portuguese (Brazil)", "ltr"), ("es", "Spanish", "ltr"), ("fr", "French", "ltr"),

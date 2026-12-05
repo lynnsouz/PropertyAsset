@@ -8,12 +8,12 @@
   "footer_privacy": "Datenschutzerklärung",
   "footer_terms": "Nutzungsbedingungen",
   "fine_print": "Apple, iPhone, iPad und Mac sind Marken der Apple Inc.",
-  "meta_description": "Property Asset verwaltet deine Immobilien, Miteigentümer, Einnahmen und Ausgaben in jeder Währung und teilt sie mit den Menschen, mit denen sie dir gehören. Für iPhone, iPad und Mac.",
+  "meta_description": "Property Asset verwaltet deine Immobilien, Miteigentümer, Einnahmen und Ausgaben in jeder Währung und teilt sie mit den Menschen, mit denen du sie gemeinsam besitzt. Für iPhone, iPad und Mac.",
 
   "home_title": "Property Asset: Immobilien, Miteigentümer, Einnahmen und Ausgaben im Blick",
   "app_icon_alt": "App-Symbol von Property Asset",
   "hero_title": "Jede Immobilie, jeder Eigentümer, jeder&nbsp;Cent. An einem&nbsp;Ort.",
-  "hero_lede": "Property Asset hält deine Immobilien, Eigentumsanteile, Mieten, Rechnungen und Dokumente in Ordnung, in jeder Währung, und teilt sie mit den Menschen, mit denen sie dir gehören.",
+  "hero_lede": "Property Asset hält deine Immobilien, Eigentumsanteile, Mieten, Rechnungen und Dokumente in Ordnung, in jeder Währung, und teilt sie mit den Menschen, mit denen du sie gemeinsam besitzt.",
   "app_store_soon": "Bald im App Store",
   "app_store_download": "Im App Store laden",
   "see_what": "Sieh, was sie kann",
@@ -21,7 +21,7 @@
   "shot_dashboard": "Übersicht mit Portfoliowert, Nettoergebnis, Einnahmen und Ausgaben",
 
   "features_title": "Gemacht für alle, die Immobilien gemeinsam besitzen",
-  "features_lede": "Tabellen versagen, sobald es einen zweiten Eigentümer, eine zweite Währung oder eine zweite Einheit gibt. Property Asset wurde für alle drei gebaut.",
+  "features_lede": "Tabellen stoßen an ihre Grenzen, sobald ein zweiter Eigentümer, eine zweite Währung oder eine zweite Einheit dazukommt. Property Asset ist von Anfang an genau dafür gemacht.",
   "f1_title": "Alle Immobilien an einem Ort",
   "f1_text": "Häuser, Wohnungen, Gewerbeflächen und Grundstücke, mit Einheiten, Adressen, Kaufpreis und aktuellem Wert.",
   "f2_title": "Gemeinsames Eigentum, richtig gemacht",
@@ -64,12 +64,12 @@
   "privacy_link": "Datenschutzerklärung lesen",
   "price_label": "Preis",
   "price": "Kostenlos",
-  "price_text": "Property Asset 1.0 ist kostenlos, mit allen Funktionen auf dieser Seite. Falls später kostenpflichtige Angebote kommen, erfährst du es vorher, und was du schon hast, funktioniert weiter.",
+  "price_text": "Property Asset 1.0 ist kostenlos – mit allen Funktionen auf dieser Seite. Sollte es später kostenpflichtige Angebote geben, erfährst du das rechtzeitig. Was du bereits hast, funktioniert weiter.",
 
   "faq_title": "Fragen",
-  "q_devices": "Auf welchen Geräten läuft sie?",
+  "q_devices": "Auf welchen Geräten läuft die App?",
   "a_devices": "iPhone und iPad mit iOS 18.1 oder neuer sowie Macs mit Apple Chip. Deine Daten werden zwischen ihnen synchronisiert.",
-  "q_languages": "Welche Sprachen spricht sie?",
+  "q_languages": "Welche Sprachen sind verfügbar?",
   "a_languages": "Englisch, Portugiesisch (Brasilien), Spanisch, Französisch, Deutsch, Italienisch, Schwedisch, Dänisch, Norwegisch, Finnisch, Arabisch, Chinesisch (vereinfacht), Hindi, Bengalisch, Indonesisch, Japanisch und Russisch. Sie folgt der Sprache deines Geräts, oder du wählst eine in der App.",
   "q_partner": "Können mein Partner oder meine Steuerberaterin die Zahlen sehen?",
   "a_partner": "Ja. Lade sie als Bearbeiter oder Leser in deinen Arbeitsbereich ein. Leser sehen alles, können aber nichts ändern.",
@@ -113,5 +113,5 @@
 
   "legal_privacy_title": "Datenschutzerklärung",
   "legal_terms_title": "Nutzungsbedingungen",
-  "legal_english_only": "Dieses Dokument ist vorerst nur auf Englisch verfügbar."
+  "legal_english_only": "Dieses Dokument ist momentan nur auf Englisch verfügbar."
 }
