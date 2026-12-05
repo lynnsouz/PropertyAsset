@@ -1637,7 +1637,7 @@
    "name": "Russian",
    "dir": "ltr",
    "site": "https://lynnsouz.github.io/PropertyAsset/ru/",
-   "reviewed": null,
+   "reviewed": "2026-11-25",
    "items": [
     {
      "id": "eebb95a1a0",
@@ -1665,7 +1665,7 @@
      "where": "App",
      "key": "Dashboard",
      "english": "Dashboard",
-     "current": "Сводка",
+     "current": "Главная панель",
      "note": "",
      "plural": false
     },
@@ -1675,7 +1675,7 @@
      "where": "App",
      "key": "Workspace",
      "english": "Workspace",
-     "current": "Пространство",
+     "current": "Рабочее пространство",
      "note": "",
      "plural": false
     },
@@ -1765,7 +1765,7 @@
      "where": "App",
      "key": "Viewer",
      "english": "Viewer",
-     "current": "Наблюдатель",
+     "current": "Зритель",
      "note": "",
      "plural": false
     },
@@ -1785,7 +1785,7 @@
      "where": "Website",
      "key": "hero_title",
      "english": "Every property, every owner, every cent. In one place.",
-     "current": "Каждый объект, каждый владелец, каждая копейка. В одном месте.",
+     "current": "Все объекты, все собственники, все финансы. В одном месте.",
      "note": "The website's headline: the same idiom.",
      "plural": false
     },
@@ -1855,7 +1855,7 @@
      "where": "App",
      "key": "%lld bd",
      "english": "%lld bd",
-     "current": "%lld спал.",
+     "current": "Спальни: %lld",
      "note": "Short bedroom label.",
      "plural": false
     },
@@ -1865,7 +1865,7 @@
      "where": "App",
      "key": "%@ ba",
      "english": "%@ ba",
-     "current": "%@ ван.",
+     "current": "Санузлы: %@",
      "note": "Short bathroom label.",
      "plural": false
     },
