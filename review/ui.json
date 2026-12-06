@@ -53,7 +53,13 @@
   "pill_change": "Change",
   "pill_open": "Not answered",
   "restart": "Review another language",
-  "load_failed": "The review couldn't load. Check your connection and reload the page."
+  "load_failed": "The review couldn't load. Check your connection and reload the page.",
+  "send_button": "Send answers",
+  "sending": "Sending…",
+  "sent": "Sent. Thank you for your help!",
+  "send_failed": "Couldn't send. Check your connection and try again, or use one of the options below.",
+  "send_rate_limited": "Too many answers were sent from here recently. Try again in an hour, or use one of the options below.",
+  "other_ways": "Other ways to send"
  },
  "pt-BR": {
   "bar_title": "Revisão da tradução",
@@ -109,7 +115,13 @@
   "pill_change": "Mudança",
   "pill_open": "Sem resposta",
   "restart": "Revisar outro idioma",
-  "load_failed": "Não foi possível carregar a revisão. Verifique sua conexão e recarregue a página."
+  "load_failed": "Não foi possível carregar a revisão. Verifique sua conexão e recarregue a página.",
+  "send_button": "Enviar respostas",
+  "sending": "Enviando…",
+  "sent": "Enviado. Obrigado pela ajuda!",
+  "send_failed": "Não foi possível enviar. Verifique sua conexão e tente de novo, ou use uma das opções abaixo.",
+  "send_rate_limited": "Muitas respostas foram enviadas daqui recentemente. Tente de novo em uma hora, ou use uma das opções abaixo.",
+  "other_ways": "Outras formas de enviar"
  },
  "es": {
   "bar_title": "Revisión de la traducción",
@@ -165,7 +177,13 @@
   "pill_change": "Cambio",
   "pill_open": "Sin responder",
   "restart": "Revisar otro idioma",
-  "load_failed": "No se pudo cargar la revisión. Comprueba tu conexión y recarga la página."
+  "load_failed": "No se pudo cargar la revisión. Comprueba tu conexión y recarga la página.",
+  "send_button": "Enviar respuestas",
+  "sending": "Enviando…",
+  "sent": "Enviado. ¡Gracias por tu ayuda!",
+  "send_failed": "No se pudo enviar. Comprueba tu conexión e inténtalo de nuevo, o usa una de las opciones de abajo.",
+  "send_rate_limited": "Se enviaron demasiadas respuestas desde aquí hace poco. Inténtalo de nuevo en una hora, o usa una de las opciones de abajo.",
+  "other_ways": "Otras formas de enviar"
  },
  "fr": {
   "bar_title": "Relecture de la traduction",
@@ -221,7 +239,13 @@
   "pill_change": "Modification",
   "pill_open": "Sans réponse",
   "restart": "Relire une autre langue",
-  "load_failed": "Impossible de charger la relecture. Vérifiez votre connexion et rechargez la page."
+  "load_failed": "Impossible de charger la relecture. Vérifiez votre connexion et rechargez la page.",
+  "send_button": "Envoyer les réponses",
+  "sending": "Envoi…",
+  "sent": "Envoyé. Merci pour votre aide !",
+  "send_failed": "Envoi impossible. Vérifiez votre connexion et réessayez, ou utilisez une des options ci-dessous.",
+  "send_rate_limited": "Trop de réponses ont été envoyées d'ici récemment. Réessayez dans une heure, ou utilisez une des options ci-dessous.",
+  "other_ways": "Autres façons d'envoyer"
  },
  "de": {
   "bar_title": "Übersetzungsprüfung",
@@ -277,7 +301,13 @@
   "pill_change": "Änderung",
   "pill_open": "Nicht beantwortet",
   "restart": "Andere Sprache prüfen",
-  "load_failed": "Die Prüfung konnte nicht geladen werden. Prüfe deine Verbindung und lade die Seite neu."
+  "load_failed": "Die Prüfung konnte nicht geladen werden. Prüfe deine Verbindung und lade die Seite neu.",
+  "send_button": "Antworten senden",
+  "sending": "Wird gesendet …",
+  "sent": "Gesendet. Danke für deine Hilfe!",
+  "send_failed": "Senden hat nicht geklappt. Prüfe deine Verbindung und versuch es noch einmal, oder nutze eine der Möglichkeiten unten.",
+  "send_rate_limited": "Von hier wurden kürzlich zu viele Antworten gesendet. Versuch es in einer Stunde noch einmal, oder nutze eine der Möglichkeiten unten.",
+  "other_ways": "Andere Wege zum Senden"
  },
  "it": {
   "bar_title": "Revisione della traduzione",
@@ -333,7 +363,13 @@
   "pill_change": "Modifica",
   "pill_open": "Senza risposta",
   "restart": "Controlla un'altra lingua",
-  "load_failed": "Impossibile caricare la revisione. Controlla la connessione e ricarica la pagina."
+  "load_failed": "Impossibile caricare la revisione. Controlla la connessione e ricarica la pagina.",
+  "send_button": "Invia le risposte",
+  "sending": "Invio…",
+  "sent": "Inviato. Grazie per l'aiuto!",
+  "send_failed": "Invio non riuscito. Controlla la connessione e riprova, o usa una delle opzioni qui sotto.",
+  "send_rate_limited": "Da qui sono state inviate troppe risposte di recente. Riprova tra un'ora, o usa una delle opzioni qui sotto.",
+  "other_ways": "Altri modi per inviare"
  },
  "sv": {
   "bar_title": "Granskning av översättning",
@@ -389,7 +425,13 @@
   "pill_change": "Ändring",
   "pill_open": "Inte besvarad",
   "restart": "Granska ett annat språk",
-  "load_failed": "Granskningen kunde inte laddas. Kontrollera anslutningen och ladda om sidan."
+  "load_failed": "Granskningen kunde inte laddas. Kontrollera anslutningen och ladda om sidan.",
+  "send_button": "Skicka svar",
+  "sending": "Skickar …",
+  "sent": "Skickat. Tack för hjälpen!",
+  "send_failed": "Det gick inte att skicka. Kontrollera anslutningen och försök igen, eller använd något av alternativen nedan.",
+  "send_rate_limited": "För många svar har skickats härifrån nyligen. Försök igen om en timme, eller använd något av alternativen nedan.",
+  "other_ways": "Andra sätt att skicka"
  },
  "da": {
   "bar_title": "Gennemgang af oversættelse",
@@ -445,7 +487,13 @@
   "pill_change": "Ændring",
   "pill_open": "Ikke besvaret",
   "restart": "Gennemgå et andet sprog",
-  "load_failed": "Gennemgangen kunne ikke indlæses. Tjek din forbindelse, og genindlæs siden."
+  "load_failed": "Gennemgangen kunne ikke indlæses. Tjek din forbindelse, og genindlæs siden.",
+  "send_button": "Send svar",
+  "sending": "Sender …",
+  "sent": "Sendt. Tak for hjælpen!",
+  "send_failed": "Kunne ikke sende. Tjek din forbindelse, og prøv igen, eller brug en af mulighederne nedenfor.",
+  "send_rate_limited": "Der er sendt for mange svar herfra for nylig. Prøv igen om en time, eller brug en af mulighederne nedenfor.",
+  "other_ways": "Andre måder at sende på"
  },
  "nb": {
   "bar_title": "Gjennomgang av oversettelse",
@@ -501,7 +549,13 @@
   "pill_change": "Endring",
   "pill_open": "Ikke besvart",
   "restart": "Gå gjennom et annet språk",
-  "load_failed": "Gjennomgangen kunne ikke lastes. Sjekk tilkoblingen og last inn siden på nytt."
+  "load_failed": "Gjennomgangen kunne ikke lastes. Sjekk tilkoblingen og last inn siden på nytt.",
+  "send_button": "Send svar",
+  "sending": "Sender …",
+  "sent": "Sendt. Takk for hjelpen!",
+  "send_failed": "Kunne ikke sende. Sjekk tilkoblingen og prøv igjen, eller bruk ett av alternativene nedenfor.",
+  "send_rate_limited": "For mange svar er sendt herfra nylig. Prøv igjen om en time, eller bruk ett av alternativene nedenfor.",
+  "other_ways": "Andre måter å sende på"
  },
  "fi": {
   "bar_title": "Käännöksen tarkistus",
@@ -557,7 +611,13 @@
   "pill_change": "Muutos",
   "pill_open": "Vastaamatta",
   "restart": "Tarkista toinen kieli",
-  "load_failed": "Tarkistusta ei voitu ladata. Tarkista yhteys ja lataa sivu uudelleen."
+  "load_failed": "Tarkistusta ei voitu ladata. Tarkista yhteys ja lataa sivu uudelleen.",
+  "send_button": "Lähetä vastaukset",
+  "sending": "Lähetetään…",
+  "sent": "Lähetetty. Kiitos avustasi!",
+  "send_failed": "Lähetys ei onnistunut. Tarkista yhteys ja yritä uudelleen, tai käytä jotakin alla olevista vaihtoehdoista.",
+  "send_rate_limited": "Täältä on lähetetty äskettäin liian monta vastausta. Yritä uudelleen tunnin kuluttua, tai käytä jotakin alla olevista vaihtoehdoista.",
+  "other_ways": "Muita tapoja lähettää"
  },
  "ar": {
   "bar_title": "مراجعة الترجمة",
@@ -613,7 +673,13 @@
   "pill_change": "تعديل",
   "pill_open": "بلا إجابة",
   "restart": "مراجعة لغة أخرى",
-  "load_failed": "تعذّر تحميل المراجعة. تحقق من اتصالك وأعد تحميل الصفحة."
+  "load_failed": "تعذّر تحميل المراجعة. تحقق من اتصالك وأعد تحميل الصفحة.",
+  "send_button": "إرسال الإجابات",
+  "sending": "جارٍ الإرسال…",
+  "sent": "تم الإرسال. شكرًا لمساعدتك!",
+  "send_failed": "تعذّر الإرسال. تحقق من اتصالك وحاول مرة أخرى، أو استخدم أحد الخيارات أدناه.",
+  "send_rate_limited": "أُرسلت إجابات كثيرة من هنا مؤخرًا. حاول مرة أخرى بعد ساعة، أو استخدم أحد الخيارات أدناه.",
+  "other_ways": "طرق أخرى للإرسال"
  },
  "zh-Hans": {
   "bar_title": "翻译审校",
@@ -669,7 +735,13 @@
   "pill_change": "修改",
   "pill_open": "未回答",
   "restart": "审校另一种语言",
-  "load_failed": "审校页面无法加载。请检查网络连接并刷新页面。"
+  "load_failed": "审校页面无法加载。请检查网络连接并刷新页面。",
+  "send_button": "发送回答",
+  "sending": "正在发送…",
+  "sent": "已发送。谢谢你的帮助！",
+  "send_failed": "发送失败。请检查网络连接后重试，或使用下面的其他方式。",
+  "send_rate_limited": "最近从这里发送的回答太多了。请一小时后再试，或使用下面的其他方式。",
+  "other_ways": "其他发送方式"
  },
  "hi": {
   "bar_title": "अनुवाद समीक्षा",
@@ -725,7 +797,13 @@
   "pill_change": "बदलाव",
   "pill_open": "जवाब नहीं दिया",
   "restart": "दूसरी भाषा जाँचें",
-  "load_failed": "समीक्षा लोड नहीं हो सकी। अपना कनेक्शन जाँचें और पेज फिर से लोड करें।"
+  "load_failed": "समीक्षा लोड नहीं हो सकी। अपना कनेक्शन जाँचें और पेज फिर से लोड करें।",
+  "send_button": "जवाब भेजें",
+  "sending": "भेजा जा रहा है…",
+  "sent": "भेज दिया गया। आपकी मदद के लिए धन्यवाद!",
+  "send_failed": "भेजा नहीं जा सका। अपना कनेक्शन जाँचें और फिर कोशिश करें, या नीचे दिए किसी विकल्प का इस्तेमाल करें।",
+  "send_rate_limited": "हाल में यहाँ से बहुत सारे जवाब भेजे गए। एक घंटे बाद फिर कोशिश करें, या नीचे दिए किसी विकल्प का इस्तेमाल करें।",
+  "other_ways": "भेजने के अन्य तरीके"
  },
  "bn": {
   "bar_title": "অনুবাদ পর্যালোচনা",
@@ -781,7 +859,13 @@
   "pill_change": "পরিবর্তন",
   "pill_open": "উত্তর দেওয়া হয়নি",
   "restart": "অন্য ভাষা পর্যালোচনা করুন",
-  "load_failed": "পর্যালোচনা লোড করা যায়নি। আপনার সংযোগ দেখে পাতাটি আবার লোড করুন।"
+  "load_failed": "পর্যালোচনা লোড করা যায়নি। আপনার সংযোগ দেখে পাতাটি আবার লোড করুন।",
+  "send_button": "উত্তর পাঠান",
+  "sending": "পাঠানো হচ্ছে…",
+  "sent": "পাঠানো হয়েছে। আপনার সাহায্যের জন্য ধন্যবাদ!",
+  "send_failed": "পাঠানো যায়নি। আপনার সংযোগ দেখে আবার চেষ্টা করুন, বা নিচের কোনো বিকল্প ব্যবহার করুন।",
+  "send_rate_limited": "সম্প্রতি এখান থেকে অনেক উত্তর পাঠানো হয়েছে। এক ঘণ্টা পরে আবার চেষ্টা করুন, বা নিচের কোনো বিকল্প ব্যবহার করুন।",
+  "other_ways": "পাঠানোর অন্যান্য উপায়"
  },
  "id": {
   "bar_title": "Tinjauan terjemahan",
@@ -837,7 +921,13 @@
   "pill_change": "Perubahan",
   "pill_open": "Belum dijawab",
   "restart": "Tinjau bahasa lain",
-  "load_failed": "Tinjauan tidak bisa dimuat. Periksa koneksi Anda dan muat ulang halaman."
+  "load_failed": "Tinjauan tidak bisa dimuat. Periksa koneksi Anda dan muat ulang halaman.",
+  "send_button": "Kirim jawaban",
+  "sending": "Mengirim…",
+  "sent": "Terkirim. Terima kasih atas bantuan Anda!",
+  "send_failed": "Tidak bisa mengirim. Periksa koneksi Anda dan coba lagi, atau gunakan salah satu opsi di bawah.",
+  "send_rate_limited": "Terlalu banyak jawaban dikirim dari sini baru-baru ini. Coba lagi dalam satu jam, atau gunakan salah satu opsi di bawah.",
+  "other_ways": "Cara lain untuk mengirim"
  },
  "ja": {
   "bar_title": "翻訳レビュー",
@@ -893,7 +983,13 @@
   "pill_change": "修正",
   "pill_open": "未回答",
   "restart": "別の言語を確認",
-  "load_failed": "レビューを読み込めませんでした。接続を確認して、ページを再読み込みしてください。"
+  "load_failed": "レビューを読み込めませんでした。接続を確認して、ページを再読み込みしてください。",
+  "send_button": "回答を送信",
+  "sending": "送信中…",
+  "sent": "送信しました。ご協力ありがとうございます！",
+  "send_failed": "送信できませんでした。接続を確認してもう一度お試しいただくか、下のいずれかの方法をご利用ください。",
+  "send_rate_limited": "最近ここから送信された回答が多すぎます。1 時間後にもう一度お試しいただくか、下のいずれかの方法をご利用ください。",
+  "other_ways": "その他の送信方法"
  },
  "ru": {
   "bar_title": "Проверка перевода",
@@ -949,7 +1045,13 @@
   "pill_change": "Правка",
   "pill_open": "Без ответа",
   "restart": "Проверить другой язык",
-  "load_failed": "Не удалось загрузить проверку. Проверьте подключение и перезагрузите страницу."
+  "load_failed": "Не удалось загрузить проверку. Проверьте подключение и перезагрузите страницу.",
+  "send_button": "Отправить ответы",
+  "sending": "Отправка…",
+  "sent": "Отправлено. Спасибо за помощь!",
+  "send_failed": "Не удалось отправить. Проверьте подключение и попробуйте ещё раз или воспользуйтесь одним из способов ниже.",
+  "send_rate_limited": "Отсюда недавно отправили слишком много ответов. Попробуйте через час или воспользуйтесь одним из способов ниже.",
+  "other_ways": "Другие способы отправки"
  },
  "nl": {
   "bar_title": "Vertaling nakijken",
@@ -1005,7 +1107,13 @@
   "pill_change": "Wijziging",
   "pill_open": "Niet beantwoord",
   "restart": "Een andere taal nakijken",
-  "load_failed": "Het nakijken kon niet worden geladen. Controleer je verbinding en laad de pagina opnieuw."
+  "load_failed": "Het nakijken kon niet worden geladen. Controleer je verbinding en laad de pagina opnieuw.",
+  "send_button": "Antwoorden versturen",
+  "sending": "Versturen…",
+  "sent": "Verstuurd. Bedankt voor je hulp!",
+  "send_failed": "Versturen lukte niet. Controleer je verbinding en probeer het opnieuw, of gebruik een van de opties hieronder.",
+  "send_rate_limited": "Er zijn hier onlangs te veel antwoorden verstuurd. Probeer het over een uur opnieuw, of gebruik een van de opties hieronder.",
+  "other_ways": "Andere manieren om te versturen"
  },
  "pl": {
   "bar_title": "Sprawdzanie tłumaczenia",
@@ -1061,7 +1169,13 @@
   "pill_change": "Zmiana",
   "pill_open": "Bez odpowiedzi",
   "restart": "Sprawdź inny język",
-  "load_failed": "Nie udało się wczytać sprawdzania. Sprawdź połączenie i odśwież stronę."
+  "load_failed": "Nie udało się wczytać sprawdzania. Sprawdź połączenie i odśwież stronę.",
+  "send_button": "Wyślij odpowiedzi",
+  "sending": "Wysyłanie…",
+  "sent": "Wysłano. Dziękujemy za pomoc!",
+  "send_failed": "Nie udało się wysłać. Sprawdź połączenie i spróbuj ponownie albo użyj jednej z opcji poniżej.",
+  "send_rate_limited": "Stąd wysłano ostatnio zbyt wiele odpowiedzi. Spróbuj ponownie za godzinę albo użyj jednej z opcji poniżej.",
+  "other_ways": "Inne sposoby wysłania"
  },
  "ko": {
   "bar_title": "번역 검토",
@@ -1117,7 +1231,13 @@
   "pill_change": "수정",
   "pill_open": "답하지 않음",
   "restart": "다른 언어 검토",
-  "load_failed": "검토 페이지를 불러오지 못했습니다. 연결을 확인하고 페이지를 새로 고치세요."
+  "load_failed": "검토 페이지를 불러오지 못했습니다. 연결을 확인하고 페이지를 새로 고치세요.",
+  "send_button": "답변 보내기",
+  "sending": "보내는 중…",
+  "sent": "보냈습니다. 도와주셔서 감사합니다!",
+  "send_failed": "보내지 못했습니다. 연결을 확인하고 다시 시도하거나 아래 방법 중 하나를 이용하세요.",
+  "send_rate_limited": "최근 이곳에서 너무 많은 답변이 전송되었습니다. 1시간 후에 다시 시도하거나 아래 방법 중 하나를 이용하세요.",
+  "other_ways": "다른 전송 방법"
  },
  "tr": {
   "bar_title": "Çeviri incelemesi",
@@ -1173,7 +1293,13 @@
   "pill_change": "Değişiklik",
   "pill_open": "Yanıtlanmadı",
   "restart": "Başka bir dili incele",
-  "load_failed": "İnceleme yüklenemedi. Bağlantınızı kontrol edip sayfayı yeniden yükleyin."
+  "load_failed": "İnceleme yüklenemedi. Bağlantınızı kontrol edip sayfayı yeniden yükleyin.",
+  "send_button": "Yanıtları gönder",
+  "sending": "Gönderiliyor…",
+  "sent": "Gönderildi. Yardımınız için teşekkürler!",
+  "send_failed": "Gönderilemedi. Bağlantınızı kontrol edip yeniden deneyin veya aşağıdaki seçeneklerden birini kullanın.",
+  "send_rate_limited": "Yakın zamanda buradan çok fazla yanıt gönderildi. Bir saat sonra yeniden deneyin veya aşağıdaki seçeneklerden birini kullanın.",
+  "other_ways": "Diğer gönderme yolları"
  },
  "mr": {
   "bar_title": "अनुवाद पुनरावलोकन",
@@ -1229,7 +1355,13 @@
   "pill_change": "बदल",
   "pill_open": "उत्तर दिले नाही",
   "restart": "दुसरी भाषा तपासा",
-  "load_failed": "पुनरावलोकन लोड झाले नाही. तुमचे कनेक्शन तपासा आणि पान पुन्हा लोड करा."
+  "load_failed": "पुनरावलोकन लोड झाले नाही. तुमचे कनेक्शन तपासा आणि पान पुन्हा लोड करा.",
+  "send_button": "उत्तरे पाठवा",
+  "sending": "पाठवत आहे…",
+  "sent": "पाठवले. तुमच्या मदतीबद्दल धन्यवाद!",
+  "send_failed": "पाठवता आले नाही. तुमचे कनेक्शन तपासा आणि पुन्हा प्रयत्न करा, किंवा खालीलपैकी एखादा पर्याय वापरा.",
+  "send_rate_limited": "अलीकडे इथून खूप उत्तरे पाठवली गेली. एका तासाने पुन्हा प्रयत्न करा, किंवा खालीलपैकी एखादा पर्याय वापरा.",
+  "other_ways": "पाठवण्याचे इतर मार्ग"
  },
  "gu": {
   "bar_title": "અનુવાદ સમીક્ષા",
@@ -1285,7 +1417,13 @@
   "pill_change": "ફેરફાર",
   "pill_open": "જવાબ આપ્યો નથી",
   "restart": "બીજી ભાષા તપાસો",
-  "load_failed": "સમીક્ષા લોડ થઈ શકી નહીં. તમારું કનેક્શન તપાસો અને પાનું ફરી લોડ કરો."
+  "load_failed": "સમીક્ષા લોડ થઈ શકી નહીં. તમારું કનેક્શન તપાસો અને પાનું ફરી લોડ કરો.",
+  "send_button": "જવાબો મોકલો",
+  "sending": "મોકલી રહ્યા છીએ…",
+  "sent": "મોકલાઈ ગયું. તમારી મદદ બદલ આભાર!",
+  "send_failed": "મોકલી શકાયું નહીં. તમારું કનેક્શન તપાસો અને ફરી પ્રયાસ કરો, અથવા નીચેનો કોઈ વિકલ્પ વાપરો.",
+  "send_rate_limited": "તાજેતરમાં અહીંથી ઘણા જવાબો મોકલાયા છે. એક કલાક પછી ફરી પ્રયાસ કરો, અથવા નીચેનો કોઈ વિકલ્પ વાપરો.",
+  "other_ways": "મોકલવાની અન્ય રીતો"
  },
  "yue-Hant": {
   "bar_title": "翻譯審閱",
@@ -1341,6 +1479,12 @@
   "pill_change": "修改",
   "pill_open": "未答",
   "restart": "審閱另一種語言",
-  "load_failed": "載入唔到審閱頁面。請檢查網絡連線，然後重新載入。"
+  "load_failed": "載入唔到審閱頁面。請檢查網絡連線，然後重新載入。",
+  "send_button": "傳送答案",
+  "sending": "傳送緊…",
+  "sent": "已經傳送。多謝你幫手！",
+  "send_failed": "傳送唔到。請檢查網絡連線再試，或者用下面其中一個方法。",
+  "send_rate_limited": "最近由呢度傳送咗太多答案。請一個鐘頭之後再試，或者用下面其中一個方法。",
+  "other_ways": "其他傳送方法"
  }
 }

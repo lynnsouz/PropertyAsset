@@ -44,7 +44,9 @@ verification codes inside the app (the app's `PA_ASSOCIATED_DOMAINS_ENABLED`). E
 
 **Translation review.** Send native speakers <https://propertyasset.space/review/>. They
 check the key terms and flagged strings of their language one at a time (from `review/data.json`, which
-`scripts/review-data.py` writes from the app's catalogs; `scripts/sync.sh` runs it), then open a
-pre-filled GitHub issue in this repository or copy their answers to send by email. The form's own texts
+`scripts/review-data.py` writes from the app's catalogs; `scripts/sync.sh` runs it), then press
+**Send answers**, which emails the report to support@propertyasset.space (the backend's
+`submit_translation_review`, which also keeps a copy). They can still open a pre-filled GitHub issue in this
+repository or copy their answers instead. The form's own texts
 are in `review/ui.json`, in every app language; it opens in the reviewer's browser language and has a
 language picker in its header. The answers it sends stay in English.

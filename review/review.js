@@ -6,6 +6,10 @@ const STORE = "pa-translation-review-v1";
 const SPEC = /%(?:\d+\$)?(lld|ld|d|@|f)/g;
 // A GitHub "new issue" link longer than this may be cut off; past it, the issue asks for the copied answers instead.
 const MAX_URL = 7500;
+// "Send answers" calls the backend's submit_translation_review, which emails the report to support@.
+// The key is the public anon key the app also ships with; the function fixes the recipient and limits sending.
+const API = "https://wonnaaxvfpsdnjzplmnt.supabase.co/rest/v1/rpc/submit_translation_review";
+const API_KEY = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Indvbm5hYXh2ZnBzZG5qenBsbW50Iiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTUwNzIxMTcsImV4cCI6MjExMDY0ODExN30.gHcrq9L5OH19_ELz3hmG7SmFe1n3JKrZ9Q5j61nqjA4";
 
 let data = null;
 let ui = null;            // the page's texts: { [lang]: { key: text } } (ui.json)
@@ -263,6 +267,7 @@ function renderSend() {
     : full;
   $("send-github").dataset.copyFirst = String(tooLong);
   $("send-status").textContent = "";
+  showSent(saved.sent?.[lang.code] === text);
 
   const all = answers();
   $("review-list").replaceChildren(...lang.items.map((item, i) => {
@@ -298,6 +303,35 @@ async function copyAnswers(message) {
   }
 }
 
+function showSent(sent, message = "") {
+  $("send-email").disabled = sent;
+  $("send-email").textContent = t("send_button");
+  $("send-email-status").textContent = sent ? t("sent") : message;
+}
+
+async function sendEmail() {
+  const text = $("answers-text").value;
+  $("send-email").disabled = true;
+  $("send-email").textContent = t("sending");
+  $("send-email-status").textContent = "";
+  try {
+    const response = await fetch(API, {
+      method: "POST",
+      headers: { "Content-Type": "application/json", apikey: API_KEY, Authorization: `Bearer ${API_KEY}` },
+      body: JSON.stringify({ language: lang.code, reviewer: saved.reviewer || null, report: text }),
+    });
+    if (response.ok) {
+      (saved.sent ??= {})[lang.code] = text; persist();
+      showSent(true);
+      return;
+    }
+    const error = await response.json().catch(() => ({}));
+    showSent(false, t(error.hint === "rate_limited" ? "send_rate_limited" : "send_failed"));
+  } catch {
+    showSent(false, t("send_failed"));
+  }
+}
+
 // MARK: Wiring
 
 function wire() {
@@ -308,6 +342,7 @@ function wire() {
   $("reviewer").addEventListener("change", () => { saved.reviewer = $("reviewer").value.trim(); persist(); });
   $("other-back").addEventListener("click", () => { saveOther(); index = lang.items.length - 1; renderItem(); });
   $("other-next").addEventListener("click", renderSend);
+  $("send-email").addEventListener("click", sendEmail);
   $("send-copy").addEventListener("click", () => copyAnswers(t("copied")));
   $("send-github").addEventListener("click", (event) => {
     if ($("send-github").dataset.copyFirst === "true") {
