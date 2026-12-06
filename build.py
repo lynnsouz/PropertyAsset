@@ -289,7 +289,23 @@ def main() -> None:
     (OUT / "sitemap.xml").write_text(
         f'<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">{urls}</urlset>\n')
     (OUT / "robots.txt").write_text(f"User-agent: *\nAllow: /\nSitemap: {config['base_url']}sitemap.xml\n")
+    write_app_site_association(config)
     print(f"Built {OUT.name}/: {len(written) + 1} pages in {len(LANGUAGES)} languages (base {base})")
+
+
+def write_app_site_association(config: dict) -> None:
+    """Links the app to this domain so iOS offers its passwords and Passwords verification codes in the app
+    (Associated Domains, `webcredentials:`). Only when site.json's `apple_app_ids` is set ("<Team ID>.<bundle ID>"),
+    and only useful at a domain's root: iOS reads https://<domain>/.well-known/apple-app-site-association."""
+    apps = config.get("apple_app_ids") or []
+    if not apps:
+        return
+    if config["base_path"] != "/":
+        print(f"warning: apple_app_ids is set, but base_path is {config['base_path']}; "
+              "iOS only reads the file at the domain's root")
+    target = OUT / ".well-known" / "apple-app-site-association"
+    target.parent.mkdir(parents=True, exist_ok=True)
+    target.write_text(json.dumps({"webcredentials": {"apps": apps}}, indent=2) + "\n")
 
 
 if __name__ == "__main__":

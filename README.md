@@ -37,6 +37,11 @@ same text, and each language's pages show the app in that language.
 **At launch.** Set `support_email` and `app_store_url` in `site.json`; the support page and the
 download button pick them up.
 
+**App association.** With the site on its own domain (`base_url`/`base_path` at the root), set
+`apple_app_ids` in `site.json` to `["<Team ID>.com.propertyasset.app"]`: the build then publishes
+`/.well-known/apple-app-site-association`, so iOS offers the app's passwords and Apple Passwords
+verification codes inside the app (the app's `PA_ASSOCIATED_DOMAINS_ENABLED`). Empty, nothing is published.
+
 **Translation review.** Send native speakers <https://lynnsouz.github.io/PropertyAsset/review/>. They
 check the key terms and flagged strings of their language one at a time (from `review/data.json`, which
 `scripts/review-data.py` writes from the app's catalogs; `scripts/sync.sh` runs it), then open a
