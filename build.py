@@ -17,6 +17,7 @@ in the page's language. {{ipad:…}} and
 {{mac:…}} take the same arguments for a landscape iPad capture, in an iPad frame or a Mac window.
 """
 import datetime
+import hashlib
 import html
 import json
 import pathlib
@@ -250,8 +251,21 @@ def main() -> None:
     if OUT.exists():
         shutil.rmtree(OUT)
     shutil.copytree(ROOT / "assets", OUT / "assets")
-    # The translation review form (unlisted, noindex): a static page served as is.
+    # The translation review form (unlisted, noindex): a static page served as is, except that its
+    # files are stamped with a hash of their contents, so a browser never mixes an old cached script
+    # or text file with a new page.
     shutil.copytree(ROOT / "review", OUT / "review")
+    review = OUT / "review"
+    stamp = hashlib.sha1(b"".join((review / n).read_bytes()
+                                  for n in ("review.js", "review.css", "ui.json", "data.json"))).hexdigest()[:10]
+    page = (review / "index.html").read_text(encoding="utf-8")
+    for name in ("review.js", "review.css"):
+        page = page.replace(f'"{name}"', f'"{name}?v={stamp}"')
+    (review / "index.html").write_text(page, encoding="utf-8")
+    script = (review / "review.js").read_text(encoding="utf-8")
+    for name in ("data.json", "ui.json"):
+        script = script.replace(f'getJSON("{name}")', f'getJSON("{name}?v={stamp}")')
+    (review / "review.js").write_text(script, encoding="utf-8")
     written = []
     for lang in LANGUAGES:
         t, home = strings[lang], base + folder(lang)
