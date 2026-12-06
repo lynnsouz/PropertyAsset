@@ -9,9 +9,9 @@
 | **Operator** | [REGISTERED COMPANY NAME], [COUNTRY OF INCORPORATION] |
 | **Registered address** | [REGISTERED BUSINESS ADDRESS] |
 | **Company number** | [REGISTRATION NUMBER] |
-| **Website** | [OFFICIAL WEBSITE] |
-| **Legal contact** | [LEGAL CONTACT EMAIL] |
-| **Support** | [SUPPORT EMAIL] |
+| **Website** | https://propertyasset.space |
+| **Legal contact** | contact@propertyasset.space |
+| **Support** | support@propertyasset.space |
 
 > **Draft notice.** This is a working draft prepared before the operating company is incorporated. Every item in square brackets must be completed, and the whole document should be reviewed by qualified legal counsel in each market where Property Asset will be offered, before it is published or presented to users as a binding agreement. A checklist of open items is at the end of this document.
 
@@ -37,7 +37,7 @@ This summary is for convenience only. The full Terms below are what apply.
 
 1.2. The Service is operated by **[REGISTERED COMPANY NAME]**, a company incorporated in **[COUNTRY]** with its registered address at **[REGISTERED BUSINESS ADDRESS]** ("**Property Asset**", "**we**", "**us**", "**our**").
 
-1.3. By creating an account, or by accessing or using the Service, you agree to these Terms and to our Privacy Policy ([PRIVACY POLICY URL]). If you do not agree, do not use the Service.
+1.3. By creating an account, or by accessing or using the Service, you agree to these Terms and to our Privacy Policy (https://propertyasset.space/privacy.html). If you do not agree, do not use the Service.
 
 1.4. If you use the Service on behalf of a company, partnership or other organisation, you confirm that you are authorised to accept these Terms on its behalf. In that case, "you" also refers to that organisation.
 
@@ -67,7 +67,7 @@ This summary is for convenience only. The full Terms below are what apply.
 
 4.2. You are responsible for keeping your sign-in methods secure, including access to the email account or device you use to sign in. You are responsible for activity carried out through your Account, unless that activity results from our failure to meet our legal obligations.
 
-4.3. Tell us promptly at [SUPPORT EMAIL] if you believe your Account has been accessed without your permission.
+4.3. Tell us promptly at support@propertyasset.space if you believe your Account has been accessed without your permission.
 
 4.4. You must not:
 
@@ -246,7 +246,7 @@ You agree to use the Service lawfully and responsibly. You must not:
 
 ## 14. Privacy and data protection
 
-14.1. We process personal data as described in our Privacy Policy ([PRIVACY POLICY URL]), which explains what we collect, why, how long we keep it, who our service providers are, and your rights and how to exercise them.
+14.1. We process personal data as described in our Privacy Policy (https://propertyasset.space/privacy.html), which explains what we collect, why, how long we keep it, who our service providers are, and your rights and how to exercise them.
 
 14.2. Workspaces often contain personal data about other people, such as co-owners, tenants and contractors. When you enter or share such data, you are responsible for having an appropriate legal basis to do so and for respecting those people's rights.
 
@@ -274,7 +274,7 @@ You agree to use the Service lawfully and responsibly. You must not:
 
 ## 17. Ending your use, suspension and termination
 
-17.1. **By you.** You may stop using the Service at any time and delete your Account in the Application's settings or by contacting [SUPPORT EMAIL]. Cancel any App Store Subscription separately through Apple.
+17.1. **By you.** You may stop using the Service at any time and delete your Account in the Application's settings or by contacting support@propertyasset.space. Cancel any App Store Subscription separately through Apple.
 
 17.2. **What happens to Workspaces when you delete your Account:**
 
@@ -349,7 +349,7 @@ You agree to use the Service lawfully and responsibly. You must not:
 
 22.1. These Terms are governed by the laws of **[COUNTRY / STATE]**.
 
-22.2. If you have a complaint, please contact us first at [SUPPORT EMAIL]. We will try to resolve it within **[30] days**.
+22.2. If you have a complaint, please contact us first at support@propertyasset.space. We will try to resolve it within **[30] days**.
 
 22.3. If a dispute cannot be resolved informally, the courts of **[JURISDICTION AND VENUE]** have jurisdiction.
 
@@ -394,4 +394,4 @@ If you downloaded the Application from Apple's App Store:
 **[REGISTERED COMPANY NAME]** (Property Asset)
 [REGISTERED BUSINESS ADDRESS]
 Company number: [REGISTRATION NUMBER]
-Legal: [LEGAL CONTACT EMAIL] · Support: [SUPPORT EMAIL] · Web: [OFFICIAL WEBSITE]
+Legal: contact@propertyasset.space · Support: support@propertyasset.space · Web: https://propertyasset.space

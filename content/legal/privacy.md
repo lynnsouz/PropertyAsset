@@ -12,13 +12,13 @@ For personal data about you as an account holder, we are the **controller**.
 
 For personal data that you and other members enter into a Workspace about other people (for example co-owners, tenants or contractors), the Workspace's members decide what is entered and why. Where you use the Service for business purposes, we act as your **processor** for that data (see section 11).
 
-Contact: [PRIVACY CONTACT EMAIL] · [REGISTERED BUSINESS ADDRESS]
+Contact: contact@propertyasset.space · [REGISTERED BUSINESS ADDRESS]
 
 ## 2. What we collect
 
 | Category | Examples | Source |
 |---|---|---|
-| **Account data** | Email address, display name, password (stored only as a secure hash), sign-in method, accepted versions of the Terms and this Policy | You |
+| **Account data** | Email address, display name, password (stored only as a secure hash), sign-in method, accepted versions of the Terms and this Policy, whether two-step verification is on (and, if you add an authenticator app, its secret key, stored on our servers so codes can be checked) | You |
 | **Workspace content** | Properties, units, owners and ownership shares, transactions, recurring schedules, categories, exchange rates, reports | You and other Members |
 | **Documents** | Files you upload (contracts, invoices, photos) and their names | You and other Members |
 | **Tenants** | Names of tenants (people or companies) and, if entered, their email address, phone number, contact person and notes; tenancies (which property or unit, dates) with the rent and deposits linked to them. Contact details and notes are visible only to Members with the Editor role or above | You and other Members |
@@ -47,7 +47,7 @@ The Application keeps a copy of your Workspace information on your device so it 
 - **Other Members of your Workspaces**, according to their Roles.
 - **Service providers** who process data on our behalf under contract:
   - **Supabase** (database, authentication, file storage), hosted in the European Union ([HOSTING REGION, e.g. AWS eu-west-1, Ireland]).
-  - **Email delivery** for verification codes: [EMAIL PROVIDER].
+  - **Resend** (email delivery), for sign-up and two-step verification codes: it receives your email address and the code. Emails are sent from the European Union (Ireland).
   - **Apple**, if you use Sign in with Apple or buy a Subscription through the App Store.
 - **Exchange-rate providers** (for example the European Central Bank reference rates via Frankfurter): requests contain only currencies and dates, never personal data.
 - **Authorities**, when the law requires it.
@@ -74,13 +74,13 @@ Depending on where you live, you may have the right to **access**, **correct**, 
 
 - **Export:** Workspace data (spreadsheets and documents) can be exported from the Application's Workspace settings.
 - **Delete:** you can delete your Account from the Application's Workspace settings. If you own a Workspace that has other Members, you must first transfer ownership.
-- For anything else, contact [PRIVACY CONTACT EMAIL]. We answer within one month.
+- For anything else, contact privacy@propertyasset.space. We answer within one month.
 
 You may also complain to your local data protection authority.
 
 ## 9. Security
 
-Data is encrypted in transit (TLS). Access to every record is enforced on our servers by Workspace membership and Role, not only by the Application. Passwords are stored only as secure hashes. No system is completely secure, so please keep your device and email account protected.
+Data is encrypted in transit (TLS). Access to every record is enforced on our servers by Workspace membership and Role, not only by the Application. Passwords and emailed verification codes are stored only as secure hashes. You can turn on two-step verification, so that signing in also needs a code sent by email or shown in an authenticator app. No system is completely secure, so please keep your device and email account protected.
 
 ## 10. Children
 
@@ -96,4 +96,4 @@ We will publish updates in the Application and update the "Last updated" date. F
 
 ## 13. Contact
 
-**[REGISTERED COMPANY NAME]** (Property Asset) · [REGISTERED BUSINESS ADDRESS] · [PRIVACY CONTACT EMAIL]
+**[REGISTERED COMPANY NAME]** (Property Asset) · [REGISTERED BUSINESS ADDRESS] · privacy@propertyasset.space
