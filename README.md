@@ -34,6 +34,12 @@ screenshots with `mise run screenshots` in the app repo (iPhone and iPad on iOS 
 language), then here run `scripts/sync.sh`, commit and push. The website and the app then show the
 same text, and each language's pages show the app in that language.
 
+**Adding a language.** Write `content/i18n/<code>.json` with every key of `en.json` (same layout),
+add the code to `LANGUAGES` and to one of the `REGIONS` (the language menu's groups) in `build.py`,
+and add it to the `a_languages` answer and the count in `platforms` in every language. Until its
+screenshots are captured, its pages show the English ones. In the backend, add it to the website
+languages in `private.render_email`, so its emails link to its own pages.
+
 **At launch.** Set `support_email` and `app_store_url` in `site.json`; the support page and the
 download button pick them up.
 
