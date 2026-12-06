@@ -15,7 +15,7 @@ import pathlib
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 APP = pathlib.Path(os.environ.get("PA_APP_DIR", ROOT.parent / "Property Asset"))
-SITE = "https://lynnsouz.github.io/PropertyAsset/"
+SITE = "https://propertyasset.space/"
 REPO = "lynnsouz/PropertyAsset"
 PLURAL_ORDER = ["zero", "one", "two", "few", "many", "other"]
 

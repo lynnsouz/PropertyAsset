@@ -1,7 +1,7 @@
 # Property Asset — Website
 
 The public website for the Property Asset app: home page, support, Privacy Policy and Terms.
-Published with GitHub Pages at <https://lynnsouz.github.io/PropertyAsset/>.
+Published with GitHub Pages at <https://propertyasset.space/> (DNS on Cloudflare; the custom domain is set in the repo's Pages settings, and the old lynnsouz.github.io/PropertyAsset address redirects here).
 
 The App Store listing links here for its **Privacy Policy URL** (`privacy.html`) and **Support URL**
 (`support.html`).
@@ -42,7 +42,7 @@ download button pick them up.
 `/.well-known/apple-app-site-association`, so iOS offers the app's passwords and Apple Passwords
 verification codes inside the app (the app's `PA_ASSOCIATED_DOMAINS_ENABLED`). Empty, nothing is published.
 
-**Translation review.** Send native speakers <https://lynnsouz.github.io/PropertyAsset/review/>. They
+**Translation review.** Send native speakers <https://propertyasset.space/review/>. They
 check the key terms and flagged strings of their language one at a time (from `review/data.json`, which
 `scripts/review-data.py` writes from the app's catalogs; `scripts/sync.sh` runs it), then open a
 pre-filled GitHub issue in this repository or copy their answers to send by email.

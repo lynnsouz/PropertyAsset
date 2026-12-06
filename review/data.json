@@ -6,7 +6,7 @@
    "native": "العربية",
    "name": "Arabic",
    "dir": "rtl",
-   "site": "https://lynnsouz.github.io/PropertyAsset/ar/",
+   "site": "https://propertyasset.space/ar/",
    "reviewed": null,
    "items": [
     {
@@ -266,7 +266,7 @@
    "native": "简体中文",
    "name": "Chinese (Simplified)",
    "dir": "ltr",
-   "site": "https://lynnsouz.github.io/PropertyAsset/zh-hans/",
+   "site": "https://propertyasset.space/zh-hans/",
    "reviewed": null,
    "items": [
     {
@@ -546,7 +546,7 @@
    "native": "हिन्दी",
    "name": "Hindi",
    "dir": "ltr",
-   "site": "https://lynnsouz.github.io/PropertyAsset/hi/",
+   "site": "https://propertyasset.space/hi/",
    "reviewed": null,
    "items": [
     {
@@ -816,7 +816,7 @@
    "native": "বাংলা",
    "name": "Bengali",
    "dir": "ltr",
-   "site": "https://lynnsouz.github.io/PropertyAsset/bn/",
+   "site": "https://propertyasset.space/bn/",
    "reviewed": null,
    "items": [
     {
@@ -1076,7 +1076,7 @@
    "native": "Bahasa Indonesia",
    "name": "Indonesian",
    "dir": "ltr",
-   "site": "https://lynnsouz.github.io/PropertyAsset/id/",
+   "site": "https://propertyasset.space/id/",
    "reviewed": null,
    "items": [
     {
@@ -1346,7 +1346,7 @@
    "native": "日本語",
    "name": "Japanese",
    "dir": "ltr",
-   "site": "https://lynnsouz.github.io/PropertyAsset/ja/",
+   "site": "https://propertyasset.space/ja/",
    "reviewed": null,
    "items": [
     {
@@ -1636,7 +1636,7 @@
    "native": "Русский",
    "name": "Russian",
    "dir": "ltr",
-   "site": "https://lynnsouz.github.io/PropertyAsset/ru/",
+   "site": "https://propertyasset.space/ru/",
    "reviewed": "2026-11-25",
    "items": [
     {
@@ -1886,7 +1886,7 @@
    "native": "Português (Brasil)",
    "name": "Portuguese (Brazil)",
    "dir": "ltr",
-   "site": "https://lynnsouz.github.io/PropertyAsset/pt-br/",
+   "site": "https://propertyasset.space/pt-br/",
    "reviewed": "2026-11-25",
    "items": [
     {
@@ -2186,7 +2186,7 @@
    "native": "Español",
    "name": "Spanish",
    "dir": "ltr",
-   "site": "https://lynnsouz.github.io/PropertyAsset/es/",
+   "site": "https://propertyasset.space/es/",
    "reviewed": null,
    "items": [
     {
@@ -2486,7 +2486,7 @@
    "native": "Français",
    "name": "French",
    "dir": "ltr",
-   "site": "https://lynnsouz.github.io/PropertyAsset/fr/",
+   "site": "https://propertyasset.space/fr/",
    "reviewed": null,
    "items": [
     {
@@ -2786,7 +2786,7 @@
    "native": "Deutsch",
    "name": "German",
    "dir": "ltr",
-   "site": "https://lynnsouz.github.io/PropertyAsset/de/",
+   "site": "https://propertyasset.space/de/",
    "reviewed": "2026-12-05",
    "items": [
     {
@@ -3086,7 +3086,7 @@
    "native": "Italiano",
    "name": "Italian",
    "dir": "ltr",
-   "site": "https://lynnsouz.github.io/PropertyAsset/it/",
+   "site": "https://propertyasset.space/it/",
    "reviewed": null,
    "items": [
     {
@@ -3386,7 +3386,7 @@
    "native": "Svenska",
    "name": "Swedish",
    "dir": "ltr",
-   "site": "https://lynnsouz.github.io/PropertyAsset/sv/",
+   "site": "https://propertyasset.space/sv/",
    "reviewed": null,
    "items": [
     {
@@ -3686,7 +3686,7 @@
    "native": "Dansk",
    "name": "Danish",
    "dir": "ltr",
-   "site": "https://lynnsouz.github.io/PropertyAsset/da/",
+   "site": "https://propertyasset.space/da/",
    "reviewed": null,
    "items": [
     {
@@ -3986,7 +3986,7 @@
    "native": "Norsk bokmål",
    "name": "Norwegian (Bokmål)",
    "dir": "ltr",
-   "site": "https://lynnsouz.github.io/PropertyAsset/nb/",
+   "site": "https://propertyasset.space/nb/",
    "reviewed": null,
    "items": [
     {
@@ -4286,7 +4286,7 @@
    "native": "Suomi",
    "name": "Finnish",
    "dir": "ltr",
-   "site": "https://lynnsouz.github.io/PropertyAsset/fi/",
+   "site": "https://propertyasset.space/fi/",
    "reviewed": null,
    "items": [
     {
