@@ -137,6 +137,12 @@ EARLIER = [("pt-BR", "Portuguese (Brazil)", "ltr"), ("es", "Spanish", "ltr"), ("
            ("de", "German", "ltr"), ("it", "Italian", "ltr"), ("sv", "Swedish", "ltr"), ("da", "Danish", "ltr"),
            ("nb", "Norwegian (Bokmål)", "ltr"), ("fi", "Finnish", "ltr")]
 
+# App languages the website doesn't have yet: (code, native name, English name, direction). They skip
+# the website's strings, and their "have a look" link goes to the English site.
+APP_ONLY = [("nl", "Nederlands", "Dutch", "ltr"), ("pl", "Polski", "Polish", "ltr"), ("ko", "한국어", "Korean", "ltr"),
+            ("tr", "Türkçe", "Turkish", "ltr"), ("mr", "मराठी", "Marathi", "ltr"), ("gu", "ગુજરાતી", "Gujarati", "ltr"),
+            ("yue-Hant", "粵語（繁體）", "Cantonese (Traditional)", "ltr")]
+
 
 def load_catalog() -> dict:
     strings: dict = {}
@@ -169,21 +175,25 @@ def main() -> None:
     languages = []
     earlier = [(code, json.loads((ROOT / f"content/i18n/{code}.json").read_text(encoding="utf-8"))["language_name"],
                 name, direction, DEFAULT_FLAGS) for code, name, direction in EARLIER]
-    for code, native, name, direction, flagged in LANGUAGES + earlier:
-        web = json.loads((ROOT / f"content/i18n/{code}.json").read_text(encoding="utf-8"))
+    app_only = [(code, native, name, direction, DEFAULT_FLAGS) for code, native, name, direction in APP_ONLY]
+    for code, native, name, direction, flagged in LANGUAGES + earlier + app_only:
+        web_file = ROOT / f"content/i18n/{code}.json"
+        web = json.loads(web_file.read_text(encoding="utf-8")) if web_file.exists() else None
         items = []
         for term in TERMS:
             current, plural = app_text(catalog, term, code)
             items.append(item("term", "App", term, current, "", plural, term))
         for where, key, note in COMMON + flagged:
             if where == "web":
+                if web is None:
+                    continue
                 text = lambda s: s.replace("&nbsp;", " ")
                 items.append(item("check", "Website", text(english_web[key]), text(web[key]), note, False, key))
             else:
                 current, plural = app_text(catalog, key, code)
                 items.append(item("check", "App", key, current, note, plural, key))
         languages.append({"code": code, "native": native, "name": name, "dir": direction,
-                          "site": f"{SITE}{code.lower()}/", "reviewed": REVIEWED.get(code), "items": items})
+                          "site": f"{SITE}{code.lower()}/" if web else SITE, "has_site": web is not None, "reviewed": REVIEWED.get(code), "items": items})
     out = ROOT / "review" / "data.json"
     out.write_text(json.dumps({"repo": REPO, "languages": languages}, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
     print(f"✓ Review data: {sum(len(l['items']) for l in languages)} items in {len(languages)} languages")

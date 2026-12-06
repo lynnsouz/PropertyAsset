@@ -7,6 +7,7 @@
    "name": "Arabic",
    "dir": "rtl",
    "site": "https://propertyasset.space/ar/",
+   "has_site": true,
    "reviewed": null,
    "items": [
     {
@@ -267,6 +268,7 @@
    "name": "Chinese (Simplified)",
    "dir": "ltr",
    "site": "https://propertyasset.space/zh-hans/",
+   "has_site": true,
    "reviewed": null,
    "items": [
     {
@@ -547,6 +549,7 @@
    "name": "Hindi",
    "dir": "ltr",
    "site": "https://propertyasset.space/hi/",
+   "has_site": true,
    "reviewed": null,
    "items": [
     {
@@ -817,6 +820,7 @@
    "name": "Bengali",
    "dir": "ltr",
    "site": "https://propertyasset.space/bn/",
+   "has_site": true,
    "reviewed": null,
    "items": [
     {
@@ -1077,6 +1081,7 @@
    "name": "Indonesian",
    "dir": "ltr",
    "site": "https://propertyasset.space/id/",
+   "has_site": true,
    "reviewed": null,
    "items": [
     {
@@ -1347,6 +1352,7 @@
    "name": "Japanese",
    "dir": "ltr",
    "site": "https://propertyasset.space/ja/",
+   "has_site": true,
    "reviewed": null,
    "items": [
     {
@@ -1637,6 +1643,7 @@
    "name": "Russian",
    "dir": "ltr",
    "site": "https://propertyasset.space/ru/",
+   "has_site": true,
    "reviewed": "2026-11-25",
    "items": [
     {
@@ -1887,6 +1894,7 @@
    "name": "Portuguese (Brazil)",
    "dir": "ltr",
    "site": "https://propertyasset.space/pt-br/",
+   "has_site": true,
    "reviewed": "2026-11-25",
    "items": [
     {
@@ -2187,6 +2195,7 @@
    "name": "Spanish",
    "dir": "ltr",
    "site": "https://propertyasset.space/es/",
+   "has_site": true,
    "reviewed": null,
    "items": [
     {
@@ -2487,6 +2496,7 @@
    "name": "French",
    "dir": "ltr",
    "site": "https://propertyasset.space/fr/",
+   "has_site": true,
    "reviewed": null,
    "items": [
     {
@@ -2787,6 +2797,7 @@
    "name": "German",
    "dir": "ltr",
    "site": "https://propertyasset.space/de/",
+   "has_site": true,
    "reviewed": "2026-12-05",
    "items": [
     {
@@ -3087,6 +3098,7 @@
    "name": "Italian",
    "dir": "ltr",
    "site": "https://propertyasset.space/it/",
+   "has_site": true,
    "reviewed": null,
    "items": [
     {
@@ -3387,6 +3399,7 @@
    "name": "Swedish",
    "dir": "ltr",
    "site": "https://propertyasset.space/sv/",
+   "has_site": true,
    "reviewed": null,
    "items": [
     {
@@ -3687,6 +3700,7 @@
    "name": "Danish",
    "dir": "ltr",
    "site": "https://propertyasset.space/da/",
+   "has_site": true,
    "reviewed": null,
    "items": [
     {
@@ -3987,6 +4001,7 @@
    "name": "Norwegian (Bokmål)",
    "dir": "ltr",
    "site": "https://propertyasset.space/nb/",
+   "has_site": true,
    "reviewed": null,
    "items": [
     {
@@ -4287,6 +4302,7 @@
    "name": "Finnish",
    "dir": "ltr",
    "site": "https://propertyasset.space/fi/",
+   "has_site": true,
    "reviewed": null,
    "items": [
     {
@@ -4566,6 +4582,1973 @@
      "key": "%@ a year on %@",
      "english": "%@ a year on %@",
      "current": "%@ vuodessa, %@",
+     "note": "Yield, e.g. “5% a year on $300,000”.",
+     "plural": false
+    },
+    {
+     "id": "8e5876720d",
+     "group": "check",
+     "where": "App",
+     "key": "1 %@ in %@",
+     "english": "1 %@ in %@",
+     "current": "1 %@ = %@",
+     "note": "Exchange-rate label, e.g. “1 USD in EUR”.",
+     "plural": false
+    }
+   ]
+  },
+  {
+   "code": "nl",
+   "native": "Nederlands",
+   "name": "Dutch",
+   "dir": "ltr",
+   "site": "https://propertyasset.space/",
+   "has_site": false,
+   "reviewed": null,
+   "items": [
+    {
+     "id": "eebb95a1a0",
+     "group": "term",
+     "where": "App",
+     "key": "Properties",
+     "english": "Properties",
+     "current": "Woningen",
+     "note": "",
+     "plural": false
+    },
+    {
+     "id": "7000c8e17f",
+     "group": "term",
+     "where": "App",
+     "key": "Transactions",
+     "english": "Transactions",
+     "current": "Transacties",
+     "note": "",
+     "plural": false
+    },
+    {
+     "id": "0b28c7d393",
+     "group": "term",
+     "where": "App",
+     "key": "Dashboard",
+     "english": "Dashboard",
+     "current": "Dashboard",
+     "note": "",
+     "plural": false
+    },
+    {
+     "id": "91e7d6cbca",
+     "group": "term",
+     "where": "App",
+     "key": "Workspace",
+     "english": "Workspace",
+     "current": "Werkruimte",
+     "note": "",
+     "plural": false
+    },
+    {
+     "id": "a8fef08b2c",
+     "group": "term",
+     "where": "App",
+     "key": "Tenants",
+     "english": "Tenants",
+     "current": "Huurders",
+     "note": "",
+     "plural": false
+    },
+    {
+     "id": "7ed33af8a1",
+     "group": "term",
+     "where": "App",
+     "key": "Recurring item",
+     "english": "Recurring item",
+     "current": "Terugkerende post",
+     "note": "",
+     "plural": false
+    },
+    {
+     "id": "97e3efbf41",
+     "group": "term",
+     "where": "App",
+     "key": "Security deposit",
+     "english": "Security deposit",
+     "current": "Waarborgsom",
+     "note": "",
+     "plural": false
+    },
+    {
+     "id": "4c1a17ec4b",
+     "group": "term",
+     "where": "App",
+     "key": "Waiting for confirmation",
+     "english": "Waiting for confirmation",
+     "current": "Wacht op bevestiging",
+     "note": "",
+     "plural": false
+    },
+    {
+     "id": "e7b744e73c",
+     "group": "term",
+     "where": "App",
+     "key": "Recently Deleted",
+     "english": "Recently Deleted",
+     "current": "Onlangs verwijderd",
+     "note": "",
+     "plural": false
+    },
+    {
+     "id": "1b4c30d097",
+     "group": "term",
+     "where": "App",
+     "key": "Owner",
+     "english": "Owner",
+     "current": "Eigenaar",
+     "note": "",
+     "plural": false
+    },
+    {
+     "id": "b314cf407e",
+     "group": "term",
+     "where": "App",
+     "key": "Admin",
+     "english": "Admin",
+     "current": "Beheerder",
+     "note": "",
+     "plural": false
+    },
+    {
+     "id": "4a041bee2e",
+     "group": "term",
+     "where": "App",
+     "key": "Editor",
+     "english": "Editor",
+     "current": "Bewerker",
+     "note": "",
+     "plural": false
+    },
+    {
+     "id": "e520aac7e1",
+     "group": "term",
+     "where": "App",
+     "key": "Viewer",
+     "english": "Viewer",
+     "current": "Kijker",
+     "note": "",
+     "plural": false
+    },
+    {
+     "id": "2391dbb1a9",
+     "group": "check",
+     "where": "App",
+     "key": "Every cent, in any currency",
+     "english": "Every cent, in any currency",
+     "current": "Elke cent, in elke valuta",
+     "note": "Idiom. It should read naturally and not tie the app to one currency.",
+     "plural": false
+    },
+    {
+     "id": "67f5e907c1",
+     "group": "check",
+     "where": "App",
+     "key": "Deleted %@ of %@ on %@ (%@)",
+     "english": "Deleted %@ of %@ on %@ (%@)",
+     "current": "%@ van %@ op %@ verwijderd (%@)",
+     "note": "Activity history. The placeholders are, in order: income or expense, the amount, the date, the property.",
+     "plural": false
+    },
+    {
+     "id": "8d3bab6201",
+     "group": "check",
+     "where": "App",
+     "key": "%lld bd",
+     "english": "%lld bd",
+     "current": "%lld slpk.",
+     "note": "Short bedroom label on property cards; it should stay short.",
+     "plural": false
+    },
+    {
+     "id": "4c28e0724d",
+     "group": "check",
+     "where": "App",
+     "key": "%@ ba",
+     "english": "%@ ba",
+     "current": "%@ badk.",
+     "note": "Short bathroom label on property cards; it should stay short.",
+     "plural": false
+    },
+    {
+     "id": "fbd9b53c72",
+     "group": "check",
+     "where": "App",
+     "key": "Security deposits held",
+     "english": "Security deposits held",
+     "current": "Aangehouden waarborgsommen",
+     "note": "Deposit still held, to be returned to the tenant.",
+     "plural": false
+    },
+    {
+     "id": "330e200988",
+     "group": "check",
+     "where": "App",
+     "key": "Kept (counted as income)",
+     "english": "Kept (counted as income)",
+     "current": "Ingehouden (telt als inkomsten)",
+     "note": "The part of a deposit the landlord keeps.",
+     "plural": false
+    },
+    {
+     "id": "8f285ab458",
+     "group": "check",
+     "where": "App",
+     "key": "HOA & condo fees",
+     "english": "HOA & condo fees",
+     "current": "VvE-bijdragen",
+     "note": "Owners' association or building fees. Is this the usual local term?",
+     "plural": false
+    },
+    {
+     "id": "8af9ca4964",
+     "group": "check",
+     "where": "App",
+     "key": "Mortgage",
+     "english": "Mortgage",
+     "current": "Hypotheek",
+     "note": "Expense category: loan payments on the property.",
+     "plural": false
+    },
+    {
+     "id": "4120539f61",
+     "group": "check",
+     "where": "App",
+     "key": "Rents",
+     "english": "Rents",
+     "current": "Huren",
+     "note": "On a tenant's page: what the tenant rents.",
+     "plural": false
+    },
+    {
+     "id": "512db705e4",
+     "group": "check",
+     "where": "App",
+     "key": "Open",
+     "english": "Open",
+     "current": "Open",
+     "note": "Status of a maintenance request that hasn't started.",
+     "plural": false
+    },
+    {
+     "id": "ad3377f97d",
+     "group": "check",
+     "where": "App",
+     "key": "Every",
+     "english": "Every",
+     "current": "Elke",
+     "note": "Label of the picker for how often something repeats.",
+     "plural": false
+    },
+    {
+     "id": "8454ce4a10",
+     "group": "check",
+     "where": "App",
+     "key": "In %@ · Out %@",
+     "english": "In %@ · Out %@",
+     "current": "In %@ · Uit %@",
+     "note": "Money in and money out for a period.",
+     "plural": false
+    },
+    {
+     "id": "935e3ac726",
+     "group": "check",
+     "where": "App",
+     "key": "%@ a year on %@",
+     "english": "%@ a year on %@",
+     "current": "%@ per jaar op %@",
+     "note": "Yield, e.g. “5% a year on $300,000”.",
+     "plural": false
+    },
+    {
+     "id": "8e5876720d",
+     "group": "check",
+     "where": "App",
+     "key": "1 %@ in %@",
+     "english": "1 %@ in %@",
+     "current": "1 %@ in %@",
+     "note": "Exchange-rate label, e.g. “1 USD in EUR”.",
+     "plural": false
+    }
+   ]
+  },
+  {
+   "code": "pl",
+   "native": "Polski",
+   "name": "Polish",
+   "dir": "ltr",
+   "site": "https://propertyasset.space/",
+   "has_site": false,
+   "reviewed": null,
+   "items": [
+    {
+     "id": "eebb95a1a0",
+     "group": "term",
+     "where": "App",
+     "key": "Properties",
+     "english": "Properties",
+     "current": "Nieruchomości",
+     "note": "",
+     "plural": false
+    },
+    {
+     "id": "7000c8e17f",
+     "group": "term",
+     "where": "App",
+     "key": "Transactions",
+     "english": "Transactions",
+     "current": "Transakcje",
+     "note": "",
+     "plural": false
+    },
+    {
+     "id": "0b28c7d393",
+     "group": "term",
+     "where": "App",
+     "key": "Dashboard",
+     "english": "Dashboard",
+     "current": "Pulpit",
+     "note": "",
+     "plural": false
+    },
+    {
+     "id": "91e7d6cbca",
+     "group": "term",
+     "where": "App",
+     "key": "Workspace",
+     "english": "Workspace",
+     "current": "Przestrzeń robocza",
+     "note": "",
+     "plural": false
+    },
+    {
+     "id": "a8fef08b2c",
+     "group": "term",
+     "where": "App",
+     "key": "Tenants",
+     "english": "Tenants",
+     "current": "Najemcy",
+     "note": "",
+     "plural": false
+    },
+    {
+     "id": "7ed33af8a1",
+     "group": "term",
+     "where": "App",
+     "key": "Recurring item",
+     "english": "Recurring item",
+     "current": "Pozycja cykliczna",
+     "note": "",
+     "plural": false
+    },
+    {
+     "id": "97e3efbf41",
+     "group": "term",
+     "where": "App",
+     "key": "Security deposit",
+     "english": "Security deposit",
+     "current": "Kaucja",
+     "note": "",
+     "plural": false
+    },
+    {
+     "id": "4c1a17ec4b",
+     "group": "term",
+     "where": "App",
+     "key": "Waiting for confirmation",
+     "english": "Waiting for confirmation",
+     "current": "Oczekuje na potwierdzenie",
+     "note": "",
+     "plural": false
+    },
+    {
+     "id": "e7b744e73c",
+     "group": "term",
+     "where": "App",
+     "key": "Recently Deleted",
+     "english": "Recently Deleted",
+     "current": "Ostatnio usunięte",
+     "note": "",
+     "plural": false
+    },
+    {
+     "id": "1b4c30d097",
+     "group": "term",
+     "where": "App",
+     "key": "Owner",
+     "english": "Owner",
+     "current": "Właściciel",
+     "note": "",
+     "plural": false
+    },
+    {
+     "id": "b314cf407e",
+     "group": "term",
+     "where": "App",
+     "key": "Admin",
+     "english": "Admin",
+     "current": "Administrator",
+     "note": "",
+     "plural": false
+    },
+    {
+     "id": "4a041bee2e",
+     "group": "term",
+     "where": "App",
+     "key": "Editor",
+     "english": "Editor",
+     "current": "Edytor",
+     "note": "",
+     "plural": false
+    },
+    {
+     "id": "e520aac7e1",
+     "group": "term",
+     "where": "App",
+     "key": "Viewer",
+     "english": "Viewer",
+     "current": "Przeglądający",
+     "note": "",
+     "plural": false
+    },
+    {
+     "id": "2391dbb1a9",
+     "group": "check",
+     "where": "App",
+     "key": "Every cent, in any currency",
+     "english": "Every cent, in any currency",
+     "current": "Każdy grosz, w każdej walucie",
+     "note": "Idiom. It should read naturally and not tie the app to one currency.",
+     "plural": false
+    },
+    {
+     "id": "67f5e907c1",
+     "group": "check",
+     "where": "App",
+     "key": "Deleted %@ of %@ on %@ (%@)",
+     "english": "Deleted %@ of %@ on %@ (%@)",
+     "current": "Usunięto %@ w kwocie %@ z %@ (%@)",
+     "note": "Activity history. The placeholders are, in order: income or expense, the amount, the date, the property.",
+     "plural": false
+    },
+    {
+     "id": "8d3bab6201",
+     "group": "check",
+     "where": "App",
+     "key": "%lld bd",
+     "english": "%lld bd",
+     "current": "%lld syp.",
+     "note": "Short bedroom label on property cards; it should stay short.",
+     "plural": false
+    },
+    {
+     "id": "4c28e0724d",
+     "group": "check",
+     "where": "App",
+     "key": "%@ ba",
+     "english": "%@ ba",
+     "current": "%@ łaz.",
+     "note": "Short bathroom label on property cards; it should stay short.",
+     "plural": false
+    },
+    {
+     "id": "fbd9b53c72",
+     "group": "check",
+     "where": "App",
+     "key": "Security deposits held",
+     "english": "Security deposits held",
+     "current": "Przechowywane kaucje",
+     "note": "Deposit still held, to be returned to the tenant.",
+     "plural": false
+    },
+    {
+     "id": "330e200988",
+     "group": "check",
+     "where": "App",
+     "key": "Kept (counted as income)",
+     "english": "Kept (counted as income)",
+     "current": "Zatrzymana (liczona jako przychód)",
+     "note": "The part of a deposit the landlord keeps.",
+     "plural": false
+    },
+    {
+     "id": "8f285ab458",
+     "group": "check",
+     "where": "App",
+     "key": "HOA & condo fees",
+     "english": "HOA & condo fees",
+     "current": "Opłaty wspólnoty",
+     "note": "Owners' association or building fees. Is this the usual local term?",
+     "plural": false
+    },
+    {
+     "id": "8af9ca4964",
+     "group": "check",
+     "where": "App",
+     "key": "Mortgage",
+     "english": "Mortgage",
+     "current": "Kredyt hipoteczny",
+     "note": "Expense category: loan payments on the property.",
+     "plural": false
+    },
+    {
+     "id": "4120539f61",
+     "group": "check",
+     "where": "App",
+     "key": "Rents",
+     "english": "Rents",
+     "current": "Czynsze",
+     "note": "On a tenant's page: what the tenant rents.",
+     "plural": false
+    },
+    {
+     "id": "512db705e4",
+     "group": "check",
+     "where": "App",
+     "key": "Open",
+     "english": "Open",
+     "current": "Otwarte",
+     "note": "Status of a maintenance request that hasn't started.",
+     "plural": false
+    },
+    {
+     "id": "ad3377f97d",
+     "group": "check",
+     "where": "App",
+     "key": "Every",
+     "english": "Every",
+     "current": "Co",
+     "note": "Label of the picker for how often something repeats.",
+     "plural": false
+    },
+    {
+     "id": "8454ce4a10",
+     "group": "check",
+     "where": "App",
+     "key": "In %@ · Out %@",
+     "english": "In %@ · Out %@",
+     "current": "Wpływy %@ · Wypływy %@",
+     "note": "Money in and money out for a period.",
+     "plural": false
+    },
+    {
+     "id": "935e3ac726",
+     "group": "check",
+     "where": "App",
+     "key": "%@ a year on %@",
+     "english": "%@ a year on %@",
+     "current": "%@ rocznie, %@",
+     "note": "Yield, e.g. “5% a year on $300,000”.",
+     "plural": false
+    },
+    {
+     "id": "8e5876720d",
+     "group": "check",
+     "where": "App",
+     "key": "1 %@ in %@",
+     "english": "1 %@ in %@",
+     "current": "1 %@ w %@",
+     "note": "Exchange-rate label, e.g. “1 USD in EUR”.",
+     "plural": false
+    }
+   ]
+  },
+  {
+   "code": "ko",
+   "native": "한국어",
+   "name": "Korean",
+   "dir": "ltr",
+   "site": "https://propertyasset.space/",
+   "has_site": false,
+   "reviewed": null,
+   "items": [
+    {
+     "id": "eebb95a1a0",
+     "group": "term",
+     "where": "App",
+     "key": "Properties",
+     "english": "Properties",
+     "current": "부동산",
+     "note": "",
+     "plural": false
+    },
+    {
+     "id": "7000c8e17f",
+     "group": "term",
+     "where": "App",
+     "key": "Transactions",
+     "english": "Transactions",
+     "current": "거래",
+     "note": "",
+     "plural": false
+    },
+    {
+     "id": "0b28c7d393",
+     "group": "term",
+     "where": "App",
+     "key": "Dashboard",
+     "english": "Dashboard",
+     "current": "대시보드",
+     "note": "",
+     "plural": false
+    },
+    {
+     "id": "91e7d6cbca",
+     "group": "term",
+     "where": "App",
+     "key": "Workspace",
+     "english": "Workspace",
+     "current": "워크스페이스",
+     "note": "",
+     "plural": false
+    },
+    {
+     "id": "a8fef08b2c",
+     "group": "term",
+     "where": "App",
+     "key": "Tenants",
+     "english": "Tenants",
+     "current": "임차인",
+     "note": "",
+     "plural": false
+    },
+    {
+     "id": "7ed33af8a1",
+     "group": "term",
+     "where": "App",
+     "key": "Recurring item",
+     "english": "Recurring item",
+     "current": "반복 항목",
+     "note": "",
+     "plural": false
+    },
+    {
+     "id": "97e3efbf41",
+     "group": "term",
+     "where": "App",
+     "key": "Security deposit",
+     "english": "Security deposit",
+     "current": "보증금",
+     "note": "",
+     "plural": false
+    },
+    {
+     "id": "4c1a17ec4b",
+     "group": "term",
+     "where": "App",
+     "key": "Waiting for confirmation",
+     "english": "Waiting for confirmation",
+     "current": "확인 대기 중",
+     "note": "",
+     "plural": false
+    },
+    {
+     "id": "e7b744e73c",
+     "group": "term",
+     "where": "App",
+     "key": "Recently Deleted",
+     "english": "Recently Deleted",
+     "current": "최근 삭제된 항목",
+     "note": "",
+     "plural": false
+    },
+    {
+     "id": "1b4c30d097",
+     "group": "term",
+     "where": "App",
+     "key": "Owner",
+     "english": "Owner",
+     "current": "소유자",
+     "note": "",
+     "plural": false
+    },
+    {
+     "id": "b314cf407e",
+     "group": "term",
+     "where": "App",
+     "key": "Admin",
+     "english": "Admin",
+     "current": "관리자",
+     "note": "",
+     "plural": false
+    },
+    {
+     "id": "4a041bee2e",
+     "group": "term",
+     "where": "App",
+     "key": "Editor",
+     "english": "Editor",
+     "current": "편집자",
+     "note": "",
+     "plural": false
+    },
+    {
+     "id": "e520aac7e1",
+     "group": "term",
+     "where": "App",
+     "key": "Viewer",
+     "english": "Viewer",
+     "current": "열람자",
+     "note": "",
+     "plural": false
+    },
+    {
+     "id": "2391dbb1a9",
+     "group": "check",
+     "where": "App",
+     "key": "Every cent, in any currency",
+     "english": "Every cent, in any currency",
+     "current": "모든 통화로, 한 푼까지",
+     "note": "Idiom. It should read naturally and not tie the app to one currency.",
+     "plural": false
+    },
+    {
+     "id": "67f5e907c1",
+     "group": "check",
+     "where": "App",
+     "key": "Deleted %@ of %@ on %@ (%@)",
+     "english": "Deleted %@ of %@ on %@ (%@)",
+     "current": "%3$@의 %2$@ %1$@ 삭제됨(%4$@)",
+     "note": "Activity history. The placeholders are, in order: income or expense, the amount, the date, the property.",
+     "plural": false
+    },
+    {
+     "id": "8d3bab6201",
+     "group": "check",
+     "where": "App",
+     "key": "%lld bd",
+     "english": "%lld bd",
+     "current": "침실 %lld",
+     "note": "Short bedroom label on property cards; it should stay short.",
+     "plural": false
+    },
+    {
+     "id": "4c28e0724d",
+     "group": "check",
+     "where": "App",
+     "key": "%@ ba",
+     "english": "%@ ba",
+     "current": "욕실 %@",
+     "note": "Short bathroom label on property cards; it should stay short.",
+     "plural": false
+    },
+    {
+     "id": "fbd9b53c72",
+     "group": "check",
+     "where": "App",
+     "key": "Security deposits held",
+     "english": "Security deposits held",
+     "current": "보유 중인 보증금",
+     "note": "Deposit still held, to be returned to the tenant.",
+     "plural": false
+    },
+    {
+     "id": "330e200988",
+     "group": "check",
+     "where": "App",
+     "key": "Kept (counted as income)",
+     "english": "Kept (counted as income)",
+     "current": "공제(수입으로 계산)",
+     "note": "The part of a deposit the landlord keeps.",
+     "plural": false
+    },
+    {
+     "id": "8f285ab458",
+     "group": "check",
+     "where": "App",
+     "key": "HOA & condo fees",
+     "english": "HOA & condo fees",
+     "current": "관리비",
+     "note": "Owners' association or building fees. Is this the usual local term?",
+     "plural": false
+    },
+    {
+     "id": "8af9ca4964",
+     "group": "check",
+     "where": "App",
+     "key": "Mortgage",
+     "english": "Mortgage",
+     "current": "주택 담보 대출",
+     "note": "Expense category: loan payments on the property.",
+     "plural": false
+    },
+    {
+     "id": "4120539f61",
+     "group": "check",
+     "where": "App",
+     "key": "Rents",
+     "english": "Rents",
+     "current": "임차 대상",
+     "note": "On a tenant's page: what the tenant rents.",
+     "plural": false
+    },
+    {
+     "id": "512db705e4",
+     "group": "check",
+     "where": "App",
+     "key": "Open",
+     "english": "Open",
+     "current": "열림",
+     "note": "Status of a maintenance request that hasn't started.",
+     "plural": false
+    },
+    {
+     "id": "ad3377f97d",
+     "group": "check",
+     "where": "App",
+     "key": "Every",
+     "english": "Every",
+     "current": "주기",
+     "note": "Label of the picker for how often something repeats.",
+     "plural": false
+    },
+    {
+     "id": "8454ce4a10",
+     "group": "check",
+     "where": "App",
+     "key": "In %@ · Out %@",
+     "english": "In %@ · Out %@",
+     "current": "수입 %@ · 지출 %@",
+     "note": "Money in and money out for a period.",
+     "plural": false
+    },
+    {
+     "id": "935e3ac726",
+     "group": "check",
+     "where": "App",
+     "key": "%@ a year on %@",
+     "english": "%@ a year on %@",
+     "current": "%2$@ 기준 연 %1$@",
+     "note": "Yield, e.g. “5% a year on $300,000”.",
+     "plural": false
+    },
+    {
+     "id": "8e5876720d",
+     "group": "check",
+     "where": "App",
+     "key": "1 %@ in %@",
+     "english": "1 %@ in %@",
+     "current": "1 %@ = %@",
+     "note": "Exchange-rate label, e.g. “1 USD in EUR”.",
+     "plural": false
+    }
+   ]
+  },
+  {
+   "code": "tr",
+   "native": "Türkçe",
+   "name": "Turkish",
+   "dir": "ltr",
+   "site": "https://propertyasset.space/",
+   "has_site": false,
+   "reviewed": null,
+   "items": [
+    {
+     "id": "eebb95a1a0",
+     "group": "term",
+     "where": "App",
+     "key": "Properties",
+     "english": "Properties",
+     "current": "Mülkler",
+     "note": "",
+     "plural": false
+    },
+    {
+     "id": "7000c8e17f",
+     "group": "term",
+     "where": "App",
+     "key": "Transactions",
+     "english": "Transactions",
+     "current": "İşlemler",
+     "note": "",
+     "plural": false
+    },
+    {
+     "id": "0b28c7d393",
+     "group": "term",
+     "where": "App",
+     "key": "Dashboard",
+     "english": "Dashboard",
+     "current": "Pano",
+     "note": "",
+     "plural": false
+    },
+    {
+     "id": "91e7d6cbca",
+     "group": "term",
+     "where": "App",
+     "key": "Workspace",
+     "english": "Workspace",
+     "current": "Çalışma alanı",
+     "note": "",
+     "plural": false
+    },
+    {
+     "id": "a8fef08b2c",
+     "group": "term",
+     "where": "App",
+     "key": "Tenants",
+     "english": "Tenants",
+     "current": "Kiracılar",
+     "note": "",
+     "plural": false
+    },
+    {
+     "id": "7ed33af8a1",
+     "group": "term",
+     "where": "App",
+     "key": "Recurring item",
+     "english": "Recurring item",
+     "current": "Yinelenen kalem",
+     "note": "",
+     "plural": false
+    },
+    {
+     "id": "97e3efbf41",
+     "group": "term",
+     "where": "App",
+     "key": "Security deposit",
+     "english": "Security deposit",
+     "current": "Depozito",
+     "note": "",
+     "plural": false
+    },
+    {
+     "id": "4c1a17ec4b",
+     "group": "term",
+     "where": "App",
+     "key": "Waiting for confirmation",
+     "english": "Waiting for confirmation",
+     "current": "Onay bekleniyor",
+     "note": "",
+     "plural": false
+    },
+    {
+     "id": "e7b744e73c",
+     "group": "term",
+     "where": "App",
+     "key": "Recently Deleted",
+     "english": "Recently Deleted",
+     "current": "Son Silinenler",
+     "note": "",
+     "plural": false
+    },
+    {
+     "id": "1b4c30d097",
+     "group": "term",
+     "where": "App",
+     "key": "Owner",
+     "english": "Owner",
+     "current": "Sahip",
+     "note": "",
+     "plural": false
+    },
+    {
+     "id": "b314cf407e",
+     "group": "term",
+     "where": "App",
+     "key": "Admin",
+     "english": "Admin",
+     "current": "Yönetici",
+     "note": "",
+     "plural": false
+    },
+    {
+     "id": "4a041bee2e",
+     "group": "term",
+     "where": "App",
+     "key": "Editor",
+     "english": "Editor",
+     "current": "Düzenleyici",
+     "note": "",
+     "plural": false
+    },
+    {
+     "id": "e520aac7e1",
+     "group": "term",
+     "where": "App",
+     "key": "Viewer",
+     "english": "Viewer",
+     "current": "Görüntüleyici",
+     "note": "",
+     "plural": false
+    },
+    {
+     "id": "2391dbb1a9",
+     "group": "check",
+     "where": "App",
+     "key": "Every cent, in any currency",
+     "english": "Every cent, in any currency",
+     "current": "Her kuruşu, her para biriminde",
+     "note": "Idiom. It should read naturally and not tie the app to one currency.",
+     "plural": false
+    },
+    {
+     "id": "67f5e907c1",
+     "group": "check",
+     "where": "App",
+     "key": "Deleted %@ of %@ on %@ (%@)",
+     "english": "Deleted %@ of %@ on %@ (%@)",
+     "current": "%3$@ tarihli %2$@ tutarındaki %1$@ silindi (%4$@)",
+     "note": "Activity history. The placeholders are, in order: income or expense, the amount, the date, the property.",
+     "plural": false
+    },
+    {
+     "id": "8d3bab6201",
+     "group": "check",
+     "where": "App",
+     "key": "%lld bd",
+     "english": "%lld bd",
+     "current": "%lld yatak odası",
+     "note": "Short bedroom label on property cards; it should stay short.",
+     "plural": false
+    },
+    {
+     "id": "4c28e0724d",
+     "group": "check",
+     "where": "App",
+     "key": "%@ ba",
+     "english": "%@ ba",
+     "current": "%@ banyo",
+     "note": "Short bathroom label on property cards; it should stay short.",
+     "plural": false
+    },
+    {
+     "id": "fbd9b53c72",
+     "group": "check",
+     "where": "App",
+     "key": "Security deposits held",
+     "english": "Security deposits held",
+     "current": "Tutulan depozitolar",
+     "note": "Deposit still held, to be returned to the tenant.",
+     "plural": false
+    },
+    {
+     "id": "330e200988",
+     "group": "check",
+     "where": "App",
+     "key": "Kept (counted as income)",
+     "english": "Kept (counted as income)",
+     "current": "Alıkonuldu (gelir olarak sayılır)",
+     "note": "The part of a deposit the landlord keeps.",
+     "plural": false
+    },
+    {
+     "id": "8f285ab458",
+     "group": "check",
+     "where": "App",
+     "key": "HOA & condo fees",
+     "english": "HOA & condo fees",
+     "current": "Aidat ve site giderleri",
+     "note": "Owners' association or building fees. Is this the usual local term?",
+     "plural": false
+    },
+    {
+     "id": "8af9ca4964",
+     "group": "check",
+     "where": "App",
+     "key": "Mortgage",
+     "english": "Mortgage",
+     "current": "Konut kredisi",
+     "note": "Expense category: loan payments on the property.",
+     "plural": false
+    },
+    {
+     "id": "4120539f61",
+     "group": "check",
+     "where": "App",
+     "key": "Rents",
+     "english": "Rents",
+     "current": "Kiraladığı",
+     "note": "On a tenant's page: what the tenant rents.",
+     "plural": false
+    },
+    {
+     "id": "512db705e4",
+     "group": "check",
+     "where": "App",
+     "key": "Open",
+     "english": "Open",
+     "current": "Açık",
+     "note": "Status of a maintenance request that hasn't started.",
+     "plural": false
+    },
+    {
+     "id": "ad3377f97d",
+     "group": "check",
+     "where": "App",
+     "key": "Every",
+     "english": "Every",
+     "current": "Sıklık",
+     "note": "Label of the picker for how often something repeats.",
+     "plural": false
+    },
+    {
+     "id": "8454ce4a10",
+     "group": "check",
+     "where": "App",
+     "key": "In %@ · Out %@",
+     "english": "In %@ · Out %@",
+     "current": "Giren %@ · Çıkan %@",
+     "note": "Money in and money out for a period.",
+     "plural": false
+    },
+    {
+     "id": "935e3ac726",
+     "group": "check",
+     "where": "App",
+     "key": "%@ a year on %@",
+     "english": "%@ a year on %@",
+     "current": "%2$@ üzerinden yılda %1$@",
+     "note": "Yield, e.g. “5% a year on $300,000”.",
+     "plural": false
+    },
+    {
+     "id": "8e5876720d",
+     "group": "check",
+     "where": "App",
+     "key": "1 %@ in %@",
+     "english": "1 %@ in %@",
+     "current": "1 %@ = %@",
+     "note": "Exchange-rate label, e.g. “1 USD in EUR”.",
+     "plural": false
+    }
+   ]
+  },
+  {
+   "code": "mr",
+   "native": "मराठी",
+   "name": "Marathi",
+   "dir": "ltr",
+   "site": "https://propertyasset.space/",
+   "has_site": false,
+   "reviewed": null,
+   "items": [
+    {
+     "id": "eebb95a1a0",
+     "group": "term",
+     "where": "App",
+     "key": "Properties",
+     "english": "Properties",
+     "current": "मालमत्ता",
+     "note": "",
+     "plural": false
+    },
+    {
+     "id": "7000c8e17f",
+     "group": "term",
+     "where": "App",
+     "key": "Transactions",
+     "english": "Transactions",
+     "current": "व्यवहार",
+     "note": "",
+     "plural": false
+    },
+    {
+     "id": "0b28c7d393",
+     "group": "term",
+     "where": "App",
+     "key": "Dashboard",
+     "english": "Dashboard",
+     "current": "डॅशबोर्ड",
+     "note": "",
+     "plural": false
+    },
+    {
+     "id": "91e7d6cbca",
+     "group": "term",
+     "where": "App",
+     "key": "Workspace",
+     "english": "Workspace",
+     "current": "वर्कस्पेस",
+     "note": "",
+     "plural": false
+    },
+    {
+     "id": "a8fef08b2c",
+     "group": "term",
+     "where": "App",
+     "key": "Tenants",
+     "english": "Tenants",
+     "current": "भाडेकरू",
+     "note": "",
+     "plural": false
+    },
+    {
+     "id": "7ed33af8a1",
+     "group": "term",
+     "where": "App",
+     "key": "Recurring item",
+     "english": "Recurring item",
+     "current": "आवर्ती बाब",
+     "note": "",
+     "plural": false
+    },
+    {
+     "id": "97e3efbf41",
+     "group": "term",
+     "where": "App",
+     "key": "Security deposit",
+     "english": "Security deposit",
+     "current": "अनामत रक्कम",
+     "note": "",
+     "plural": false
+    },
+    {
+     "id": "4c1a17ec4b",
+     "group": "term",
+     "where": "App",
+     "key": "Waiting for confirmation",
+     "english": "Waiting for confirmation",
+     "current": "पुष्टीची प्रतीक्षा",
+     "note": "",
+     "plural": false
+    },
+    {
+     "id": "e7b744e73c",
+     "group": "term",
+     "where": "App",
+     "key": "Recently Deleted",
+     "english": "Recently Deleted",
+     "current": "अलीकडे हटवलेले",
+     "note": "",
+     "plural": false
+    },
+    {
+     "id": "1b4c30d097",
+     "group": "term",
+     "where": "App",
+     "key": "Owner",
+     "english": "Owner",
+     "current": "मालक",
+     "note": "",
+     "plural": false
+    },
+    {
+     "id": "b314cf407e",
+     "group": "term",
+     "where": "App",
+     "key": "Admin",
+     "english": "Admin",
+     "current": "ॲडमिन",
+     "note": "",
+     "plural": false
+    },
+    {
+     "id": "4a041bee2e",
+     "group": "term",
+     "where": "App",
+     "key": "Editor",
+     "english": "Editor",
+     "current": "संपादक",
+     "note": "",
+     "plural": false
+    },
+    {
+     "id": "e520aac7e1",
+     "group": "term",
+     "where": "App",
+     "key": "Viewer",
+     "english": "Viewer",
+     "current": "दर्शक",
+     "note": "",
+     "plural": false
+    },
+    {
+     "id": "2391dbb1a9",
+     "group": "check",
+     "where": "App",
+     "key": "Every cent, in any currency",
+     "english": "Every cent, in any currency",
+     "current": "प्रत्येक पैसा, कोणत्याही चलनात",
+     "note": "Idiom. It should read naturally and not tie the app to one currency.",
+     "plural": false
+    },
+    {
+     "id": "67f5e907c1",
+     "group": "check",
+     "where": "App",
+     "key": "Deleted %@ of %@ on %@ (%@)",
+     "english": "Deleted %@ of %@ on %@ (%@)",
+     "current": "%3$@ रोजीचे %2$@ चे %1$@ हटवले (%4$@)",
+     "note": "Activity history. The placeholders are, in order: income or expense, the amount, the date, the property.",
+     "plural": false
+    },
+    {
+     "id": "8d3bab6201",
+     "group": "check",
+     "where": "App",
+     "key": "%lld bd",
+     "english": "%lld bd",
+     "current": "%lld बेड",
+     "note": "Short bedroom label on property cards; it should stay short.",
+     "plural": false
+    },
+    {
+     "id": "4c28e0724d",
+     "group": "check",
+     "where": "App",
+     "key": "%@ ba",
+     "english": "%@ ba",
+     "current": "%@ बाथ",
+     "note": "Short bathroom label on property cards; it should stay short.",
+     "plural": false
+    },
+    {
+     "id": "fbd9b53c72",
+     "group": "check",
+     "where": "App",
+     "key": "Security deposits held",
+     "english": "Security deposits held",
+     "current": "धारण केलेल्या अनामत रकमा",
+     "note": "Deposit still held, to be returned to the tenant.",
+     "plural": false
+    },
+    {
+     "id": "330e200988",
+     "group": "check",
+     "where": "App",
+     "key": "Kept (counted as income)",
+     "english": "Kept (counted as income)",
+     "current": "ठेवली (उत्पन्न म्हणून मोजली)",
+     "note": "The part of a deposit the landlord keeps.",
+     "plural": false
+    },
+    {
+     "id": "8f285ab458",
+     "group": "check",
+     "where": "App",
+     "key": "HOA & condo fees",
+     "english": "HOA & condo fees",
+     "current": "सोसायटी देखभाल शुल्क",
+     "note": "Owners' association or building fees. Is this the usual local term?",
+     "plural": false
+    },
+    {
+     "id": "8af9ca4964",
+     "group": "check",
+     "where": "App",
+     "key": "Mortgage",
+     "english": "Mortgage",
+     "current": "गृहकर्ज",
+     "note": "Expense category: loan payments on the property.",
+     "plural": false
+    },
+    {
+     "id": "4120539f61",
+     "group": "check",
+     "where": "App",
+     "key": "Rents",
+     "english": "Rents",
+     "current": "भाड्याने घेतलेले",
+     "note": "On a tenant's page: what the tenant rents.",
+     "plural": false
+    },
+    {
+     "id": "512db705e4",
+     "group": "check",
+     "where": "App",
+     "key": "Open",
+     "english": "Open",
+     "current": "उघडी",
+     "note": "Status of a maintenance request that hasn't started.",
+     "plural": false
+    },
+    {
+     "id": "ad3377f97d",
+     "group": "check",
+     "where": "App",
+     "key": "Every",
+     "english": "Every",
+     "current": "दर",
+     "note": "Label of the picker for how often something repeats.",
+     "plural": false
+    },
+    {
+     "id": "8454ce4a10",
+     "group": "check",
+     "where": "App",
+     "key": "In %@ · Out %@",
+     "english": "In %@ · Out %@",
+     "current": "आले %@ · गेले %@",
+     "note": "Money in and money out for a period.",
+     "plural": false
+    },
+    {
+     "id": "935e3ac726",
+     "group": "check",
+     "where": "App",
+     "key": "%@ a year on %@",
+     "english": "%@ a year on %@",
+     "current": "%2$@ वर वर्षाला %1$@",
+     "note": "Yield, e.g. “5% a year on $300,000”.",
+     "plural": false
+    },
+    {
+     "id": "8e5876720d",
+     "group": "check",
+     "where": "App",
+     "key": "1 %@ in %@",
+     "english": "1 %@ in %@",
+     "current": "1 %@ = %@",
+     "note": "Exchange-rate label, e.g. “1 USD in EUR”.",
+     "plural": false
+    }
+   ]
+  },
+  {
+   "code": "gu",
+   "native": "ગુજરાતી",
+   "name": "Gujarati",
+   "dir": "ltr",
+   "site": "https://propertyasset.space/",
+   "has_site": false,
+   "reviewed": null,
+   "items": [
+    {
+     "id": "eebb95a1a0",
+     "group": "term",
+     "where": "App",
+     "key": "Properties",
+     "english": "Properties",
+     "current": "મિલકતો",
+     "note": "",
+     "plural": false
+    },
+    {
+     "id": "7000c8e17f",
+     "group": "term",
+     "where": "App",
+     "key": "Transactions",
+     "english": "Transactions",
+     "current": "વ્યવહારો",
+     "note": "",
+     "plural": false
+    },
+    {
+     "id": "0b28c7d393",
+     "group": "term",
+     "where": "App",
+     "key": "Dashboard",
+     "english": "Dashboard",
+     "current": "ડેશબોર્ડ",
+     "note": "",
+     "plural": false
+    },
+    {
+     "id": "91e7d6cbca",
+     "group": "term",
+     "where": "App",
+     "key": "Workspace",
+     "english": "Workspace",
+     "current": "વર્કસ્પેસ",
+     "note": "",
+     "plural": false
+    },
+    {
+     "id": "a8fef08b2c",
+     "group": "term",
+     "where": "App",
+     "key": "Tenants",
+     "english": "Tenants",
+     "current": "ભાડૂતો",
+     "note": "",
+     "plural": false
+    },
+    {
+     "id": "7ed33af8a1",
+     "group": "term",
+     "where": "App",
+     "key": "Recurring item",
+     "english": "Recurring item",
+     "current": "પુનરાવર્તિત આઇટમ",
+     "note": "",
+     "plural": false
+    },
+    {
+     "id": "97e3efbf41",
+     "group": "term",
+     "where": "App",
+     "key": "Security deposit",
+     "english": "Security deposit",
+     "current": "સિક્યોરિટી ડિપોઝિટ",
+     "note": "",
+     "plural": false
+    },
+    {
+     "id": "4c1a17ec4b",
+     "group": "term",
+     "where": "App",
+     "key": "Waiting for confirmation",
+     "english": "Waiting for confirmation",
+     "current": "પુષ્ટિની રાહ",
+     "note": "",
+     "plural": false
+    },
+    {
+     "id": "e7b744e73c",
+     "group": "term",
+     "where": "App",
+     "key": "Recently Deleted",
+     "english": "Recently Deleted",
+     "current": "તાજેતરમાં ડિલીટ કરેલી",
+     "note": "",
+     "plural": false
+    },
+    {
+     "id": "1b4c30d097",
+     "group": "term",
+     "where": "App",
+     "key": "Owner",
+     "english": "Owner",
+     "current": "માલિક",
+     "note": "",
+     "plural": false
+    },
+    {
+     "id": "b314cf407e",
+     "group": "term",
+     "where": "App",
+     "key": "Admin",
+     "english": "Admin",
+     "current": "ઍડમિન",
+     "note": "",
+     "plural": false
+    },
+    {
+     "id": "4a041bee2e",
+     "group": "term",
+     "where": "App",
+     "key": "Editor",
+     "english": "Editor",
+     "current": "સંપાદક",
+     "note": "",
+     "plural": false
+    },
+    {
+     "id": "e520aac7e1",
+     "group": "term",
+     "where": "App",
+     "key": "Viewer",
+     "english": "Viewer",
+     "current": "દર્શક",
+     "note": "",
+     "plural": false
+    },
+    {
+     "id": "2391dbb1a9",
+     "group": "check",
+     "where": "App",
+     "key": "Every cent, in any currency",
+     "english": "Every cent, in any currency",
+     "current": "દરેક પૈસો, કોઈપણ ચલણમાં",
+     "note": "Idiom. It should read naturally and not tie the app to one currency.",
+     "plural": false
+    },
+    {
+     "id": "67f5e907c1",
+     "group": "check",
+     "where": "App",
+     "key": "Deleted %@ of %@ on %@ (%@)",
+     "english": "Deleted %@ of %@ on %@ (%@)",
+     "current": "%3$@ ની %2$@ ની %1$@ ડિલીટ કરી (%4$@)",
+     "note": "Activity history. The placeholders are, in order: income or expense, the amount, the date, the property.",
+     "plural": false
+    },
+    {
+     "id": "8d3bab6201",
+     "group": "check",
+     "where": "App",
+     "key": "%lld bd",
+     "english": "%lld bd",
+     "current": "%lld બેડ",
+     "note": "Short bedroom label on property cards; it should stay short.",
+     "plural": false
+    },
+    {
+     "id": "4c28e0724d",
+     "group": "check",
+     "where": "App",
+     "key": "%@ ba",
+     "english": "%@ ba",
+     "current": "%@ બાથ",
+     "note": "Short bathroom label on property cards; it should stay short.",
+     "plural": false
+    },
+    {
+     "id": "fbd9b53c72",
+     "group": "check",
+     "where": "App",
+     "key": "Security deposits held",
+     "english": "Security deposits held",
+     "current": "રાખેલી ડિપોઝિટ્સ",
+     "note": "Deposit still held, to be returned to the tenant.",
+     "plural": false
+    },
+    {
+     "id": "330e200988",
+     "group": "check",
+     "where": "App",
+     "key": "Kept (counted as income)",
+     "english": "Kept (counted as income)",
+     "current": "રાખી (આવક તરીકે ગણાય)",
+     "note": "The part of a deposit the landlord keeps.",
+     "plural": false
+    },
+    {
+     "id": "8f285ab458",
+     "group": "check",
+     "where": "App",
+     "key": "HOA & condo fees",
+     "english": "HOA & condo fees",
+     "current": "સોસાયટી મેન્ટેનન્સ",
+     "note": "Owners' association or building fees. Is this the usual local term?",
+     "plural": false
+    },
+    {
+     "id": "8af9ca4964",
+     "group": "check",
+     "where": "App",
+     "key": "Mortgage",
+     "english": "Mortgage",
+     "current": "હોમ લોન",
+     "note": "Expense category: loan payments on the property.",
+     "plural": false
+    },
+    {
+     "id": "4120539f61",
+     "group": "check",
+     "where": "App",
+     "key": "Rents",
+     "english": "Rents",
+     "current": "ભાડે લીધેલું",
+     "note": "On a tenant's page: what the tenant rents.",
+     "plural": false
+    },
+    {
+     "id": "512db705e4",
+     "group": "check",
+     "where": "App",
+     "key": "Open",
+     "english": "Open",
+     "current": "ખુલ્લી",
+     "note": "Status of a maintenance request that hasn't started.",
+     "plural": false
+    },
+    {
+     "id": "ad3377f97d",
+     "group": "check",
+     "where": "App",
+     "key": "Every",
+     "english": "Every",
+     "current": "દર",
+     "note": "Label of the picker for how often something repeats.",
+     "plural": false
+    },
+    {
+     "id": "8454ce4a10",
+     "group": "check",
+     "where": "App",
+     "key": "In %@ · Out %@",
+     "english": "In %@ · Out %@",
+     "current": "આવ્યા %@ · ગયા %@",
+     "note": "Money in and money out for a period.",
+     "plural": false
+    },
+    {
+     "id": "935e3ac726",
+     "group": "check",
+     "where": "App",
+     "key": "%@ a year on %@",
+     "english": "%@ a year on %@",
+     "current": "%2$@ પર વર્ષે %1$@",
+     "note": "Yield, e.g. “5% a year on $300,000”.",
+     "plural": false
+    },
+    {
+     "id": "8e5876720d",
+     "group": "check",
+     "where": "App",
+     "key": "1 %@ in %@",
+     "english": "1 %@ in %@",
+     "current": "1 %@ = %@",
+     "note": "Exchange-rate label, e.g. “1 USD in EUR”.",
+     "plural": false
+    }
+   ]
+  },
+  {
+   "code": "yue-Hant",
+   "native": "粵語（繁體）",
+   "name": "Cantonese (Traditional)",
+   "dir": "ltr",
+   "site": "https://propertyasset.space/",
+   "has_site": false,
+   "reviewed": null,
+   "items": [
+    {
+     "id": "eebb95a1a0",
+     "group": "term",
+     "where": "App",
+     "key": "Properties",
+     "english": "Properties",
+     "current": "物業",
+     "note": "",
+     "plural": false
+    },
+    {
+     "id": "7000c8e17f",
+     "group": "term",
+     "where": "App",
+     "key": "Transactions",
+     "english": "Transactions",
+     "current": "交易",
+     "note": "",
+     "plural": false
+    },
+    {
+     "id": "0b28c7d393",
+     "group": "term",
+     "where": "App",
+     "key": "Dashboard",
+     "english": "Dashboard",
+     "current": "概覽",
+     "note": "",
+     "plural": false
+    },
+    {
+     "id": "91e7d6cbca",
+     "group": "term",
+     "where": "App",
+     "key": "Workspace",
+     "english": "Workspace",
+     "current": "工作區",
+     "note": "",
+     "plural": false
+    },
+    {
+     "id": "a8fef08b2c",
+     "group": "term",
+     "where": "App",
+     "key": "Tenants",
+     "english": "Tenants",
+     "current": "租客",
+     "note": "",
+     "plural": false
+    },
+    {
+     "id": "7ed33af8a1",
+     "group": "term",
+     "where": "App",
+     "key": "Recurring item",
+     "english": "Recurring item",
+     "current": "定期項目",
+     "note": "",
+     "plural": false
+    },
+    {
+     "id": "97e3efbf41",
+     "group": "term",
+     "where": "App",
+     "key": "Security deposit",
+     "english": "Security deposit",
+     "current": "按金",
+     "note": "",
+     "plural": false
+    },
+    {
+     "id": "4c1a17ec4b",
+     "group": "term",
+     "where": "App",
+     "key": "Waiting for confirmation",
+     "english": "Waiting for confirmation",
+     "current": "等緊確認",
+     "note": "",
+     "plural": false
+    },
+    {
+     "id": "e7b744e73c",
+     "group": "term",
+     "where": "App",
+     "key": "Recently Deleted",
+     "english": "Recently Deleted",
+     "current": "最近刪除",
+     "note": "",
+     "plural": false
+    },
+    {
+     "id": "1b4c30d097",
+     "group": "term",
+     "where": "App",
+     "key": "Owner",
+     "english": "Owner",
+     "current": "擁有者",
+     "note": "",
+     "plural": false
+    },
+    {
+     "id": "b314cf407e",
+     "group": "term",
+     "where": "App",
+     "key": "Admin",
+     "english": "Admin",
+     "current": "管理員",
+     "note": "",
+     "plural": false
+    },
+    {
+     "id": "4a041bee2e",
+     "group": "term",
+     "where": "App",
+     "key": "Editor",
+     "english": "Editor",
+     "current": "編輯者",
+     "note": "",
+     "plural": false
+    },
+    {
+     "id": "e520aac7e1",
+     "group": "term",
+     "where": "App",
+     "key": "Viewer",
+     "english": "Viewer",
+     "current": "檢視者",
+     "note": "",
+     "plural": false
+    },
+    {
+     "id": "2391dbb1a9",
+     "group": "check",
+     "where": "App",
+     "key": "Every cent, in any currency",
+     "english": "Every cent, in any currency",
+     "current": "每一分錢，任何貨幣",
+     "note": "Idiom. It should read naturally and not tie the app to one currency.",
+     "plural": false
+    },
+    {
+     "id": "67f5e907c1",
+     "group": "check",
+     "where": "App",
+     "key": "Deleted %@ of %@ on %@ (%@)",
+     "english": "Deleted %@ of %@ on %@ (%@)",
+     "current": "刪除咗 %3$@ 嘅 %1$@ %2$@ (%4$@)",
+     "note": "Activity history. The placeholders are, in order: income or expense, the amount, the date, the property.",
+     "plural": false
+    },
+    {
+     "id": "8d3bab6201",
+     "group": "check",
+     "where": "App",
+     "key": "%lld bd",
+     "english": "%lld bd",
+     "current": "%lld 房",
+     "note": "Short bedroom label on property cards; it should stay short.",
+     "plural": false
+    },
+    {
+     "id": "4c28e0724d",
+     "group": "check",
+     "where": "App",
+     "key": "%@ ba",
+     "english": "%@ ba",
+     "current": "%@ 浴",
+     "note": "Short bathroom label on property cards; it should stay short.",
+     "plural": false
+    },
+    {
+     "id": "fbd9b53c72",
+     "group": "check",
+     "where": "App",
+     "key": "Security deposits held",
+     "english": "Security deposits held",
+     "current": "持有緊嘅按金",
+     "note": "Deposit still held, to be returned to the tenant.",
+     "plural": false
+    },
+    {
+     "id": "330e200988",
+     "group": "check",
+     "where": "App",
+     "key": "Kept (counted as income)",
+     "english": "Kept (counted as income)",
+     "current": "扣起（計做收入）",
+     "note": "The part of a deposit the landlord keeps.",
+     "plural": false
+    },
+    {
+     "id": "8f285ab458",
+     "group": "check",
+     "where": "App",
+     "key": "HOA & condo fees",
+     "english": "HOA & condo fees",
+     "current": "大廈管理費",
+     "note": "Owners' association or building fees. Is this the usual local term?",
+     "plural": false
+    },
+    {
+     "id": "8af9ca4964",
+     "group": "check",
+     "where": "App",
+     "key": "Mortgage",
+     "english": "Mortgage",
+     "current": "按揭",
+     "note": "Expense category: loan payments on the property.",
+     "plural": false
+    },
+    {
+     "id": "4120539f61",
+     "group": "check",
+     "where": "App",
+     "key": "Rents",
+     "english": "Rents",
+     "current": "租用",
+     "note": "On a tenant's page: what the tenant rents.",
+     "plural": false
+    },
+    {
+     "id": "512db705e4",
+     "group": "check",
+     "where": "App",
+     "key": "Open",
+     "english": "Open",
+     "current": "未開始",
+     "note": "Status of a maintenance request that hasn't started.",
+     "plural": false
+    },
+    {
+     "id": "ad3377f97d",
+     "group": "check",
+     "where": "App",
+     "key": "Every",
+     "english": "Every",
+     "current": "頻率",
+     "note": "Label of the picker for how often something repeats.",
+     "plural": false
+    },
+    {
+     "id": "8454ce4a10",
+     "group": "check",
+     "where": "App",
+     "key": "In %@ · Out %@",
+     "english": "In %@ · Out %@",
+     "current": "收入 %@ · 支出 %@",
+     "note": "Money in and money out for a period.",
+     "plural": false
+    },
+    {
+     "id": "935e3ac726",
+     "group": "check",
+     "where": "App",
+     "key": "%@ a year on %@",
+     "english": "%@ a year on %@",
+     "current": "以 %2$@ 計每年 %1$@",
      "note": "Yield, e.g. “5% a year on $300,000”.",
      "plural": false
     },

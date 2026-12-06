@@ -89,3 +89,11 @@ details textarea { margin-top: .6rem; font: .85rem/1.5 ui-monospace, Menlo, mono
 .pill { flex: none; font-size: .75rem; font-weight: 600; border-radius: 999px; padding: .1rem .55rem; background: var(--surface-2); }
 .pill.change { background: var(--gold); color: #182a30; }
 .pill.unsure { background: var(--sage); color: #182a30; }
+
+/* The page's own language (texts in ui.json). */
+.bar-end { display: flex; align-items: center; gap: .8rem; min-width: 0; }
+.ui-lang select { font: inherit; font-size: .9rem; color: var(--text); background: var(--surface-2);
+  border: 1px solid var(--line); border-radius: 10px; padding: .35rem .5rem; max-width: 11rem; }
+.ui-lang select:focus { outline: 3px solid var(--gold); outline-offset: 1px; }
+.visually-hidden { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+@media (max-width: 34rem) { .bar-title { display: none; } }

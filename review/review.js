@@ -8,6 +8,9 @@ const SPEC = /%(?:\d+\$)?(lld|ld|d|@|f)/g;
 const MAX_URL = 7500;
 
 let data = null;
+let ui = null;            // the page's texts: { [lang]: { key: text } } (ui.json)
+let uiLang = "en";        // the language the page is shown in
+let rerender = null;      // redraws the current screen after the page language changes
 let lang = null;          // the language being reviewed
 let index = 0;            // current item
 let saved = load();       // { reviewer, answers: { [lang]: { [id]: {status, suggestion, comment} } }, other: { [lang]: text }, at: { [lang]: index } }
@@ -18,6 +21,48 @@ function load() {
 function persist() {
   try { localStorage.setItem(STORE, JSON.stringify(saved)); } catch { /* private mode: answers last until the tab closes */ }
 }
+// MARK: Page language
+
+const RTL = new Set(["ar"]);
+function t(key, vars = {}) {
+  const text = ui?.[uiLang]?.[key] ?? ui?.en?.[key] ?? key;
+  return text.replace(/\{(\w+)\}/g, (m, name) => (name in vars ? String(vars[name]) : m));
+}
+function guessLanguage() {
+  if (saved.ui && ui[saved.ui]) return saved.ui;
+  const codes = Object.keys(ui);
+  for (const wanted of navigator.languages || [navigator.language]) {
+    const w = wanted.toLowerCase();
+    const exact = codes.find((c) => c.toLowerCase() === w);
+    if (exact) return exact;
+    if (w.startsWith("zh") && /hk|mo|yue/.test(w) && ui["yue-Hant"]) return "yue-Hant";
+    const base = codes.find((c) => c.split("-")[0].toLowerCase() === w.split("-")[0]);
+    if (base) return base;
+  }
+  return "en";
+}
+function setLanguage(code, chosen = false) {
+  if (!ui[code]) return;
+  uiLang = code;
+  if (chosen) { saved.ui = code; persist(); }
+  document.documentElement.lang = code;
+  document.documentElement.dir = RTL.has(code) ? "rtl" : "ltr";
+  for (const el of document.querySelectorAll("[data-i18n]")) el.textContent = t(el.dataset.i18n);
+  for (const el of document.querySelectorAll("[data-i18n-placeholder]")) el.placeholder = t(el.dataset.i18nPlaceholder);
+  document.title = `${t("bar_title")} · Property Asset`;
+  $("ui-lang").value = code;
+  rerender?.();
+}
+function renderLanguagePicker() {
+  const names = { en: "English" };
+  for (const l of data.languages) names[l.code] = l.native;
+  $("ui-lang").replaceChildren(...Object.keys(ui).map((code) => {
+    const o = document.createElement("option");
+    o.value = code; o.textContent = names[code] || code; o.lang = code;
+    return o;
+  }));
+}
+
 const answers = () => ((saved.answers ??= {})[lang.code] ??= {});
 
 function show(id) {
@@ -35,9 +80,13 @@ function renderStart() {
     const b = document.createElement("button");
     b.type = "button"; b.className = "lang-btn";
     const done = Object.keys(saved.answers?.[l.code] || {}).length;
-    const tag = l.reviewed ? `<span class="reviewed">Reviewed</span>`
-      : done ? `<span class="resume">${done} of ${l.items.length} answered</span>` : "";
-    b.innerHTML = `<span class="native"></span><small></small>${tag}`;
+    b.innerHTML = `<span class="native"></span><small></small>`;
+    if (l.reviewed || done) {
+      const tag = document.createElement("span");
+      tag.className = l.reviewed ? "reviewed" : "resume";
+      tag.textContent = l.reviewed ? t("reviewed") : t("answered", { done, total: l.items.length });
+      b.append(tag);
+    }
     b.querySelector(".native").textContent = l.native;
     b.querySelector(".native").lang = l.code;
     b.querySelector("small").textContent = l.name;
@@ -45,6 +94,7 @@ function renderStart() {
     return b;
   }));
   progress(0);
+  rerender = renderStart;
   show("screen-start");
 }
 
@@ -52,6 +102,8 @@ function start(l) {
   saved.reviewer = $("reviewer").value.trim();
   lang = l;
   persist();
+  // Show the page in the language being reviewed, unless the reviewer picked a page language.
+  if (!saved.ui && ui[l.code]) setLanguage(l.code);
   const resumeAt = saved.at?.[l.code] ?? 0;
   index = Math.min(resumeAt, l.items.length - 1);
   renderItem();
@@ -64,14 +116,16 @@ function renderItem() {
   const answer = answers()[item.id];
   const terms = lang.items.filter((i) => i.group === "term").length;
   const isTerm = item.group === "term";
-  $("item-group").textContent = isTerm ? "Key term" : "Please check";
-  $("item-count").textContent = isTerm ? `${index + 1} of ${terms}` : `${index - terms + 1} of ${lang.items.length - terms}`;
-  $("item-where").textContent = item.where;
+  $("item-group").textContent = isTerm ? t("key_term") : t("please_check");
+  $("item-count").textContent = isTerm ? t("count", { n: index + 1, total: terms })
+    : t("count", { n: index - terms + 1, total: lang.items.length - terms });
+  $("item-where").textContent = item.where === "Website" ? t("where_web") : t("where_app");
   $("item-english").textContent = item.english;
   const current = $("item-current");
   current.textContent = item.current;
   current.lang = lang.code; current.dir = lang.dir;
-  $("item-note").textContent = item.note || (isTerm ? "Used on many screens of the app. Is this the word you'd expect?" : "");
+  $("item-note").textContent = item.note || (isTerm ? t("term_note") : "");
+  $("item-note").lang = item.note ? "en" : uiLang;
 
   const suggestion = $("suggestion");
   suggestion.value = answer?.suggestion ?? item.current;
@@ -82,6 +136,10 @@ function renderItem() {
   $("back").disabled = false;
   progress(index / (lang.items.length + 1));
   (saved.at ??= {})[lang.code] = index; persist();
+  rerender = () => {
+    const status = currentStatus(), text = $("suggestion").value, comment = $("comment").value;
+    renderItem(); select(status, false); $("suggestion").value = text; $("comment").value = comment;
+  };
   show("screen-item");
   document.querySelector(".choice")?.focus({ preventScroll: true });
 }
@@ -108,7 +166,7 @@ function checkPlaceholders() {
   if (!item || currentStatus() !== "change") { warn.hidden = true; return; }
   const ok = specs($("suggestion").value) === specs(item.current);
   warn.hidden = ok;
-  if (!ok) warn.textContent = `Keep the placeholders exactly as in the current text (${[...item.current.matchAll(SPEC)].map((m) => m[0]).join(" ") || "none"}): the app fills in names, amounts and dates there.`;
+  if (!ok) warn.textContent = t("placeholder_warn", { list: [...item.current.matchAll(SPEC)].map((m) => m[0]).join(" ") || t("none") });
 }
 
 function saveItem() {
@@ -138,9 +196,14 @@ function back() {
 // MARK: Anything else, then send
 
 function renderOther() {
-  $("site-link").href = lang.site;
+  const [before, after] = t(lang.has_site === false ? "other_lede_english" : "other_lede").split("{link}");
+  const link = document.createElement("a");
+  link.href = lang.site; link.target = "_blank"; link.rel = "noopener"; link.textContent = t("open_tab");
+  $("other-lede").replaceChildren(before ?? "", link, after ?? "");
   $("other").value = saved.other?.[lang.code] ?? "";
+  $("other").lang = lang.code; $("other").dir = lang.dir;
   progress(lang.items.length / (lang.items.length + 1));
+  rerender = () => { saveOther(); renderOther(); };
   show("screen-other");
   $("other").focus({ preventScroll: true });
 }
@@ -187,9 +250,8 @@ function report() {
 function renderSend() {
   saveOther();
   const c = counts();
-  $("summary").textContent = `You reviewed ${lang.items.length - c.open} of ${lang.items.length} items in ${lang.name}: ` +
-    `${c.ok} look right, ${c.change} with a suggested change, ${c.unsure} not sure.` +
-    (c.open ? ` ${c.open} are still unanswered; you can go back to them below.` : "");
+  $("summary").textContent = t("summary", { done: lang.items.length - c.open, total: lang.items.length,
+    ok: c.ok, change: c.change, unsure: c.unsure }) + (c.open ? ` ${t("summary_open", { open: c.open })}` : "");
   const text = report();
   $("answers-text").value = text;
   const title = `Translation review: ${lang.name}${saved.reviewer ? ` (${saved.reviewer})` : ""}`;
@@ -210,12 +272,14 @@ function renderSend() {
     const status = all[item.id]?.status;
     b.innerHTML = `<span class="key"></span><span class="pill ${status || ""}"></span>`;
     b.querySelector(".key").textContent = item.english;
-    b.querySelector(".pill").textContent = { ok: "Looks right", change: "Change", unsure: "Not sure" }[status] || "Not answered";
+    b.querySelector(".key").lang = "en";
+    b.querySelector(".pill").textContent = { ok: t("looks_right"), change: t("pill_change"), unsure: t("not_sure") }[status] || t("pill_open");
     b.addEventListener("click", () => { index = i; renderItem(); });
     li.append(b);
     return li;
   }));
   progress(1);
+  rerender = renderSend;
   show("screen-send");
 }
 
@@ -229,7 +293,7 @@ async function copyAnswers(message) {
     const details = document.querySelector("#screen-send details");
     details.open = true;
     $("answers-text").focus(); $("answers-text").select();
-    $("send-status").textContent = "Couldn't copy automatically. The text is selected below: copy it with your keyboard or menu.";
+    $("send-status").textContent = t("copy_failed");
     return false;
   }
 }
@@ -244,14 +308,15 @@ function wire() {
   $("reviewer").addEventListener("change", () => { saved.reviewer = $("reviewer").value.trim(); persist(); });
   $("other-back").addEventListener("click", () => { saveOther(); index = lang.items.length - 1; renderItem(); });
   $("other-next").addEventListener("click", renderSend);
-  $("send-copy").addEventListener("click", () => copyAnswers("Copied. Paste them into an email or message."));
+  $("send-copy").addEventListener("click", () => copyAnswers(t("copied")));
   $("send-github").addEventListener("click", (event) => {
     if ($("send-github").dataset.copyFirst === "true") {
-      copyAnswers("Copied. In the GitHub issue, paste them over the placeholder text, then press Submit new issue.");
+      copyAnswers(t("copied_github"));
     }
     void event;
   });
   $("restart").addEventListener("click", renderStart);
+  $("ui-lang").addEventListener("change", () => setLanguage($("ui-lang").value, true));
 
   document.addEventListener("keydown", (event) => {
     if ($("screen-item").hidden || event.metaKey || event.ctrlKey || event.altKey) {
@@ -270,9 +335,15 @@ function wire() {
   });
 }
 
-fetch("data.json")
-  .then((r) => { if (!r.ok) throw new Error(r.status); return r.json(); })
-  .then((json) => { data = json; wire(); renderStart(); })
+const getJSON = (url) => fetch(url).then((r) => { if (!r.ok) throw new Error(r.status); return r.json(); });
+Promise.all([getJSON("data.json"), getJSON("ui.json")])
+  .then(([json, texts]) => {
+    data = json; ui = texts;
+    renderLanguagePicker(); wire(); renderStart(); setLanguage(guessLanguage());
+  })
   .catch(() => {
-    $("app").innerHTML = '<p class="lede">The review couldn’t load. Check your connection and reload the page.</p>';
+    const message = document.createElement("p");
+    message.className = "lede";
+    message.textContent = ui ? t("load_failed") : "The review couldn’t load. Check your connection and reload the page.";
+    $("app").replaceChildren(message);
   });
