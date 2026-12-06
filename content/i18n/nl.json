@@ -1,6 +1,10 @@
 {
   "language_name": "Nederlands",
   "language_menu": "Taal",
+  "region_europe": "Europa",
+  "region_asia": "Azië",
+  "region_americas": "Amerika",
+  "region_middle_east": "Midden-Oosten",
   "skip": "Naar de inhoud",
   "nav_features": "Functies",
   "nav_support": "Ondersteuning",

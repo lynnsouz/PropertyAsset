@@ -157,11 +157,22 @@ hr { border: 0; border-top: 1px solid var(--line); margin: 2rem 0; }
 .lang-menu summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
 .lang-menu summary::after { content: ""; width: .4em; height: .4em; border: solid currentColor; border-width: 0 1.5px 1.5px 0;
   transform: rotate(45deg) translateY(-2px); margin-inline-start: .1rem; }
-.lang-menu ul { position: absolute; inset-inline-end: 0; top: calc(100% + .25rem); z-index: 10; min-width: 12rem; margin: 0; padding: .35rem;
-  list-style: none; background: var(--surface); border: 1px solid var(--line); border-radius: 12px; box-shadow: var(--shadow); }
-.site-header .lang-menu ul a { display: block; padding: .55rem .75rem; border-radius: 8px; color: var(--text); }
-.site-header .lang-menu ul a:hover { background: var(--surface-2); }
-.site-header .lang-menu ul a[aria-current="true"] { color: var(--accent); font-weight: 600; }
-.site-header .lang-menu ul a[aria-current="true"]::after { content: " ✓"; }
+.lang-menu .lang-panel { position: absolute; inset-inline-end: 0; top: calc(100% + .25rem); z-index: 10;
+  display: grid; grid-template-columns: repeat(3, minmax(10rem, auto)); gap: .25rem 1rem; padding: .6rem;
+  max-height: calc(100vh - 6rem); overflow-y: auto;
+  background: var(--surface); border: 1px solid var(--line); border-radius: 12px; box-shadow: var(--shadow); }
+.lang-menu .lang-region { margin: .35rem .75rem .2rem; font-size: .72rem; font-weight: 600; letter-spacing: .06em;
+  text-transform: uppercase; color: var(--muted); }
+.lang-menu .lang-panel ul { margin: 0 0 .4rem; padding: 0; list-style: none; }
+.site-header .lang-menu .lang-panel a { display: block; padding: .4rem .75rem; border-radius: 8px; color: var(--text); white-space: nowrap; }
+.site-header .lang-menu .lang-panel a:hover { background: var(--surface-2); }
+.site-header .lang-menu .lang-panel a[aria-current="true"] { color: var(--accent); font-weight: 600; }
+.site-header .lang-menu .lang-panel a[aria-current="true"]::after { content: " ✓"; }
+/* Narrow screens: two columns, then one, pinned under the header so it never runs off the side. */
+@media (max-width: 40rem) {
+  .lang-menu { position: static; }
+  .lang-menu .lang-panel { inset-inline: .75rem; grid-template-columns: repeat(2, 1fr); max-height: 70vh; }
+}
+@media (max-width: 24rem) { .lang-menu .lang-panel { grid-template-columns: 1fr; } }
 .site-header nav { align-items: center; }
 .notice { background: var(--surface-2); border-radius: 12px; padding: .75rem 1rem; color: var(--muted); }

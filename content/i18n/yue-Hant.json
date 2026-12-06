@@ -1,6 +1,10 @@
 {
   "language_name": "粵語（繁體）",
   "language_menu": "語言",
+  "region_europe": "歐洲",
+  "region_asia": "亞洲",
+  "region_americas": "美洲",
+  "region_middle_east": "中東",
   "skip": "跳到內容",
   "nav_features": "功能",
   "nav_support": "支援",

@@ -1,6 +1,10 @@
 {
   "language_name": "Bahasa Indonesia",
   "language_menu": "Bahasa",
+  "region_europe": "Eropa",
+  "region_asia": "Asia",
+  "region_americas": "Amerika",
+  "region_middle_east": "Timur Tengah",
   "skip": "Langsung ke konten",
   "nav_features": "Fitur",
   "nav_support": "Dukungan",

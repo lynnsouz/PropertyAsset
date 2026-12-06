@@ -1,6 +1,10 @@
 {
   "language_name": "मराठी",
   "language_menu": "भाषा",
+  "region_europe": "युरोप",
+  "region_asia": "आशिया",
+  "region_americas": "अमेरिका",
+  "region_middle_east": "मध्य पूर्व",
   "skip": "मजकुराकडे जा",
   "nav_features": "वैशिष्ट्ये",
   "nav_support": "सहाय्य",

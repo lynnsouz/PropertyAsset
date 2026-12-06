@@ -1,6 +1,10 @@
 {
   "language_name": "বাংলা",
   "language_menu": "ভাষা",
+  "region_europe": "ইউরোপ",
+  "region_asia": "এশিয়া",
+  "region_americas": "আমেরিকা",
+  "region_middle_east": "মধ্যপ্রাচ্য",
   "skip": "মূল বিষয়বস্তুতে যান",
   "nav_features": "ফিচার",
   "nav_support": "সহায়তা",

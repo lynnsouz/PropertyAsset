@@ -1,6 +1,10 @@
 {
   "language_name": "Français",
   "language_menu": "Langue",
+  "region_europe": "Europe",
+  "region_asia": "Asie",
+  "region_americas": "Amériques",
+  "region_middle_east": "Moyen-Orient",
   "skip": "Aller au contenu",
   "nav_features": "Fonctionnalités",
   "nav_support": "Assistance",

@@ -1,6 +1,10 @@
 {
   "language_name": "العربية",
   "language_menu": "اللغة",
+  "region_europe": "أوروبا",
+  "region_asia": "آسيا",
+  "region_americas": "الأمريكتان",
+  "region_middle_east": "الشرق الأوسط",
   "skip": "تخطَّ إلى المحتوى",
   "nav_features": "الميزات",
   "nav_support": "الدعم",

@@ -1,6 +1,10 @@
 {
   "language_name": "Türkçe",
   "language_menu": "Dil",
+  "region_europe": "Avrupa",
+  "region_asia": "Asya",
+  "region_americas": "Amerika",
+  "region_middle_east": "Orta Doğu",
   "skip": "İçeriğe geç",
   "nav_features": "Özellikler",
   "nav_support": "Destek",

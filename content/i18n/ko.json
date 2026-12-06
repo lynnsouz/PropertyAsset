@@ -1,6 +1,10 @@
 {
   "language_name": "한국어",
   "language_menu": "언어",
+  "region_europe": "유럽",
+  "region_asia": "아시아",
+  "region_americas": "아메리카",
+  "region_middle_east": "중동",
   "skip": "본문으로 건너뛰기",
   "nav_features": "기능",
   "nav_support": "지원",

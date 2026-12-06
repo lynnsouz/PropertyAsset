@@ -1,6 +1,10 @@
 {
   "language_name": "Русский",
   "language_menu": "Язык",
+  "region_europe": "Европа",
+  "region_asia": "Азия",
+  "region_americas": "Америка",
+  "region_middle_east": "Ближний Восток",
   "skip": "Перейти к содержимому",
   "nav_features": "Возможности",
   "nav_support": "Поддержка",

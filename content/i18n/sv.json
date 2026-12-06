@@ -1,6 +1,10 @@
 {
   "language_name": "Svenska",
   "language_menu": "Språk",
+  "region_europe": "Europa",
+  "region_asia": "Asien",
+  "region_americas": "Amerika",
+  "region_middle_east": "Mellanöstern",
   "skip": "Hoppa till innehållet",
   "nav_features": "Funktioner",
   "nav_support": "Support",

@@ -1,6 +1,10 @@
 {
   "language_name": "English",
   "language_menu": "Language",
+  "region_europe": "Europe",
+  "region_asia": "Asia",
+  "region_americas": "Americas",
+  "region_middle_east": "Middle East",
   "skip": "Skip to content",
   "nav_features": "Features",
   "nav_support": "Support",

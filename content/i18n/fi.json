@@ -1,6 +1,10 @@
 {
   "language_name": "Suomi",
   "language_menu": "Kieli",
+  "region_europe": "Eurooppa",
+  "region_asia": "Aasia",
+  "region_americas": "Amerikka",
+  "region_middle_east": "Lähi-itä",
   "skip": "Siirry sisältöön",
   "nav_features": "Ominaisuudet",
   "nav_support": "Tuki",

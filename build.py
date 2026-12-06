@@ -198,18 +198,36 @@ def fill(template: str, config: dict, base: str, lang: str, t: dict[str, str]) -
     return template.replace("{{app_store_button}}", button).replace("{{contact}}", contact)
 
 
+# The language menu's groups, in its three columns: Europe; Asia; the Americas, then the Middle East.
+REGIONS = [
+    ("region_europe", ["es", "fr", "de", "it", "nl", "pl", "sv", "da", "nb", "fi", "ru", "tr"]),
+    ("region_asia", ["zh-Hans", "yue-Hant", "ja", "ko", "hi", "bn", "mr", "gu", "id"]),
+    ("region_americas", ["en", "pt-BR"]),
+    ("region_middle_east", ["ar"]),
+]
+assert sorted(code for _, codes in REGIONS for code in codes) == sorted(LANGUAGES), "every language in one region"
+
+
 def language_menu(base: str, lang: str, file: str, strings: dict) -> str:
-    """A disclosure menu (works without JavaScript) linking to this page in every language."""
+    """A disclosure menu (works without JavaScript) linking to this page in every language, grouped by region."""
     target = "" if file in ("index.html", "404.html") else file
-    items = []
-    for other in sorted(LANGUAGES, key=lambda code: strings[code]["language_name"].casefold()):
-        current = ' aria-current="true"' if other == lang else ""
-        items.append(f'<li><a href="{base}{folder(other)}{target}" lang="{other}" hreflang="{other}"{current}>'
-                     f'{strings[other]["language_name"]}</a></li>')
-    label = html.escape(strings[lang]["language_menu"])
-    return (f'<details class="lang-menu"><summary aria-label="{label}: {strings[lang]["language_name"]}">{GLOBE}'
+    t = strings[lang]
+
+    def group(key: str, codes: list[str]) -> str:
+        items = []
+        for other in sorted(codes, key=lambda code: strings[code]["language_name"].casefold()):
+            current = ' aria-current="true"' if other == lang else ""
+            items.append(f'<li><a href="{base}{folder(other)}{target}" lang="{other}" hreflang="{other}"{current}>'
+                         f'{strings[other]["language_name"]}</a></li>')
+        return (f'<p class="lang-region" id="lang-{key}">{html.escape(t[key])}</p>'
+                f'<ul aria-labelledby="lang-{key}">{"".join(items)}</ul>')
+
+    europe, asia, americas, middle_east = (group(key, codes) for key, codes in REGIONS)
+    label = html.escape(t["language_menu"])
+    return (f'<details class="lang-menu"><summary aria-label="{label}: {t["language_name"]}">{GLOBE}'
             f'<span class="lang-code">{lang.split("-")[0].upper()}</span></summary>'
-            f'<ul aria-label="{label}">{"".join(items)}</ul></details>')
+            f'<div class="lang-panel" role="group" aria-label="{label}"><div>{europe}</div><div>{asia}</div>'
+            f'<div>{americas}{middle_east}</div></div></details>')
 
 
 def navigation(home: str, current: str, t: dict[str, str]) -> str:
@@ -262,9 +280,12 @@ def main() -> None:
     review = OUT / "review"
     stamp = hashlib.sha1(b"".join((review / n).read_bytes()
                                   for n in ("review.js", "review.css", "ui.json", "data.json"))).hexdigest()[:10]
+    # The site's stylesheet is stamped the same way, on every page.
+    css_stamp = hashlib.sha1((ROOT / "assets/site.css").read_bytes()).hexdigest()[:10]
     page = (review / "index.html").read_text(encoding="utf-8")
     for name in ("review.js", "review.css"):
         page = page.replace(f'"{name}"', f'"{name}?v={stamp}"')
+    page = page.replace('"../assets/site.css"', f'"../assets/site.css?v={css_stamp}"')
     (review / "index.html").write_text(page, encoding="utf-8")
     script = (review / "review.js").read_text(encoding="utf-8")
     for name in ("data.json", "ui.json"):
@@ -295,7 +316,7 @@ def main() -> None:
                     .replace("{{dir}}", "rtl" if lang in RTL else "ltr")
                     .replace("{{year}}", str(datetime.date.today().year)))
             page = re.sub(r"\{\{t:(\w+)\}\}", lambda m: t[m.group(1)], page)
-            page = page.replace("{{home}}", home).replace("{{base}}", base)
+            page = page.replace("{{home}}", home).replace("{{base}}", base).replace("assets/site.css\"", f"assets/site.css?v={css_stamp}\"")
             assert "{{" not in page, f"{lang}/{file}: unreplaced placeholder {re.search(r'{{[^}]*}}', page).group(0)}"
             target = OUT / folder(lang) / file
             target.parent.mkdir(parents=True, exist_ok=True)

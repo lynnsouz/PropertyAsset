@@ -1,6 +1,10 @@
 {
   "language_name": "हिन्दी",
   "language_menu": "भाषा",
+  "region_europe": "यूरोप",
+  "region_asia": "एशिया",
+  "region_americas": "अमेरिका",
+  "region_middle_east": "मध्य पूर्व",
   "skip": "मुख्य सामग्री पर जाएँ",
   "nav_features": "सुविधाएँ",
   "nav_support": "सहायता",
