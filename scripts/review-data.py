@@ -137,9 +137,10 @@ EARLIER = [("pt-BR", "Portuguese (Brazil)", "ltr"), ("es", "Spanish", "ltr"), ("
            ("de", "German", "ltr"), ("it", "Italian", "ltr"), ("sv", "Swedish", "ltr"), ("da", "Danish", "ltr"),
            ("nb", "Norwegian (Bokmål)", "ltr"), ("fi", "Finnish", "ltr")]
 
-# App languages the website doesn't have yet: (code, native name, English name, direction). They skip
-# the website's strings, and their "have a look" link goes to the English site.
-APP_ONLY = [("nl", "Nederlands", "Dutch", "ltr"), ("pl", "Polski", "Polish", "ltr"), ("ko", "한국어", "Korean", "ltr"),
+# The newest languages, translated after the review notes existed: (code, native name, English name,
+# direction). A language the website doesn't have yet skips the website's strings, and its "have a look"
+# link goes to the English site.
+NEWEST = [("nl", "Nederlands", "Dutch", "ltr"), ("pl", "Polski", "Polish", "ltr"), ("ko", "한국어", "Korean", "ltr"),
             ("tr", "Türkçe", "Turkish", "ltr"), ("mr", "मराठी", "Marathi", "ltr"), ("gu", "ગુજરાતી", "Gujarati", "ltr"),
             ("yue-Hant", "粵語（繁體）", "Cantonese (Traditional)", "ltr")]
 
@@ -175,8 +176,8 @@ def main() -> None:
     languages = []
     earlier = [(code, json.loads((ROOT / f"content/i18n/{code}.json").read_text(encoding="utf-8"))["language_name"],
                 name, direction, DEFAULT_FLAGS) for code, name, direction in EARLIER]
-    app_only = [(code, native, name, direction, DEFAULT_FLAGS) for code, native, name, direction in APP_ONLY]
-    for code, native, name, direction, flagged in LANGUAGES + earlier + app_only:
+    newest = [(code, native, name, direction, DEFAULT_FLAGS) for code, native, name, direction in NEWEST]
+    for code, native, name, direction, flagged in LANGUAGES + earlier + newest:
         web_file = ROOT / f"content/i18n/{code}.json"
         web = json.loads(web_file.read_text(encoding="utf-8")) if web_file.exists() else None
         items = []

@@ -110,7 +110,8 @@ def bullets(block: list[str]) -> str:
 # MARK: - Languages
 
 # The app's languages. English is at the site root; the others in a folder named after the code.
-LANGUAGES = ["en", "pt-BR", "es", "fr", "de", "it", "sv", "da", "nb", "fi", "ar", "zh-Hans", "hi", "bn", "id", "ja", "ru"]
+LANGUAGES = ["en", "pt-BR", "es", "fr", "de", "it", "sv", "da", "nb", "fi", "ar", "zh-Hans", "hi", "bn", "id", "ja", "ru",
+             "nl", "pl", "ko", "tr", "mr", "gu", "yue-Hant"]
 # Written right to left: the page gets dir="rtl" and the stylesheet uses logical (start/end) properties.
 RTL = {"ar"}
 GLOBE = ('<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" '
@@ -139,8 +140,11 @@ def load_strings() -> dict[str, dict[str, str]]:
 # MARK: - Pages
 
 def shots(base: str, lang: str, name: str) -> str:
-    """This language's screenshot folder (the app captured in that language); fails if a capture is missing."""
+    """This language's screenshot folder (the app captured in that language); fails if a capture is missing.
+    A language with no screenshots yet uses the English ones until they are captured (scripts/sync.sh)."""
     folder = f"assets/images/screenshots/{lang.lower()}"
+    if not (ROOT / folder).is_dir():
+        folder = "assets/images/screenshots/en"
     for appearance in ("light", "dark"):
         assert (ROOT / folder / f"{name}-{appearance}.jpg").exists(), f"missing {folder}/{name}-{appearance}.jpg (scripts/sync.sh)"
     return base + folder

@@ -4602,8 +4602,8 @@
    "native": "Nederlands",
    "name": "Dutch",
    "dir": "ltr",
-   "site": "https://propertyasset.space/",
-   "has_site": false,
+   "site": "https://propertyasset.space/nl/",
+   "has_site": true,
    "reviewed": null,
    "items": [
     {
@@ -4747,6 +4747,26 @@
      "plural": false
     },
     {
+     "id": "03beb5bd7b",
+     "group": "check",
+     "where": "Website",
+     "key": "hero_title",
+     "english": "Every property, every owner, every cent. In one place.",
+     "current": "Elk pand, elke eigenaar, elke cent. Op één plek.",
+     "note": "The website's headline: the same idiom.",
+     "plural": false
+    },
+    {
+     "id": "7942babf71",
+     "group": "check",
+     "where": "Website",
+     "key": "legal_english_only",
+     "english": "",
+     "current": "Dit document is voorlopig alleen in het Engels beschikbaar.",
+     "note": "Notice shown above the Privacy Policy and Terms, which are in English only.",
+     "plural": false
+    },
+    {
      "id": "67f5e907c1",
      "group": "check",
      "where": "App",
@@ -4883,8 +4903,8 @@
    "native": "Polski",
    "name": "Polish",
    "dir": "ltr",
-   "site": "https://propertyasset.space/",
-   "has_site": false,
+   "site": "https://propertyasset.space/pl/",
+   "has_site": true,
    "reviewed": null,
    "items": [
     {
@@ -5028,6 +5048,26 @@
      "plural": false
     },
     {
+     "id": "03beb5bd7b",
+     "group": "check",
+     "where": "Website",
+     "key": "hero_title",
+     "english": "Every property, every owner, every cent. In one place.",
+     "current": "Każda nieruchomość, każdy właściciel, każdy grosz. W jednym miejscu.",
+     "note": "The website's headline: the same idiom.",
+     "plural": false
+    },
+    {
+     "id": "7942babf71",
+     "group": "check",
+     "where": "Website",
+     "key": "legal_english_only",
+     "english": "",
+     "current": "Ten dokument jest na razie dostępny tylko po angielsku.",
+     "note": "Notice shown above the Privacy Policy and Terms, which are in English only.",
+     "plural": false
+    },
+    {
      "id": "67f5e907c1",
      "group": "check",
      "where": "App",
@@ -5164,8 +5204,8 @@
    "native": "한국어",
    "name": "Korean",
    "dir": "ltr",
-   "site": "https://propertyasset.space/",
-   "has_site": false,
+   "site": "https://propertyasset.space/ko/",
+   "has_site": true,
    "reviewed": null,
    "items": [
     {
@@ -5309,6 +5349,26 @@
      "plural": false
     },
     {
+     "id": "03beb5bd7b",
+     "group": "check",
+     "where": "Website",
+     "key": "hero_title",
+     "english": "Every property, every owner, every cent. In one place.",
+     "current": "모든 부동산, 모든 소유자, 모든 금액을 한 곳에서.",
+     "note": "The website's headline: the same idiom.",
+     "plural": false
+    },
+    {
+     "id": "7942babf71",
+     "group": "check",
+     "where": "Website",
+     "key": "legal_english_only",
+     "english": "",
+     "current": "이 문서는 현재 영어로만 제공됩니다.",
+     "note": "Notice shown above the Privacy Policy and Terms, which are in English only.",
+     "plural": false
+    },
+    {
      "id": "67f5e907c1",
      "group": "check",
      "where": "App",
@@ -5445,8 +5505,8 @@
    "native": "Türkçe",
    "name": "Turkish",
    "dir": "ltr",
-   "site": "https://propertyasset.space/",
-   "has_site": false,
+   "site": "https://propertyasset.space/tr/",
+   "has_site": true,
    "reviewed": null,
    "items": [
     {
@@ -5590,6 +5650,26 @@
      "plural": false
     },
     {
+     "id": "03beb5bd7b",
+     "group": "check",
+     "where": "Website",
+     "key": "hero_title",
+     "english": "Every property, every owner, every cent. In one place.",
+     "current": "Her mülk, her sahip, her kuruş. Tek bir yerde.",
+     "note": "The website's headline: the same idiom.",
+     "plural": false
+    },
+    {
+     "id": "7942babf71",
+     "group": "check",
+     "where": "Website",
+     "key": "legal_english_only",
+     "english": "",
+     "current": "Bu belge şimdilik yalnızca İngilizce olarak mevcuttur.",
+     "note": "Notice shown above the Privacy Policy and Terms, which are in English only.",
+     "plural": false
+    },
+    {
      "id": "67f5e907c1",
      "group": "check",
      "where": "App",
@@ -5726,8 +5806,8 @@
    "native": "मराठी",
    "name": "Marathi",
    "dir": "ltr",
-   "site": "https://propertyasset.space/",
-   "has_site": false,
+   "site": "https://propertyasset.space/mr/",
+   "has_site": true,
    "reviewed": null,
    "items": [
     {
@@ -5871,6 +5951,26 @@
      "plural": false
     },
     {
+     "id": "03beb5bd7b",
+     "group": "check",
+     "where": "Website",
+     "key": "hero_title",
+     "english": "Every property, every owner, every cent. In one place.",
+     "current": "प्रत्येक मालमत्ता, प्रत्येक मालक, प्रत्येक पैसा. एकाच ठिकाणी.",
+     "note": "The website's headline: the same idiom.",
+     "plural": false
+    },
+    {
+     "id": "7942babf71",
+     "group": "check",
+     "where": "Website",
+     "key": "legal_english_only",
+     "english": "",
+     "current": "हा दस्तऐवज सध्या फक्त इंग्रजीत उपलब्ध आहे.",
+     "note": "Notice shown above the Privacy Policy and Terms, which are in English only.",
+     "plural": false
+    },
+    {
      "id": "67f5e907c1",
      "group": "check",
      "where": "App",
@@ -6007,8 +6107,8 @@
    "native": "ગુજરાતી",
    "name": "Gujarati",
    "dir": "ltr",
-   "site": "https://propertyasset.space/",
-   "has_site": false,
+   "site": "https://propertyasset.space/gu/",
+   "has_site": true,
    "reviewed": null,
    "items": [
     {
@@ -6152,6 +6252,26 @@
      "plural": false
     },
     {
+     "id": "03beb5bd7b",
+     "group": "check",
+     "where": "Website",
+     "key": "hero_title",
+     "english": "Every property, every owner, every cent. In one place.",
+     "current": "દરેક મિલકત, દરેક માલિક, દરેક પૈસો. એક જ જગ્યાએ.",
+     "note": "The website's headline: the same idiom.",
+     "plural": false
+    },
+    {
+     "id": "7942babf71",
+     "group": "check",
+     "where": "Website",
+     "key": "legal_english_only",
+     "english": "",
+     "current": "આ દસ્તાવેજ હાલમાં ફક્ત અંગ્રેજીમાં ઉપલબ્ધ છે.",
+     "note": "Notice shown above the Privacy Policy and Terms, which are in English only.",
+     "plural": false
+    },
+    {
      "id": "67f5e907c1",
      "group": "check",
      "where": "App",
@@ -6288,8 +6408,8 @@
    "native": "粵語（繁體）",
    "name": "Cantonese (Traditional)",
    "dir": "ltr",
-   "site": "https://propertyasset.space/",
-   "has_site": false,
+   "site": "https://propertyasset.space/yue-hant/",
+   "has_site": true,
    "reviewed": null,
    "items": [
     {
@@ -6430,6 +6550,26 @@
      "english": "Every cent, in any currency",
      "current": "每一分錢，任何貨幣",
      "note": "Idiom. It should read naturally and not tie the app to one currency.",
+     "plural": false
+    },
+    {
+     "id": "03beb5bd7b",
+     "group": "check",
+     "where": "Website",
+     "key": "hero_title",
+     "english": "Every property, every owner, every cent. In one place.",
+     "current": "每個物業、每位業主、每一分錢，集中一處。",
+     "note": "The website's headline: the same idiom.",
+     "plural": false
+    },
+    {
+     "id": "7942babf71",
+     "group": "check",
+     "where": "Website",
+     "key": "legal_english_only",
+     "english": "",
+     "current": "呢份文件暫時只有英文版。",
+     "note": "Notice shown above the Privacy Policy and Terms, which are in English only.",
      "plural": false
     },
     {
