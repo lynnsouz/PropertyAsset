@@ -15,6 +15,7 @@ import pathlib
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 APP = pathlib.Path(os.environ.get("PA_APP_DIR", ROOT.parent / "Property Asset"))
+ANDROID = pathlib.Path(os.environ.get("PA_ANDROID_DIR", ROOT.parent / "Property Asset Android"))
 SITE = "https://propertyasset.space/"
 REPO = "lynnsouz/PropertyAsset"
 PLURAL_ORDER = ["zero", "one", "two", "few", "many", "other"]
@@ -164,6 +165,23 @@ def app_text(catalog: dict, key: str, lang: str) -> tuple[str, bool]:
     return "\n".join(f"{f}: {forms[f]['stringUnit']['value']}" for f in PLURAL_ORDER if f in forms), True
 
 
+def android_strings() -> tuple[dict, dict]:
+    """The Android app's own texts (translations/manual), which the iOS catalogs don't have: name → English,
+    and language → name → translation."""
+    import re
+    import xml.etree.ElementTree as ET
+    english = {}
+    for node in ET.parse(ANDROID / "app/src/main/res/values/strings.xml").getroot().iter("string"):
+        english[node.get("name")] = re.sub(r"\\(['\"@?])", r"\1", "".join(node.itertext()))
+    translated: dict = {}
+    for path in (ANDROID / "translations/manual").glob("*.txt"):
+        for line in path.read_text(encoding="utf-8").splitlines():
+            if line.strip() and not line.startswith("#") and "=" in line:
+                name, text = line.split("=", 1)
+                translated.setdefault(path.stem, {})[name.strip()] = text.strip()
+    return english, translated
+
+
 def item(group: str, where: str, english: str, current: str, note: str, plural: bool, key: str) -> dict:
     ident = hashlib.sha1(f"{where}:{key}".encode()).hexdigest()[:10]
     return {"id": ident, "group": group, "where": where, "key": key, "english": english,
@@ -172,6 +190,7 @@ def item(group: str, where: str, english: str, current: str, note: str, plural: 
 
 def main() -> None:
     catalog = load_catalog()
+    android_english, android = android_strings()
     english_web = json.loads((ROOT / "content/i18n/en.json").read_text(encoding="utf-8"))
     languages = []
     earlier = [(code, json.loads((ROOT / f"content/i18n/{code}.json").read_text(encoding="utf-8"))["language_name"],
@@ -193,6 +212,10 @@ def main() -> None:
             else:
                 current, plural = app_text(catalog, key, code)
                 items.append(item("check", "App", key, current, note, plural, key))
+        # Texts only the Android app has (written for it, not taken from iOS).
+        for name, current in android.get(code, {}).items():
+            if name in android_english:
+                items.append(item("check", "Android", android_english[name], current, "Only in the Android app.", False, name))
         languages.append({"code": code, "native": native, "name": name, "dir": direction,
                           "site": f"{SITE}{code.lower()}/" if web else SITE, "has_site": web is not None, "reviewed": REVIEWED.get(code), "items": items})
     out = ROOT / "review" / "data.json"

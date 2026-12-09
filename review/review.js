@@ -3,7 +3,7 @@
 
 const $ = (id) => document.getElementById(id);
 const STORE = "pa-translation-review-v1";
-const SPEC = /%(?:\d+\$)?(lld|ld|d|@|f)/g;
+const SPEC = /%(?:\d+\$)?(lld|ld|d|@|f|s)/g;
 // A GitHub "new issue" link longer than this may be cut off; past it, the issue asks for the copied answers instead.
 const MAX_URL = 7500;
 // "Send answers" calls the backend's submit_translation_review, which emails the report to support@.
@@ -123,7 +123,7 @@ function renderItem() {
   $("item-group").textContent = isTerm ? t("key_term") : t("please_check");
   $("item-count").textContent = isTerm ? t("count", { n: index + 1, total: terms })
     : t("count", { n: index - terms + 1, total: lang.items.length - terms });
-  $("item-where").textContent = item.where === "Website" ? t("where_web") : t("where_app");
+  $("item-where").textContent = item.where === "Website" ? t("where_web") : item.where === "Android" ? t("where_android") : t("where_app");
   $("item-english").textContent = item.english;
   const current = $("item-current");
   current.textContent = item.current;
