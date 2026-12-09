@@ -117,7 +117,7 @@
   "del_what_h": "Hvad bliver slettet",
   "del_what_a": "Din konto (e-mailadresse, navn, loginmetoder og totrinsbekræftelse), dine medlemskaber og de arbejdsområder, som kun du ejer, med alle deres ejendomme, transaktioner, lejere og dokumenter.",
   "del_kept_h": "Hvad bliver gemt",
-  "del_kept_a": "Arbejdsområder, du deler, forbliver hos de andre medlemmer med det indhold, du har tilføjet. Deres aktivitetshistorik beholder det navn, der blev vist dengang. Sikkerhedskopier overskrives inden for 30 dage, og anmodnings- og sikkerhedslogge gemmes i op til 90 dage. Se <a href=\"{{home}}privacy.html\">privatlivspolitikken</a>.",
+  "del_kept_a": "Arbejdsområder, du deler, forbliver hos de andre medlemmer med det indhold, du har tilføjet. Deres aktivitetshistorik beholder det navn, der blev vist dengang. Sikkerhedskopier overskrives inden for 7 dage, og anmodnings- og sikkerhedslogge gemmes i op til 90 dage. Se <a href=\"{{home}}privacy.html\">privatlivspolitikken</a>.",
   "s_language_q": "Hvordan skifter jeg appens sprog?",
   "s_language_a": "Åbn <strong>Arbejdsområde → Sprog</strong>, og vælg et sprog, eller behold enhedens. Luk appen, og åbn den igen for at bruge det.",
 

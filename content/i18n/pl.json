@@ -117,7 +117,7 @@
   "del_what_h": "Co zostanie usunięte",
   "del_what_a": "Twoje konto (adres e-mail, imię, metody logowania i weryfikacja dwuetapowa), Twoje członkostwa oraz przestrzenie robocze, których jesteś jedynym właścicielem, wraz ze wszystkimi nieruchomościami, transakcjami, najemcami i dokumentami.",
   "del_kept_h": "Co zostanie zachowane",
-  "del_kept_a": "Wspólne przestrzenie robocze pozostają u pozostałych członków, razem z dodanymi przez Ciebie treściami. Ich historia aktywności zachowuje nazwę wyświetlaną w tamtym czasie. Kopie zapasowe są nadpisywane w ciągu 30 dni, a dzienniki żądań i bezpieczeństwa są przechowywane do 90 dni. Zobacz <a href=\"{{home}}privacy.html\">politykę prywatności</a>.",
+  "del_kept_a": "Wspólne przestrzenie robocze pozostają u pozostałych członków, razem z dodanymi przez Ciebie treściami. Ich historia aktywności zachowuje nazwę wyświetlaną w tamtym czasie. Kopie zapasowe są nadpisywane w ciągu 7 dni, a dzienniki żądań i bezpieczeństwa są przechowywane do 90 dni. Zobacz <a href=\"{{home}}privacy.html\">politykę prywatności</a>.",
   "s_language_q": "Jak zmienić język aplikacji?",
   "s_language_a": "Otwórz <strong>Przestrzeń robocza → Język</strong> i wybierz język albo zostaw język urządzenia. Zamknij aplikację i otwórz ją ponownie, aby go użyć.",
 

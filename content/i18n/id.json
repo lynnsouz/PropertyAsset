@@ -117,7 +117,7 @@
   "del_what_h": "Apa yang dihapus",
   "del_what_a": "Akun Anda (alamat email, nama, metode masuk, dan verifikasi dua langkah), keanggotaan Anda, serta ruang kerja yang hanya Anda miliki, beserta semua properti, transaksi, penyewa, dan dokumennya.",
   "del_kept_h": "Apa yang disimpan",
-  "del_kept_a": "Ruang kerja yang Anda bagikan tetap dimiliki anggota lainnya, beserta konten yang Anda tambahkan. Riwayat aktivitasnya tetap menampilkan nama yang terlihat saat itu. Cadangan ditimpa dalam 30 hari, dan log permintaan serta keamanan disimpan hingga 90 hari. Lihat <a href=\"{{home}}privacy.html\">Kebijakan Privasi</a>.",
+  "del_kept_a": "Ruang kerja yang Anda bagikan tetap dimiliki anggota lainnya, beserta konten yang Anda tambahkan. Riwayat aktivitasnya tetap menampilkan nama yang terlihat saat itu. Cadangan ditimpa dalam 7 hari, dan log permintaan serta keamanan disimpan hingga 90 hari. Lihat <a href=\"{{home}}privacy.html\">Kebijakan Privasi</a>.",
   "s_language_q": "Bagaimana cara mengubah bahasa aplikasi?",
   "s_language_a": "Buka <strong>Ruang Kerja → Bahasa</strong> dan pilih bahasa, atau tetap gunakan bahasa perangkat. Tutup aplikasi lalu buka kembali untuk menggunakannya.",
 

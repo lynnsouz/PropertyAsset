@@ -117,7 +117,7 @@
   "del_what_h": "Vad som raderas",
   "del_what_a": "Ditt konto (e-postadress, namn, inloggningsmetoder och tvåstegsverifiering), dina medlemskap och de arbetsytor som bara du äger, med alla deras fastigheter, transaktioner, hyresgäster och dokument.",
   "del_kept_h": "Vad som sparas",
-  "del_kept_a": "Arbetsytor du delar finns kvar hos de andra medlemmarna, med innehållet du har lagt till. Deras aktivitetshistorik behåller namnet som visades då. Säkerhetskopior skrivs över inom 30 dagar, och begäran- och säkerhetsloggar sparas i upp till 90 dagar. Se <a href=\"{{home}}privacy.html\">integritetspolicyn</a>.",
+  "del_kept_a": "Arbetsytor du delar finns kvar hos de andra medlemmarna, med innehållet du har lagt till. Deras aktivitetshistorik behåller namnet som visades då. Säkerhetskopior skrivs över inom 7 dagar, och begäran- och säkerhetsloggar sparas i upp till 90 dagar. Se <a href=\"{{home}}privacy.html\">integritetspolicyn</a>.",
   "s_language_q": "Hur byter jag appens språk?",
   "s_language_a": "Öppna <strong>Arbetsyta → Språk</strong> och välj ett språk, eller behåll enhetens. Stäng appen och öppna den igen för att använda det.",
 

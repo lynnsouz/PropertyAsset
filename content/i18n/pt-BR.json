@@ -117,7 +117,7 @@
   "del_what_h": "O que é excluído",
   "del_what_a": "Sua conta (endereço de e-mail, nome, formas de login e verificação em duas etapas), suas participações e os espaços de trabalho dos quais você é o único proprietário, com todos os imóveis, transações, inquilinos e documentos deles.",
   "del_kept_h": "O que é mantido",
-  "del_kept_a": "Os espaços de trabalho compartilhados continuam com os outros membros, com o conteúdo que você adicionou. O histórico de atividades deles mantém o nome exibido na época. Os backups são sobrescritos em até 30 dias, e os registros de solicitações e de segurança são mantidos por até 90 dias. Veja a <a href=\"{{home}}privacy.html\">Política de Privacidade</a>.",
+  "del_kept_a": "Os espaços de trabalho compartilhados continuam com os outros membros, com o conteúdo que você adicionou. O histórico de atividades deles mantém o nome exibido na época. Os backups são sobrescritos em até 7 dias, e os registros de solicitações e de segurança são mantidos por até 90 dias. Veja a <a href=\"{{home}}privacy.html\">Política de Privacidade</a>.",
   "s_language_q": "Como mudo o idioma do app?",
   "s_language_a": "Abra <strong>Espaço de trabalho → Idioma</strong> e escolha um idioma, ou mantenha o do dispositivo. Feche o app e abra de novo para usá-lo.",
 

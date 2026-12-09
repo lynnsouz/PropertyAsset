@@ -117,7 +117,7 @@
   "del_what_h": "Wat wordt verwijderd",
   "del_what_a": "Je account (e-mailadres, naam, inlogmethoden en verificatie in twee stappen), je lidmaatschappen en de werkruimtes waarvan alleen jij eigenaar bent, met al hun panden, transacties, huurders en documenten.",
   "del_kept_h": "Wat blijft bewaard",
-  "del_kept_a": "Gedeelde werkruimtes blijven bij hun andere leden, met de inhoud die jij hebt toegevoegd. Hun activiteitengeschiedenis houdt de naam die toen werd getoond. Back-ups worden binnen 30 dagen overschreven en verzoek- en beveiligingslogboeken worden tot 90 dagen bewaard. Zie het <a href=\"{{home}}privacy.html\">privacybeleid</a>.",
+  "del_kept_a": "Gedeelde werkruimtes blijven bij hun andere leden, met de inhoud die jij hebt toegevoegd. Hun activiteitengeschiedenis houdt de naam die toen werd getoond. Back-ups worden binnen 7 dagen overschreven en verzoek- en beveiligingslogboeken worden tot 90 dagen bewaard. Zie het <a href=\"{{home}}privacy.html\">privacybeleid</a>.",
   "s_language_q": "Hoe verander ik de taal van de app?",
   "s_language_a": "Open <strong>Werkruimte → Taal</strong> en kies een taal, of houd die van het apparaat. Sluit de app en open hem opnieuw om hem te gebruiken.",
 

@@ -117,7 +117,7 @@
   "del_what_h": "Was gelöscht wird",
   "del_what_a": "Dein Konto (E-Mail-Adresse, Name, Anmeldemethoden und Zwei-Faktor-Bestätigung), deine Mitgliedschaften und die Arbeitsbereiche, die nur dir gehören, mit allen Immobilien, Buchungen, Mietern und Dokumenten darin.",
   "del_kept_h": "Was erhalten bleibt",
-  "del_kept_a": "Gemeinsam genutzte Arbeitsbereiche bleiben bei ihren anderen Mitgliedern, mit den Inhalten, die du hinzugefügt hast. Ihr Aktivitätsverlauf behält den damals angezeigten Namen. Backups werden innerhalb von 30 Tagen überschrieben, Anfrage- und Sicherheitsprotokolle bis zu 90 Tage aufbewahrt. Siehe die <a href=\"{{home}}privacy.html\">Datenschutzerklärung</a>.",
+  "del_kept_a": "Gemeinsam genutzte Arbeitsbereiche bleiben bei ihren anderen Mitgliedern, mit den Inhalten, die du hinzugefügt hast. Ihr Aktivitätsverlauf behält den damals angezeigten Namen. Backups werden innerhalb von 7 Tagen überschrieben, Anfrage- und Sicherheitsprotokolle bis zu 90 Tage aufbewahrt. Siehe die <a href=\"{{home}}privacy.html\">Datenschutzerklärung</a>.",
   "s_language_q": "Wie ändere ich die Sprache der App?",
   "s_language_a": "Öffne <strong>Arbeitsbereich → Sprache</strong> und wähle eine Sprache, oder behalte die des Geräts. Schließe die App und öffne sie erneut, um sie zu verwenden.",
 

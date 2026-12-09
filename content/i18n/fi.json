@@ -117,7 +117,7 @@
   "del_what_h": "Mitä poistetaan",
   "del_what_a": "Tilisi (sähköpostiosoite, nimi, kirjautumistavat ja kaksivaiheinen vahvistus), jäsenyytesi ja työtilat, jotka omistat yksin, kaikkine kiinteistöineen, tapahtumineen, vuokralaisineen ja asiakirjoineen.",
   "del_kept_h": "Mitä säilytetään",
-  "del_kept_a": "Jaetut työtilat jäävät niiden muille jäsenille, myös lisäämäsi sisältö. Niiden tapahtumahistoria säilyttää silloin näkyneen nimen. Varmuuskopiot korvataan 30 päivän kuluessa, ja pyyntö- ja tietoturvalokeja säilytetään enintään 90 päivää. Katso <a href=\"{{home}}privacy.html\">tietosuojaseloste</a>.",
+  "del_kept_a": "Jaetut työtilat jäävät niiden muille jäsenille, myös lisäämäsi sisältö. Niiden tapahtumahistoria säilyttää silloin näkyneen nimen. Varmuuskopiot korvataan 7 päivän kuluessa, ja pyyntö- ja tietoturvalokeja säilytetään enintään 90 päivää. Katso <a href=\"{{home}}privacy.html\">tietosuojaseloste</a>.",
   "s_language_q": "Miten vaihdan apin kielen?",
   "s_language_a": "Avaa <strong>Työtila → Kieli</strong> ja valitse kieli, tai pidä laitteen kieli. Sulje appi ja avaa se uudelleen ottaaksesi kielen käyttöön.",
 

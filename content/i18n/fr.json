@@ -117,7 +117,7 @@
   "del_what_h": "Ce qui est supprimé",
   "del_what_a": "Votre compte (adresse e-mail, nom, méthodes de connexion et validation en deux étapes), vos adhésions et les espaces de travail dont vous êtes le seul propriétaire, avec tous leurs biens, transactions, locataires et documents.",
   "del_kept_h": "Ce qui est conservé",
-  "del_kept_a": "Les espaces de travail partagés restent à leurs autres membres, avec le contenu que vous y avez ajouté. Leur historique d’activité garde le nom affiché à l’époque. Les sauvegardes sont écrasées sous 30 jours, et les journaux de requêtes et de sécurité sont conservés jusqu’à 90 jours. Voir la <a href=\"{{home}}privacy.html\">Politique de confidentialité</a>.",
+  "del_kept_a": "Les espaces de travail partagés restent à leurs autres membres, avec le contenu que vous y avez ajouté. Leur historique d’activité garde le nom affiché à l’époque. Les sauvegardes sont écrasées sous 7 jours, et les journaux de requêtes et de sécurité sont conservés jusqu’à 90 jours. Voir la <a href=\"{{home}}privacy.html\">Politique de confidentialité</a>.",
   "s_language_q": "Comment changer la langue de l’app ?",
   "s_language_a": "Ouvrez <strong>Espace de travail → Langue</strong> et choisissez une langue, ou gardez celle de l’appareil. Fermez l’app puis rouvrez-la pour l’utiliser.",
 

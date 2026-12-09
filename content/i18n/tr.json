@@ -117,7 +117,7 @@
   "del_what_h": "Neler silinir",
   "del_what_a": "Hesabınız (e-posta adresi, ad, oturum açma yöntemleri ve iki adımlı doğrulama), üyelikleriniz ve tek sahibi olduğunuz çalışma alanları, tüm mülkleri, işlemleri, kiracıları ve belgeleriyle birlikte.",
   "del_kept_h": "Neler saklanır",
-  "del_kept_a": "Paylaştığınız çalışma alanları, eklediğiniz içerikle birlikte diğer üyelerinde kalır. Etkinlik geçmişleri o sırada gösterilen adı korur. Yedekler 30 gün içinde üzerine yazılır; istek ve güvenlik kayıtları 90 güne kadar saklanır. <a href=\"{{home}}privacy.html\">Gizlilik Politikası</a>'na bakın.",
+  "del_kept_a": "Paylaştığınız çalışma alanları, eklediğiniz içerikle birlikte diğer üyelerinde kalır. Etkinlik geçmişleri o sırada gösterilen adı korur. Yedekler 7 gün içinde üzerine yazılır; istek ve güvenlik kayıtları 90 güne kadar saklanır. <a href=\"{{home}}privacy.html\">Gizlilik Politikası</a>'na bakın.",
   "s_language_q": "Uygulamanın dilini nasıl değiştiririm?",
   "s_language_a": "<strong>Çalışma alanı → Dil</strong>'i açın ve bir dil seçin ya da aygıtın dilini koruyun. Kullanmak için uygulamayı kapatıp yeniden açın.",
 

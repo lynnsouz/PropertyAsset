@@ -117,7 +117,7 @@
   "del_what_h": "Qué se elimina",
   "del_what_a": "Tu cuenta (dirección de correo, nombre, métodos de inicio de sesión y verificación en dos pasos), tus membresías y los espacios de trabajo de los que eres el único propietario, con todos sus inmuebles, transacciones, inquilinos y documentos.",
   "del_kept_h": "Qué se conserva",
-  "del_kept_a": "Los espacios de trabajo que compartes siguen con sus demás miembros, con el contenido que añadiste. Su historial de actividad conserva el nombre que se mostraba en ese momento. Las copias de seguridad se sobrescriben en un plazo de 30 días, y los registros de solicitudes y de seguridad se guardan hasta 90 días. Consulta la <a href=\"{{home}}privacy.html\">Política de privacidad</a>.",
+  "del_kept_a": "Los espacios de trabajo que compartes siguen con sus demás miembros, con el contenido que añadiste. Su historial de actividad conserva el nombre que se mostraba en ese momento. Las copias de seguridad se sobrescriben en un plazo de 7 días, y los registros de solicitudes y de seguridad se guardan hasta 90 días. Consulta la <a href=\"{{home}}privacy.html\">Política de privacidad</a>.",
   "s_language_q": "¿Cómo cambio el idioma de la app?",
   "s_language_a": "Abre <strong>Espacio de trabajo → Idioma</strong> y elige un idioma, o mantén el del dispositivo. Cierra la app y vuelve a abrirla para usarlo.",
 

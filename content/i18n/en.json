@@ -117,7 +117,7 @@
   "del_what_h": "What is deleted",
   "del_what_a": "Your account (email address, name, sign-in methods and two-step verification), your memberships, and the workspaces you own alone, with all their properties, transactions, tenants and documents.",
   "del_kept_h": "What is kept",
-  "del_kept_a": "Workspaces you share stay with their other members, with the content you added to them. Their activity history keeps the name shown at the time. Backups are overwritten within 30 days, and request and security logs are kept for up to 90 days. See the <a href=\"{{home}}privacy.html\">Privacy Policy</a>.",
+  "del_kept_a": "Workspaces you share stay with their other members, with the content you added to them. Their activity history keeps the name shown at the time. Backups are overwritten within 7 days, and request and security logs are kept for up to 90 days. See the <a href=\"{{home}}privacy.html\">Privacy Policy</a>.",
   "s_language_q": "How do I change the app's language?",
   "s_language_a": "Open <strong>Workspace → Language</strong> and choose a language, or keep the device's. Close the app and open it again to use it.",
 

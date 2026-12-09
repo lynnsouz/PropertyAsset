@@ -117,7 +117,7 @@
   "del_what_h": "Cosa viene eliminato",
   "del_what_a": "Il tuo account (indirizzo email, nome, metodi di accesso e verifica in due passaggi), le tue iscrizioni e gli spazi di lavoro di cui sei l’unico proprietario, con tutti i loro immobili, transazioni, inquilini e documenti.",
   "del_kept_h": "Cosa viene conservato",
-  "del_kept_a": "Gli spazi di lavoro condivisi restano ai loro altri membri, con i contenuti che hai aggiunto. La loro cronologia delle attività mantiene il nome mostrato allora. I backup vengono sovrascritti entro 30 giorni e i log delle richieste e di sicurezza sono conservati fino a 90 giorni. Vedi l’<a href=\"{{home}}privacy.html\">Informativa sulla privacy</a>.",
+  "del_kept_a": "Gli spazi di lavoro condivisi restano ai loro altri membri, con i contenuti che hai aggiunto. La loro cronologia delle attività mantiene il nome mostrato allora. I backup vengono sovrascritti entro 7 giorni e i log delle richieste e di sicurezza sono conservati fino a 90 giorni. Vedi l’<a href=\"{{home}}privacy.html\">Informativa sulla privacy</a>.",
   "s_language_q": "Come cambio la lingua dell’app?",
   "s_language_a": "Apri <strong>Spazio di lavoro → Lingua</strong> e scegli una lingua, oppure mantieni quella del dispositivo. Chiudi l’app e riaprila per usarla.",
 
