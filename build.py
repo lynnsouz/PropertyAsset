@@ -263,7 +263,7 @@ def main() -> None:
     strings = load_strings()
 
     sources: dict[str, tuple[str, str]] = {}  # file → (title key, body template)
-    for name in ("index", "support", "404"):
+    for name in ("index", "support", "delete-account", "404"):
         source = (ROOT / "src" / f"{name}.html").read_text(encoding="utf-8")
         title = re.match(r"<!-- title: (\w+) -->", source).group(1)
         sources[f"{name}.html"] = (title, source.split("-->", 1)[1])

@@ -5,13 +5,14 @@ Published with GitHub Pages at <https://propertyasset.space/> (DNS on Cloudflare
 
 The App Store listing links here for its **Privacy Policy URL** (`privacy.html`) and **Support URL**
 (`support.html`).
+Google Play's **account deletion URL** is `delete-account.html` (linked from Support).
 
 ## Layout
 
 ```text
 site.json            Name, description, URLs, support email, App Store link (empty until launch)
 src/layout.html      Page shell: head, header, footer
-src/*.html           Page bodies (index, support, 404)
+src/*.html           Page bodies (index, support, delete-account, 404)
 content/i18n/*.json  All site text, one file per app language (en.json is the source; every key in every file)
 content/legal/*.md   Privacy Policy and Terms, copied from the backend repo — don't edit here (English only)
 assets/              Stylesheet, icons, app screenshots (light and dark, one folder per language)
