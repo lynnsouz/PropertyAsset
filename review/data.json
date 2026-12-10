@@ -17244,7 +17244,7 @@
    "dir": "ltr",
    "site": "https://propertyasset.space/nl/",
    "has_site": true,
-   "reviewed": null,
+   "reviewed": "2026-12-10",
    "items": [
     {
      "id": "eebb95a1a0",
@@ -17252,7 +17252,7 @@
      "where": "App",
      "key": "Properties",
      "english": "Properties",
-     "current": "Woningen",
+     "current": "Panden",
      "note": "",
      "plural": false
     },
@@ -17302,7 +17302,7 @@
      "where": "App",
      "key": "Recurring item",
      "english": "Recurring item",
-     "current": "Terugkerende post",
+     "current": "Terugkerend item",
      "note": "",
      "plural": false
     },
@@ -17322,7 +17322,7 @@
      "where": "App",
      "key": "Waiting for confirmation",
      "english": "Waiting for confirmation",
-     "current": "Wacht op bevestiging",
+     "current": "Wachten op bevestiging",
      "note": "",
      "plural": false
     },
@@ -17482,7 +17482,7 @@
      "where": "App",
      "key": "Rents",
      "english": "Rents",
-     "current": "Huren",
+     "current": "Huurobject",
      "note": "On a tenant's page: what the tenant rents.",
      "plural": false
     },
@@ -17542,7 +17542,7 @@
      "where": "Android",
      "key": "add_recurring",
      "english": "Add Recurring",
-     "current": "Terugkerend toevoegen",
+     "current": "Terugkerend item toevoegen",
      "note": "Only in the Android app.",
      "plural": false
     },
@@ -17572,7 +17572,7 @@
      "where": "Android",
      "key": "clear",
      "english": "Clear",
-     "current": "Wis",
+     "current": "Wissen",
      "note": "Only in the Android app.",
      "plural": false
     },
@@ -17582,7 +17582,7 @@
      "where": "Android",
      "key": "confirm_each",
      "english": "Confirm each one before it counts",
-     "current": "Elk item bevestigen voordat het meetelt",
+     "current": "Bevestig elk item voordat het meetelt",
      "note": "Only in the Android app.",
      "plural": false
     },
@@ -17722,7 +17722,7 @@
      "where": "Android",
      "key": "error_sample_exists",
      "english": "You already have a sample portfolio.",
-     "current": "Je hebt al een voorbeeldportefeuille.",
+     "current": "Je hebt al een voorbeeldportfolio.",
      "note": "Only in the Android app.",
      "plural": false
     },
@@ -17782,7 +17782,7 @@
      "where": "Android",
      "key": "no_properties",
      "english": "No properties yet. Add your first one with the + button.",
-     "current": "Nog geen panden. Voeg je eerste toe met de knop +.",
+     "current": "Nog geen panden. Voeg je eerste toe met de +-knop.",
      "note": "Only in the Android app.",
      "plural": false
     },
@@ -17792,7 +17792,7 @@
      "where": "Android",
      "key": "no_recurring",
      "english": "Nothing recurring yet. Add rent, mortgage payments or fees that repeat.",
-     "current": "Nog niets terugkerends. Voeg huur, hypotheeklasten of terugkerende kosten toe.",
+     "current": "Nog geen terugkerende items. Voeg huur, hypotheeklasten of andere vaste kosten toe.",
      "note": "Only in the Android app.",
      "plural": false
     },
@@ -17812,7 +17812,7 @@
      "where": "Android",
      "key": "onboarding_message",
      "english": "Create a workspace for your properties, or look around a sample portfolio first.",
-     "current": "Maak een werkruimte voor je panden aan, of bekijk eerst een voorbeeldportefeuille.",
+     "current": "Maak een werkruimte voor je panden aan, of bekijk eerst een voorbeeldportfolio.",
      "note": "Only in the Android app.",
      "plural": false
     },
@@ -17912,7 +17912,7 @@
      "where": "Android",
      "key": "try_sample",
      "english": "Try a Sample Portfolio",
-     "current": "Probeer een voorbeeldportefeuille",
+     "current": "Probeer een voorbeeldportfolio",
      "note": "Only in the Android app.",
      "plural": false
     },
@@ -17922,7 +17922,7 @@
      "where": "Android",
      "key": "unarchive",
      "english": "Unarchive",
-     "current": "Dearchiveer",
+     "current": "Uit archief halen",
      "note": "Only in the Android app.",
      "plural": false
     },
@@ -17952,7 +17952,7 @@
      "where": "Android",
      "key": "waiting_explanation",
      "english": "Waiting items aren't counted in totals until they're marked as paid or received.",
-     "current": "Wachtende items tellen pas mee in de totalen als ze als betaald of ontvangen zijn gemarkeerd.",
+     "current": "Wachtende items tellen pas mee in het totaal wanneer ze als betaald of ontvangen zijn gemarkeerd.",
      "note": "Only in the Android app.",
      "plural": false
     },
@@ -18002,7 +18002,7 @@
      "where": "Android",
      "key": "two_step_code_sent",
      "english": "Code sent. It may take a minute to arrive.",
-     "current": "Code verstuurd. Het kan een minuut duren voordat hij aankomt.",
+     "current": "Code verstuurd. Het kan een minuutje duren voordat deze aankomt.",
      "note": "Only in the Android app.",
      "plural": false
     },
@@ -18012,7 +18012,7 @@
      "where": "Android",
      "key": "two_step_use_email",
      "english": "Email me a code instead",
-     "current": "Mail me in plaats daarvan een code",
+     "current": "Mail me liever een code",
      "note": "Only in the Android app.",
      "plural": false
     },
@@ -18092,7 +18092,7 @@
      "where": "Android",
      "key": "add_tenant_first",
      "english": "Add a tenant first (Tenants tab, + button).",
-     "current": "Voeg eerst een huurder toe (tabblad Huurders, knop +).",
+     "current": "Voeg eerst een huurder toe (tabblad Huurders, +-knop).",
      "note": "Only in the Android app.",
      "plural": false
     },
@@ -18112,7 +18112,7 @@
      "where": "Android",
      "key": "error_no_viewer",
      "english": "No app on this device can open this file. Try Share instead.",
-     "current": "Geen app op dit apparaat kan dit bestand openen. Probeer in plaats daarvan Deel.",
+     "current": "Geen app op dit apparaat kan dit bestand openen. Gebruik liever Deel.",
      "note": "Only in the Android app.",
      "plural": false
     },
@@ -18212,7 +18212,7 @@
      "where": "Android",
      "key": "tax_settings_not_shared",
      "english": "Couldn't save the tax form for everyone in this workspace.",
-     "current": "Kan het belastingformulier niet voor iedereen in deze werkruimte bewaren.",
+     "current": "Kan het belastingformulier niet bewaren voor iedereen in deze werkruimte.",
      "note": "Only in the Android app.",
      "plural": false
     },
@@ -18262,7 +18262,7 @@
      "where": "Android",
      "key": "app_lock_offer_message",
      "english": "Your properties and finances stay private even if someone else picks up your phone. You can change this anytime in Settings → App Lock.",
-     "current": "Je woningen en financiën blijven privé, ook als iemand anders je telefoon pakt. Je kunt dit altijd wijzigen via Instellingen → App-vergrendeling.",
+     "current": "Je panden en financiën blijven privé, ook als iemand anders je telefoon pakt. Je kunt dit altijd wijzigen via Instellingen → App-vergrendeling.",
      "note": "Only in the Android app.",
      "plural": false
     },
@@ -18302,7 +18302,7 @@
      "where": "Android",
      "key": "authenticator_apps_android",
      "english": "Authenticator apps include Google Authenticator, Authy and Apple Passwords. If you don't have your phone, you can still get a code by email.",
-     "current": "Authenticator-apps zijn onder andere Google Authenticator, Authy en Wachtwoorden van Apple. Als je je telefoon niet bij je hebt, kun je nog steeds een code per e-mail krijgen.",
+     "current": "Authenticator-apps zijn onder andere Google Authenticator, Authy en Wachtwoorden van Apple. Als je je telefoon niet bij je hebt, kun je nog steeds een code per e-mail ontvangen.",
      "note": "Only in the Android app.",
      "plural": false
     },

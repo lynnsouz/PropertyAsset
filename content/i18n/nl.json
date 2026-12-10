@@ -22,7 +22,7 @@
   "app_store_download": "Download in de App Store",
   "see_what": "Bekijk wat het doet",
   "platforms": "Voor iPhone, iPad en Mac · iOS 18.1 of nieuwer · 24 talen · Gratis",
-  "shot_dashboard": "Dashboard met portefeuillewaarde, netto-inkomen, inkomsten en uitgaven",
+  "shot_dashboard": "Dashboard met portfoliowaarde, netto-inkomen, inkomsten en uitgaven",
 
   "features_title": "Gemaakt voor mensen die samen vastgoed bezitten",
   "features_lede": "Spreadsheets lopen vast zodra er een tweede eigenaar, een tweede valuta of een tweede eenheid bij komt. Property Asset is rond alle drie gebouwd.",
@@ -105,7 +105,7 @@
   "s_deleted_q": "Ik heb per ongeluk iets verwijderd",
   "s_deleted_a": "Verwijderde panden, transacties en documenten blijven 30 dagen in <strong>Werkruimte → Onlangs verwijderd</strong>. Eigenaren en beheerders kunnen ze daar terugzetten.",
   "s_export_q": "Hoe exporteer ik mijn gegevens?",
-  "s_export_a": "De deelknop op het Dashboard exporteert het rapport als CSV. <strong>Werkruimte → Exporteer gegevens</strong> maakt een ZIP-bestand met spreadsheets van panden, transacties, terugkerende posten en leden, plus elk geüpload document.",
+  "s_export_a": "De deelknop op het Dashboard exporteert het rapport als CSV. <strong>Werkruimte → Exporteer gegevens</strong> maakt een ZIP-bestand met spreadsheets van panden, transacties, terugkerende items en leden, plus elk geüpload document.",
   "s_account_q": "Hoe verwijder ik mijn account?",
   "s_account_a": "Ga op iPhone en iPad naar <strong>Werkruimte → Verwijder account</strong>, op Android naar <strong>Instellingen → Verwijder account</strong>. Ben je eigenaar van een werkruimte die anderen gebruiken, draag dan eerst het eigendom over: open de werkruimte, ga naar Leden en kies Eigendom overdragen. Zonder de app: zie <a href=\"{{home}}delete-account.html\">Je account verwijderen</a>.",
   "del_title": "Je account verwijderen",
