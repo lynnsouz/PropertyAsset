@@ -32,19 +32,26 @@ function t(key, vars = {}) {
   const text = ui?.[uiLang]?.[key] ?? ui?.en?.[key] ?? key;
   return text.replace(/\{(\w+)\}/g, (m, name) => (name in vars ? String(vars[name]) : m));
 }
-// The app links here with ?lang=<its language> (Workspace → Settings): that language is shown first.
-const linked = new URLSearchParams(location.search).get("lang");
+// The best of `codes` for a language tag: exact, Cantonese for Chinese of Hong Kong/Macau, else the same base language.
+function matchCode(wanted, codes) {
+  const w = String(wanted || "").toLowerCase();
+  if (!w) return null;
+  const exact = codes.find((c) => c.toLowerCase() === w);
+  if (exact) return exact;
+  if (w.startsWith("zh") && /hk|mo|yue|hant/.test(w) && codes.includes("yue-Hant")) return "yue-Hant";
+  if (w.startsWith("zh") && codes.includes("zh-Hans")) return "zh-Hans";
+  return codes.find((c) => c.split("-")[0].toLowerCase() === w.split("-")[0]) ?? null;
+}
+// The apps link here with ?lang=<their language> (Settings → Language): the page opens in it and lists it first.
+// Set once the data has loaded (null without the parameter, or when it's not a reviewed language).
+let linked = null;
 function guessLanguage() {
+  if (linked && ui[linked]) return linked; // the link asks for it, over an earlier choice
   if (saved.ui && ui[saved.ui]) return saved.ui;
-  if (linked && ui[linked]) return linked;
   const codes = Object.keys(ui);
   for (const wanted of navigator.languages || [navigator.language]) {
-    const w = wanted.toLowerCase();
-    const exact = codes.find((c) => c.toLowerCase() === w);
-    if (exact) return exact;
-    if (w.startsWith("zh") && /hk|mo|yue/.test(w) && ui["yue-Hant"]) return "yue-Hant";
-    const base = codes.find((c) => c.split("-")[0].toLowerCase() === w.split("-")[0]);
-    if (base) return base;
+    const code = matchCode(wanted, codes);
+    if (code) return code;
   }
   return "en";
 }
@@ -111,7 +118,7 @@ function start(l) {
   lang = l;
   persist();
   // Show the page in the language being reviewed, unless the reviewer picked a page language.
-  if (!saved.ui && ui[l.code]) setLanguage(l.code);
+  if ((!saved.ui || l.code === linked) && ui[l.code]) setLanguage(l.code);
   const resumeAt = saved.at?.[l.code] ?? 0;
   index = Math.min(resumeAt, l.items.length - 1);
   renderItem();
@@ -378,6 +385,7 @@ const getJSON = (url) => fetch(url).then((r) => { if (!r.ok) throw new Error(r.s
 Promise.all([getJSON("data.json"), getJSON("ui.json")])
   .then(([json, texts]) => {
     data = json; ui = texts;
+    linked = matchCode(new URLSearchParams(location.search).get("lang"), data.languages.map((l) => l.code));
     renderLanguagePicker(); wire(); renderStart(); setLanguage(guessLanguage());
   })
   .catch(() => {
