@@ -4,7 +4,7 @@
   {
    "code": "ar",
    "native": "العربية",
-   "name": "two_step_offer_body",
+   "name": "Arabic",
    "dir": "rtl",
    "site": "https://propertyasset.space/ar/",
    "has_site": true,
@@ -331,16 +331,6 @@
      "plural": false
     },
     {
-     "id": "3d60be15a5",
-     "group": "check",
-     "where": "Android",
-     "key": "currency",
-     "english": "Currency (e.g. USD)",
-     "current": "العملة (مثل SAR)",
-     "note": "Only in the Android app.",
-     "plural": false
-    },
-    {
      "id": "930bce208f",
      "group": "check",
      "where": "Android",
@@ -451,42 +441,12 @@
      "plural": false
     },
     {
-     "id": "4dbe7d01cb",
-     "group": "check",
-     "where": "Android",
-     "key": "expenses_amount",
-     "english": "Expenses %1$s",
-     "current": "المصروفات %1$s",
-     "note": "Only in the Android app.",
-     "plural": false
-    },
-    {
-     "id": "672a659e16",
-     "group": "check",
-     "where": "Android",
-     "key": "income_amount",
-     "english": "Income %1$s",
-     "current": "الدخل %1$s",
-     "note": "Only in the Android app.",
-     "plural": false
-    },
-    {
      "id": "32ed3ce8cf",
      "group": "check",
      "where": "Android",
      "key": "monthly",
      "english": "By month",
      "current": "حسب الشهر",
-     "note": "Only in the Android app.",
-     "plural": false
-    },
-    {
-     "id": "1d7ddff7ca",
-     "group": "check",
-     "where": "Android",
-     "key": "net_amount",
-     "english": "Net %1$s",
-     "current": "الصافي %1$s",
      "note": "Only in the Android app.",
      "plural": false
     },
@@ -547,16 +507,6 @@
      "key": "paid_or_received",
      "english": "Paid or received",
      "current": "مدفوع أو مستلم",
-     "note": "Only in the Android app.",
-     "plural": false
-    },
-    {
-     "id": "75d157ab33",
-     "group": "check",
-     "where": "Android",
-     "key": "password_rules",
-     "english": "At least 8 characters, with an uppercase letter, a lowercase letter and a number.",
-     "current": "8 أحرف على الأقل، تتضمن حرفًا كبيرًا وحرفًا صغيرًا ورقمًا.",
      "note": "Only in the Android app.",
      "plural": false
     },
@@ -661,16 +611,6 @@
      "plural": false
     },
     {
-     "id": "e21882a45d",
-     "group": "check",
-     "where": "Android",
-     "key": "units_value",
-     "english": "Units: %1$s",
-     "current": "الوحدات: %1$s",
-     "note": "Only in the Android app.",
-     "plural": false
-    },
-    {
      "id": "cfad800ce6",
      "group": "check",
      "where": "Android",
@@ -687,16 +627,6 @@
      "key": "workspaces",
      "english": "Workspaces",
      "current": "مساحات العمل",
-     "note": "Only in the Android app.",
-     "plural": false
-    },
-    {
-     "id": "dec4605078",
-     "group": "check",
-     "where": "Android",
-     "key": "yield_amount",
-     "english": "Yield %1$s",
-     "current": "العائد %1$s",
      "note": "Only in the Android app.",
      "plural": false
     },
@@ -1049,13 +979,43 @@
      "current": "مع التحقق بخطوتين، لا يستطيع من يعرف كلمة السر فتح حسابك: يحتاج كل تسجيل دخول أيضًا إلى رمز من بريدك الإلكتروني أو من تطبيق مصادقة، مثل Google Authenticator. يمكنك تغيير ذلك في أي وقت من الإعدادات ← التحقق بخطوتين.",
      "note": "Only in the Android app.",
      "plural": false
+    },
+    {
+     "id": "4def2fc57e",
+     "group": "check",
+     "where": "Android",
+     "key": "translation_review_title",
+     "english": "Open browser?",
+     "current": "فتح المتصفح؟",
+     "note": "Only in the Android app.",
+     "plural": false
+    },
+    {
+     "id": "119ddf6c82",
+     "group": "check",
+     "where": "Android",
+     "key": "translation_review_open",
+     "english": "Open browser",
+     "current": "فتح المتصفح",
+     "note": "Only in the Android app.",
+     "plural": false
+    },
+    {
+     "id": "64a14247bf",
+     "group": "check",
+     "where": "Android",
+     "key": "translation_review_message",
+     "english": "The translation review page opens in your browser, outside Property Asset.",
+     "current": "تُفتح صفحة مراجعة الترجمة في المتصفح، خارج Property Asset.",
+     "note": "Only in the Android app.",
+     "plural": false
     }
    ]
   },
   {
    "code": "zh-Hans",
    "native": "简体中文",
-   "name": "two_step_offer_body",
+   "name": "Chinese (Simplified)",
    "dir": "ltr",
    "site": "https://propertyasset.space/zh-hans/",
    "has_site": true,
@@ -1402,16 +1362,6 @@
      "plural": false
     },
     {
-     "id": "3d60be15a5",
-     "group": "check",
-     "where": "Android",
-     "key": "currency",
-     "english": "Currency (e.g. USD)",
-     "current": "货币（例如 CNY）",
-     "note": "Only in the Android app.",
-     "plural": false
-    },
-    {
      "id": "930bce208f",
      "group": "check",
      "where": "Android",
@@ -1522,42 +1472,12 @@
      "plural": false
     },
     {
-     "id": "4dbe7d01cb",
-     "group": "check",
-     "where": "Android",
-     "key": "expenses_amount",
-     "english": "Expenses %1$s",
-     "current": "支出 %1$s",
-     "note": "Only in the Android app.",
-     "plural": false
-    },
-    {
-     "id": "672a659e16",
-     "group": "check",
-     "where": "Android",
-     "key": "income_amount",
-     "english": "Income %1$s",
-     "current": "收入 %1$s",
-     "note": "Only in the Android app.",
-     "plural": false
-    },
-    {
      "id": "32ed3ce8cf",
      "group": "check",
      "where": "Android",
      "key": "monthly",
      "english": "By month",
      "current": "按月",
-     "note": "Only in the Android app.",
-     "plural": false
-    },
-    {
-     "id": "1d7ddff7ca",
-     "group": "check",
-     "where": "Android",
-     "key": "net_amount",
-     "english": "Net %1$s",
-     "current": "净额 %1$s",
      "note": "Only in the Android app.",
      "plural": false
     },
@@ -1618,16 +1538,6 @@
      "key": "paid_or_received",
      "english": "Paid or received",
      "current": "已付款或已收款",
-     "note": "Only in the Android app.",
-     "plural": false
-    },
-    {
-     "id": "75d157ab33",
-     "group": "check",
-     "where": "Android",
-     "key": "password_rules",
-     "english": "At least 8 characters, with an uppercase letter, a lowercase letter and a number.",
-     "current": "至少 8 个字符，包含大写字母、小写字母和数字。",
      "note": "Only in the Android app.",
      "plural": false
     },
@@ -1732,16 +1642,6 @@
      "plural": false
     },
     {
-     "id": "e21882a45d",
-     "group": "check",
-     "where": "Android",
-     "key": "units_value",
-     "english": "Units: %1$s",
-     "current": "单元：%1$s",
-     "note": "Only in the Android app.",
-     "plural": false
-    },
-    {
      "id": "cfad800ce6",
      "group": "check",
      "where": "Android",
@@ -1758,16 +1658,6 @@
      "key": "workspaces",
      "english": "Workspaces",
      "current": "工作区",
-     "note": "Only in the Android app.",
-     "plural": false
-    },
-    {
-     "id": "dec4605078",
-     "group": "check",
-     "where": "Android",
-     "key": "yield_amount",
-     "english": "Yield %1$s",
-     "current": "收益率 %1$s",
      "note": "Only in the Android app.",
      "plural": false
     },
@@ -2120,13 +2010,43 @@
      "current": "开启两步验证后，即使有人知道你的密码，也无法打开你的账户：每次登录还需要来自电子邮件或验证器应用（如 Google Authenticator）的验证码。你可以随时在“设置 → 两步验证”中更改此设置。",
      "note": "Only in the Android app.",
      "plural": false
+    },
+    {
+     "id": "4def2fc57e",
+     "group": "check",
+     "where": "Android",
+     "key": "translation_review_title",
+     "english": "Open browser?",
+     "current": "打开浏览器？",
+     "note": "Only in the Android app.",
+     "plural": false
+    },
+    {
+     "id": "119ddf6c82",
+     "group": "check",
+     "where": "Android",
+     "key": "translation_review_open",
+     "english": "Open browser",
+     "current": "打开浏览器",
+     "note": "Only in the Android app.",
+     "plural": false
+    },
+    {
+     "id": "64a14247bf",
+     "group": "check",
+     "where": "Android",
+     "key": "translation_review_message",
+     "english": "The translation review page opens in your browser, outside Property Asset.",
+     "current": "翻译审校页面将在浏览器中打开，离开 Property Asset。",
+     "note": "Only in the Android app.",
+     "plural": false
     }
    ]
   },
   {
    "code": "hi",
    "native": "हिन्दी",
-   "name": "two_step_offer_body",
+   "name": "Hindi",
    "dir": "ltr",
    "site": "https://propertyasset.space/hi/",
    "has_site": true,
@@ -2463,16 +2383,6 @@
      "plural": false
     },
     {
-     "id": "3d60be15a5",
-     "group": "check",
-     "where": "Android",
-     "key": "currency",
-     "english": "Currency (e.g. USD)",
-     "current": "मुद्रा (जैसे INR)",
-     "note": "Only in the Android app.",
-     "plural": false
-    },
-    {
      "id": "930bce208f",
      "group": "check",
      "where": "Android",
@@ -2583,42 +2493,12 @@
      "plural": false
     },
     {
-     "id": "4dbe7d01cb",
-     "group": "check",
-     "where": "Android",
-     "key": "expenses_amount",
-     "english": "Expenses %1$s",
-     "current": "खर्च %1$s",
-     "note": "Only in the Android app.",
-     "plural": false
-    },
-    {
-     "id": "672a659e16",
-     "group": "check",
-     "where": "Android",
-     "key": "income_amount",
-     "english": "Income %1$s",
-     "current": "आय %1$s",
-     "note": "Only in the Android app.",
-     "plural": false
-    },
-    {
      "id": "32ed3ce8cf",
      "group": "check",
      "where": "Android",
      "key": "monthly",
      "english": "By month",
      "current": "महीने के अनुसार",
-     "note": "Only in the Android app.",
-     "plural": false
-    },
-    {
-     "id": "1d7ddff7ca",
-     "group": "check",
-     "where": "Android",
-     "key": "net_amount",
-     "english": "Net %1$s",
-     "current": "शुद्ध %1$s",
      "note": "Only in the Android app.",
      "plural": false
     },
@@ -2679,16 +2559,6 @@
      "key": "paid_or_received",
      "english": "Paid or received",
      "current": "भुगतान किया या मिला",
-     "note": "Only in the Android app.",
-     "plural": false
-    },
-    {
-     "id": "75d157ab33",
-     "group": "check",
-     "where": "Android",
-     "key": "password_rules",
-     "english": "At least 8 characters, with an uppercase letter, a lowercase letter and a number.",
-     "current": "कम से कम 8 अक्षर, जिनमें एक बड़ा अक्षर, एक छोटा अक्षर और एक अंक हो।",
      "note": "Only in the Android app.",
      "plural": false
     },
@@ -2793,16 +2663,6 @@
      "plural": false
     },
     {
-     "id": "e21882a45d",
-     "group": "check",
-     "where": "Android",
-     "key": "units_value",
-     "english": "Units: %1$s",
-     "current": "यूनिट: %1$s",
-     "note": "Only in the Android app.",
-     "plural": false
-    },
-    {
      "id": "cfad800ce6",
      "group": "check",
      "where": "Android",
@@ -2819,16 +2679,6 @@
      "key": "workspaces",
      "english": "Workspaces",
      "current": "वर्कस्पेस",
-     "note": "Only in the Android app.",
-     "plural": false
-    },
-    {
-     "id": "dec4605078",
-     "group": "check",
-     "where": "Android",
-     "key": "yield_amount",
-     "english": "Yield %1$s",
-     "current": "यील्ड %1$s",
      "note": "Only in the Android app.",
      "plural": false
     },
@@ -3181,13 +3031,43 @@
      "current": "दो-चरणीय सत्यापन के साथ, आपका पासवर्ड जानने वाला व्यक्ति भी आपका खाता नहीं खोल सकता: हर साइन इन के लिए आपके ईमेल या किसी ऑथेंटिकेटर ऐप, जैसे Google Authenticator, से एक कोड भी चाहिए। आप इसे कभी भी सेटिंग्स → दो-चरणीय सत्यापन में बदल सकते हैं।",
      "note": "Only in the Android app.",
      "plural": false
+    },
+    {
+     "id": "4def2fc57e",
+     "group": "check",
+     "where": "Android",
+     "key": "translation_review_title",
+     "english": "Open browser?",
+     "current": "ब्राउज़र खोलें?",
+     "note": "Only in the Android app.",
+     "plural": false
+    },
+    {
+     "id": "119ddf6c82",
+     "group": "check",
+     "where": "Android",
+     "key": "translation_review_open",
+     "english": "Open browser",
+     "current": "ब्राउज़र खोलें",
+     "note": "Only in the Android app.",
+     "plural": false
+    },
+    {
+     "id": "64a14247bf",
+     "group": "check",
+     "where": "Android",
+     "key": "translation_review_message",
+     "english": "The translation review page opens in your browser, outside Property Asset.",
+     "current": "अनुवाद समीक्षा पेज Property Asset के बाहर, आपके ब्राउज़र में खुलेगा।",
+     "note": "Only in the Android app.",
+     "plural": false
     }
    ]
   },
   {
    "code": "bn",
    "native": "বাংলা",
-   "name": "two_step_offer_body",
+   "name": "Bengali",
    "dir": "ltr",
    "site": "https://propertyasset.space/bn/",
    "has_site": true,
@@ -3514,16 +3394,6 @@
      "plural": false
     },
     {
-     "id": "3d60be15a5",
-     "group": "check",
-     "where": "Android",
-     "key": "currency",
-     "english": "Currency (e.g. USD)",
-     "current": "মুদ্রা (যেমন BDT)",
-     "note": "Only in the Android app.",
-     "plural": false
-    },
-    {
      "id": "930bce208f",
      "group": "check",
      "where": "Android",
@@ -3634,42 +3504,12 @@
      "plural": false
     },
     {
-     "id": "4dbe7d01cb",
-     "group": "check",
-     "where": "Android",
-     "key": "expenses_amount",
-     "english": "Expenses %1$s",
-     "current": "ব্যয় %1$s",
-     "note": "Only in the Android app.",
-     "plural": false
-    },
-    {
-     "id": "672a659e16",
-     "group": "check",
-     "where": "Android",
-     "key": "income_amount",
-     "english": "Income %1$s",
-     "current": "আয় %1$s",
-     "note": "Only in the Android app.",
-     "plural": false
-    },
-    {
      "id": "32ed3ce8cf",
      "group": "check",
      "where": "Android",
      "key": "monthly",
      "english": "By month",
      "current": "মাস অনুযায়ী",
-     "note": "Only in the Android app.",
-     "plural": false
-    },
-    {
-     "id": "1d7ddff7ca",
-     "group": "check",
-     "where": "Android",
-     "key": "net_amount",
-     "english": "Net %1$s",
-     "current": "নিট %1$s",
      "note": "Only in the Android app.",
      "plural": false
     },
@@ -3730,16 +3570,6 @@
      "key": "paid_or_received",
      "english": "Paid or received",
      "current": "পরিশোধিত বা প্রাপ্ত",
-     "note": "Only in the Android app.",
-     "plural": false
-    },
-    {
-     "id": "75d157ab33",
-     "group": "check",
-     "where": "Android",
-     "key": "password_rules",
-     "english": "At least 8 characters, with an uppercase letter, a lowercase letter and a number.",
-     "current": "কমপক্ষে ৮ অক্ষর, একটি বড় হাতের অক্ষর, একটি ছোট হাতের অক্ষর ও একটি সংখ্যাসহ।",
      "note": "Only in the Android app.",
      "plural": false
     },
@@ -3844,16 +3674,6 @@
      "plural": false
     },
     {
-     "id": "e21882a45d",
-     "group": "check",
-     "where": "Android",
-     "key": "units_value",
-     "english": "Units: %1$s",
-     "current": "ইউনিট: %1$s",
-     "note": "Only in the Android app.",
-     "plural": false
-    },
-    {
      "id": "cfad800ce6",
      "group": "check",
      "where": "Android",
@@ -3870,16 +3690,6 @@
      "key": "workspaces",
      "english": "Workspaces",
      "current": "ওয়ার্কস্পেস",
-     "note": "Only in the Android app.",
-     "plural": false
-    },
-    {
-     "id": "dec4605078",
-     "group": "check",
-     "where": "Android",
-     "key": "yield_amount",
-     "english": "Yield %1$s",
-     "current": "রিটার্ন %1$s",
      "note": "Only in the Android app.",
      "plural": false
     },
@@ -4232,13 +4042,43 @@
      "current": "দুই-ধাপে যাচাইকরণ থাকলে কেউ আপনার পাসওয়ার্ড জানলেও আপনার অ্যাকাউন্ট খুলতে পারবে না: প্রতিটি সাইন ইনে আপনার ইমেইল বা কোনো অথেন্টিকেটর অ্যাপ (যেমন Google Authenticator) থেকে একটি কোডও লাগে। সেটিংস → দুই-ধাপে যাচাইকরণ-এ গিয়ে যেকোনো সময় এটি বদলাতে পারবেন।",
      "note": "Only in the Android app.",
      "plural": false
+    },
+    {
+     "id": "4def2fc57e",
+     "group": "check",
+     "where": "Android",
+     "key": "translation_review_title",
+     "english": "Open browser?",
+     "current": "ব্রাউজার খুলবেন?",
+     "note": "Only in the Android app.",
+     "plural": false
+    },
+    {
+     "id": "119ddf6c82",
+     "group": "check",
+     "where": "Android",
+     "key": "translation_review_open",
+     "english": "Open browser",
+     "current": "ব্রাউজার খুলুন",
+     "note": "Only in the Android app.",
+     "plural": false
+    },
+    {
+     "id": "64a14247bf",
+     "group": "check",
+     "where": "Android",
+     "key": "translation_review_message",
+     "english": "The translation review page opens in your browser, outside Property Asset.",
+     "current": "অনুবাদ পর্যালোচনার পাতা ব্রাউজারে খুলবে, Property Asset-এর বাইরে।",
+     "note": "Only in the Android app.",
+     "plural": false
     }
    ]
   },
   {
    "code": "id",
    "native": "Bahasa Indonesia",
-   "name": "two_step_offer_body",
+   "name": "Indonesian",
    "dir": "ltr",
    "site": "https://propertyasset.space/id/",
    "has_site": true,
@@ -4575,16 +4415,6 @@
      "plural": false
     },
     {
-     "id": "3d60be15a5",
-     "group": "check",
-     "where": "Android",
-     "key": "currency",
-     "english": "Currency (e.g. USD)",
-     "current": "Mata uang (mis. IDR)",
-     "note": "Only in the Android app.",
-     "plural": false
-    },
-    {
      "id": "930bce208f",
      "group": "check",
      "where": "Android",
@@ -4695,42 +4525,12 @@
      "plural": false
     },
     {
-     "id": "4dbe7d01cb",
-     "group": "check",
-     "where": "Android",
-     "key": "expenses_amount",
-     "english": "Expenses %1$s",
-     "current": "Pengeluaran %1$s",
-     "note": "Only in the Android app.",
-     "plural": false
-    },
-    {
-     "id": "672a659e16",
-     "group": "check",
-     "where": "Android",
-     "key": "income_amount",
-     "english": "Income %1$s",
-     "current": "Pemasukan %1$s",
-     "note": "Only in the Android app.",
-     "plural": false
-    },
-    {
      "id": "32ed3ce8cf",
      "group": "check",
      "where": "Android",
      "key": "monthly",
      "english": "By month",
      "current": "Per bulan",
-     "note": "Only in the Android app.",
-     "plural": false
-    },
-    {
-     "id": "1d7ddff7ca",
-     "group": "check",
-     "where": "Android",
-     "key": "net_amount",
-     "english": "Net %1$s",
-     "current": "Bersih %1$s",
      "note": "Only in the Android app.",
      "plural": false
     },
@@ -4791,16 +4591,6 @@
      "key": "paid_or_received",
      "english": "Paid or received",
      "current": "Dibayar atau diterima",
-     "note": "Only in the Android app.",
-     "plural": false
-    },
-    {
-     "id": "75d157ab33",
-     "group": "check",
-     "where": "Android",
-     "key": "password_rules",
-     "english": "At least 8 characters, with an uppercase letter, a lowercase letter and a number.",
-     "current": "Minimal 8 karakter, dengan huruf besar, huruf kecil, dan angka.",
      "note": "Only in the Android app.",
      "plural": false
     },
@@ -4905,16 +4695,6 @@
      "plural": false
     },
     {
-     "id": "e21882a45d",
-     "group": "check",
-     "where": "Android",
-     "key": "units_value",
-     "english": "Units: %1$s",
-     "current": "Unit: %1$s",
-     "note": "Only in the Android app.",
-     "plural": false
-    },
-    {
      "id": "cfad800ce6",
      "group": "check",
      "where": "Android",
@@ -4931,16 +4711,6 @@
      "key": "workspaces",
      "english": "Workspaces",
      "current": "Ruang Kerja",
-     "note": "Only in the Android app.",
-     "plural": false
-    },
-    {
-     "id": "dec4605078",
-     "group": "check",
-     "where": "Android",
-     "key": "yield_amount",
-     "english": "Yield %1$s",
-     "current": "Imbal hasil %1$s",
      "note": "Only in the Android app.",
      "plural": false
     },
@@ -5293,13 +5063,43 @@
      "current": "Dengan verifikasi dua langkah, orang yang mengetahui kata sandi Anda tetap tidak bisa membuka akun Anda: setiap kali masuk juga diperlukan kode dari email atau aplikasi autentikator, seperti Google Authenticator. Anda dapat mengubahnya kapan saja di Pengaturan → Verifikasi Dua Langkah.",
      "note": "Only in the Android app.",
      "plural": false
+    },
+    {
+     "id": "4def2fc57e",
+     "group": "check",
+     "where": "Android",
+     "key": "translation_review_title",
+     "english": "Open browser?",
+     "current": "Buka browser?",
+     "note": "Only in the Android app.",
+     "plural": false
+    },
+    {
+     "id": "119ddf6c82",
+     "group": "check",
+     "where": "Android",
+     "key": "translation_review_open",
+     "english": "Open browser",
+     "current": "Buka browser",
+     "note": "Only in the Android app.",
+     "plural": false
+    },
+    {
+     "id": "64a14247bf",
+     "group": "check",
+     "where": "Android",
+     "key": "translation_review_message",
+     "english": "The translation review page opens in your browser, outside Property Asset.",
+     "current": "Halaman tinjauan terjemahan terbuka di browser, di luar Property Asset.",
+     "note": "Only in the Android app.",
+     "plural": false
     }
    ]
   },
   {
    "code": "ja",
    "native": "日本語",
-   "name": "two_step_offer_body",
+   "name": "Japanese",
    "dir": "ltr",
    "site": "https://propertyasset.space/ja/",
    "has_site": true,
@@ -5656,16 +5456,6 @@
      "plural": false
     },
     {
-     "id": "3d60be15a5",
-     "group": "check",
-     "where": "Android",
-     "key": "currency",
-     "english": "Currency (e.g. USD)",
-     "current": "通貨（例: JPY）",
-     "note": "Only in the Android app.",
-     "plural": false
-    },
-    {
      "id": "930bce208f",
      "group": "check",
      "where": "Android",
@@ -5776,42 +5566,12 @@
      "plural": false
     },
     {
-     "id": "4dbe7d01cb",
-     "group": "check",
-     "where": "Android",
-     "key": "expenses_amount",
-     "english": "Expenses %1$s",
-     "current": "支出 %1$s",
-     "note": "Only in the Android app.",
-     "plural": false
-    },
-    {
-     "id": "672a659e16",
-     "group": "check",
-     "where": "Android",
-     "key": "income_amount",
-     "english": "Income %1$s",
-     "current": "収入 %1$s",
-     "note": "Only in the Android app.",
-     "plural": false
-    },
-    {
      "id": "32ed3ce8cf",
      "group": "check",
      "where": "Android",
      "key": "monthly",
      "english": "By month",
      "current": "月別",
-     "note": "Only in the Android app.",
-     "plural": false
-    },
-    {
-     "id": "1d7ddff7ca",
-     "group": "check",
-     "where": "Android",
-     "key": "net_amount",
-     "english": "Net %1$s",
-     "current": "純額 %1$s",
      "note": "Only in the Android app.",
      "plural": false
     },
@@ -5872,16 +5632,6 @@
      "key": "paid_or_received",
      "english": "Paid or received",
      "current": "支払い済みまたは受領済み",
-     "note": "Only in the Android app.",
-     "plural": false
-    },
-    {
-     "id": "75d157ab33",
-     "group": "check",
-     "where": "Android",
-     "key": "password_rules",
-     "english": "At least 8 characters, with an uppercase letter, a lowercase letter and a number.",
-     "current": "8文字以上で、大文字・小文字・数字を含めてください。",
      "note": "Only in the Android app.",
      "plural": false
     },
@@ -5986,16 +5736,6 @@
      "plural": false
     },
     {
-     "id": "e21882a45d",
-     "group": "check",
-     "where": "Android",
-     "key": "units_value",
-     "english": "Units: %1$s",
-     "current": "ユニット: %1$s",
-     "note": "Only in the Android app.",
-     "plural": false
-    },
-    {
      "id": "cfad800ce6",
      "group": "check",
      "where": "Android",
@@ -6012,16 +5752,6 @@
      "key": "workspaces",
      "english": "Workspaces",
      "current": "ワークスペース",
-     "note": "Only in the Android app.",
-     "plural": false
-    },
-    {
-     "id": "dec4605078",
-     "group": "check",
-     "where": "Android",
-     "key": "yield_amount",
-     "english": "Yield %1$s",
-     "current": "利回り %1$s",
      "note": "Only in the Android app.",
      "plural": false
     },
@@ -6374,13 +6104,43 @@
      "current": "2段階認証をオンにすると、パスワードを知っている人でもアカウントを開けません。サインインのたびに、メールまたは認証アプリ（Google Authenticatorなど）のコードも必要になります。この設定は「設定」→「2段階認証」でいつでも変更できます。",
      "note": "Only in the Android app.",
      "plural": false
+    },
+    {
+     "id": "4def2fc57e",
+     "group": "check",
+     "where": "Android",
+     "key": "translation_review_title",
+     "english": "Open browser?",
+     "current": "ブラウザを開きますか？",
+     "note": "Only in the Android app.",
+     "plural": false
+    },
+    {
+     "id": "119ddf6c82",
+     "group": "check",
+     "where": "Android",
+     "key": "translation_review_open",
+     "english": "Open browser",
+     "current": "ブラウザを開く",
+     "note": "Only in the Android app.",
+     "plural": false
+    },
+    {
+     "id": "64a14247bf",
+     "group": "check",
+     "where": "Android",
+     "key": "translation_review_message",
+     "english": "The translation review page opens in your browser, outside Property Asset.",
+     "current": "翻訳レビューのページは Property Asset の外、ブラウザで開きます。",
+     "note": "Only in the Android app.",
+     "plural": false
     }
    ]
   },
   {
    "code": "ru",
    "native": "Русский",
-   "name": "two_step_offer_body",
+   "name": "Russian",
    "dir": "ltr",
    "site": "https://propertyasset.space/ru/",
    "has_site": true,
@@ -6697,16 +6457,6 @@
      "plural": false
     },
     {
-     "id": "3d60be15a5",
-     "group": "check",
-     "where": "Android",
-     "key": "currency",
-     "english": "Currency (e.g. USD)",
-     "current": "Валюта (например, RUB)",
-     "note": "Only in the Android app.",
-     "plural": false
-    },
-    {
      "id": "930bce208f",
      "group": "check",
      "where": "Android",
@@ -6817,42 +6567,12 @@
      "plural": false
     },
     {
-     "id": "4dbe7d01cb",
-     "group": "check",
-     "where": "Android",
-     "key": "expenses_amount",
-     "english": "Expenses %1$s",
-     "current": "Расходы %1$s",
-     "note": "Only in the Android app.",
-     "plural": false
-    },
-    {
-     "id": "672a659e16",
-     "group": "check",
-     "where": "Android",
-     "key": "income_amount",
-     "english": "Income %1$s",
-     "current": "Доходы %1$s",
-     "note": "Only in the Android app.",
-     "plural": false
-    },
-    {
      "id": "32ed3ce8cf",
      "group": "check",
      "where": "Android",
      "key": "monthly",
      "english": "By month",
      "current": "По месяцам",
-     "note": "Only in the Android app.",
-     "plural": false
-    },
-    {
-     "id": "1d7ddff7ca",
-     "group": "check",
-     "where": "Android",
-     "key": "net_amount",
-     "english": "Net %1$s",
-     "current": "Итого %1$s",
      "note": "Only in the Android app.",
      "plural": false
     },
@@ -6913,16 +6633,6 @@
      "key": "paid_or_received",
      "english": "Paid or received",
      "current": "Оплачено или получено",
-     "note": "Only in the Android app.",
-     "plural": false
-    },
-    {
-     "id": "75d157ab33",
-     "group": "check",
-     "where": "Android",
-     "key": "password_rules",
-     "english": "At least 8 characters, with an uppercase letter, a lowercase letter and a number.",
-     "current": "Не менее 8 символов, с заглавной и строчной буквой и цифрой.",
      "note": "Only in the Android app.",
      "plural": false
     },
@@ -7027,16 +6737,6 @@
      "plural": false
     },
     {
-     "id": "e21882a45d",
-     "group": "check",
-     "where": "Android",
-     "key": "units_value",
-     "english": "Units: %1$s",
-     "current": "Помещения: %1$s",
-     "note": "Only in the Android app.",
-     "plural": false
-    },
-    {
      "id": "cfad800ce6",
      "group": "check",
      "where": "Android",
@@ -7053,16 +6753,6 @@
      "key": "workspaces",
      "english": "Workspaces",
      "current": "Рабочие пространства",
-     "note": "Only in the Android app.",
-     "plural": false
-    },
-    {
-     "id": "dec4605078",
-     "group": "check",
-     "where": "Android",
-     "key": "yield_amount",
-     "english": "Yield %1$s",
-     "current": "Доходность %1$s",
      "note": "Only in the Android app.",
      "plural": false
     },
@@ -7415,13 +7105,43 @@
      "current": "С двухэтапной проверкой тот, кто узнает ваш пароль, все равно не сможет открыть аккаунт: для каждого входа нужен еще и код из письма или из приложения-аутентификатора, например Google Authenticator. Изменить это можно в любой момент в разделе «Настройки» → «Двухэтапная проверка».",
      "note": "Only in the Android app.",
      "plural": false
+    },
+    {
+     "id": "4def2fc57e",
+     "group": "check",
+     "where": "Android",
+     "key": "translation_review_title",
+     "english": "Open browser?",
+     "current": "Открыть браузер?",
+     "note": "Only in the Android app.",
+     "plural": false
+    },
+    {
+     "id": "119ddf6c82",
+     "group": "check",
+     "where": "Android",
+     "key": "translation_review_open",
+     "english": "Open browser",
+     "current": "Открыть браузер",
+     "note": "Only in the Android app.",
+     "plural": false
+    },
+    {
+     "id": "64a14247bf",
+     "group": "check",
+     "where": "Android",
+     "key": "translation_review_message",
+     "english": "The translation review page opens in your browser, outside Property Asset.",
+     "current": "Страница проверки перевода откроется в браузере, вне Property Asset.",
+     "note": "Only in the Android app.",
+     "plural": false
     }
    ]
   },
   {
    "code": "pt-BR",
    "native": "Português (Brasil)",
-   "name": "two_step_offer_body",
+   "name": "Portuguese (Brazil)",
    "dir": "ltr",
    "site": "https://propertyasset.space/pt-br/",
    "has_site": true,
@@ -7788,16 +7508,6 @@
      "plural": false
     },
     {
-     "id": "3d60be15a5",
-     "group": "check",
-     "where": "Android",
-     "key": "currency",
-     "english": "Currency (e.g. USD)",
-     "current": "Moeda (ex.: BRL)",
-     "note": "Only in the Android app.",
-     "plural": false
-    },
-    {
      "id": "930bce208f",
      "group": "check",
      "where": "Android",
@@ -7908,42 +7618,12 @@
      "plural": false
     },
     {
-     "id": "4dbe7d01cb",
-     "group": "check",
-     "where": "Android",
-     "key": "expenses_amount",
-     "english": "Expenses %1$s",
-     "current": "Despesas %1$s",
-     "note": "Only in the Android app.",
-     "plural": false
-    },
-    {
-     "id": "672a659e16",
-     "group": "check",
-     "where": "Android",
-     "key": "income_amount",
-     "english": "Income %1$s",
-     "current": "Receitas %1$s",
-     "note": "Only in the Android app.",
-     "plural": false
-    },
-    {
      "id": "32ed3ce8cf",
      "group": "check",
      "where": "Android",
      "key": "monthly",
      "english": "By month",
      "current": "Por mês",
-     "note": "Only in the Android app.",
-     "plural": false
-    },
-    {
-     "id": "1d7ddff7ca",
-     "group": "check",
-     "where": "Android",
-     "key": "net_amount",
-     "english": "Net %1$s",
-     "current": "Líquido %1$s",
      "note": "Only in the Android app.",
      "plural": false
     },
@@ -8004,16 +7684,6 @@
      "key": "paid_or_received",
      "english": "Paid or received",
      "current": "Pago ou recebido",
-     "note": "Only in the Android app.",
-     "plural": false
-    },
-    {
-     "id": "75d157ab33",
-     "group": "check",
-     "where": "Android",
-     "key": "password_rules",
-     "english": "At least 8 characters, with an uppercase letter, a lowercase letter and a number.",
-     "current": "Pelo menos 8 caracteres, com uma letra maiúscula, uma minúscula e um número.",
      "note": "Only in the Android app.",
      "plural": false
     },
@@ -8118,16 +7788,6 @@
      "plural": false
     },
     {
-     "id": "e21882a45d",
-     "group": "check",
-     "where": "Android",
-     "key": "units_value",
-     "english": "Units: %1$s",
-     "current": "Unidades: %1$s",
-     "note": "Only in the Android app.",
-     "plural": false
-    },
-    {
      "id": "cfad800ce6",
      "group": "check",
      "where": "Android",
@@ -8144,16 +7804,6 @@
      "key": "workspaces",
      "english": "Workspaces",
      "current": "Espaços de trabalho",
-     "note": "Only in the Android app.",
-     "plural": false
-    },
-    {
-     "id": "dec4605078",
-     "group": "check",
-     "where": "Android",
-     "key": "yield_amount",
-     "english": "Yield %1$s",
-     "current": "Rendimento %1$s",
      "note": "Only in the Android app.",
      "plural": false
     },
@@ -8506,13 +8156,43 @@
      "current": "Com a verificação em duas etapas, quem descobrir sua senha ainda não conseguirá abrir sua conta: cada entrada também precisa de um código do seu e-mail ou de um app autenticador, como o Google Authenticator. Você pode mudar isso a qualquer momento em Ajustes → Verificação em duas etapas.",
      "note": "Only in the Android app.",
      "plural": false
+    },
+    {
+     "id": "4def2fc57e",
+     "group": "check",
+     "where": "Android",
+     "key": "translation_review_title",
+     "english": "Open browser?",
+     "current": "Abrir o navegador?",
+     "note": "Only in the Android app.",
+     "plural": false
+    },
+    {
+     "id": "119ddf6c82",
+     "group": "check",
+     "where": "Android",
+     "key": "translation_review_open",
+     "english": "Open browser",
+     "current": "Abrir navegador",
+     "note": "Only in the Android app.",
+     "plural": false
+    },
+    {
+     "id": "64a14247bf",
+     "group": "check",
+     "where": "Android",
+     "key": "translation_review_message",
+     "english": "The translation review page opens in your browser, outside Property Asset.",
+     "current": "A página de revisão das traduções abre no navegador, fora do Property Asset.",
+     "note": "Only in the Android app.",
+     "plural": false
     }
    ]
   },
   {
    "code": "es",
    "native": "Español",
-   "name": "two_step_offer_body",
+   "name": "Spanish",
    "dir": "ltr",
    "site": "https://propertyasset.space/es/",
    "has_site": true,
@@ -8879,16 +8559,6 @@
      "plural": false
     },
     {
-     "id": "3d60be15a5",
-     "group": "check",
-     "where": "Android",
-     "key": "currency",
-     "english": "Currency (e.g. USD)",
-     "current": "Moneda (p. ej., EUR)",
-     "note": "Only in the Android app.",
-     "plural": false
-    },
-    {
      "id": "930bce208f",
      "group": "check",
      "where": "Android",
@@ -8999,42 +8669,12 @@
      "plural": false
     },
     {
-     "id": "4dbe7d01cb",
-     "group": "check",
-     "where": "Android",
-     "key": "expenses_amount",
-     "english": "Expenses %1$s",
-     "current": "Gastos %1$s",
-     "note": "Only in the Android app.",
-     "plural": false
-    },
-    {
-     "id": "672a659e16",
-     "group": "check",
-     "where": "Android",
-     "key": "income_amount",
-     "english": "Income %1$s",
-     "current": "Ingresos %1$s",
-     "note": "Only in the Android app.",
-     "plural": false
-    },
-    {
      "id": "32ed3ce8cf",
      "group": "check",
      "where": "Android",
      "key": "monthly",
      "english": "By month",
      "current": "Por mes",
-     "note": "Only in the Android app.",
-     "plural": false
-    },
-    {
-     "id": "1d7ddff7ca",
-     "group": "check",
-     "where": "Android",
-     "key": "net_amount",
-     "english": "Net %1$s",
-     "current": "Neto %1$s",
      "note": "Only in the Android app.",
      "plural": false
     },
@@ -9095,16 +8735,6 @@
      "key": "paid_or_received",
      "english": "Paid or received",
      "current": "Pagado o cobrado",
-     "note": "Only in the Android app.",
-     "plural": false
-    },
-    {
-     "id": "75d157ab33",
-     "group": "check",
-     "where": "Android",
-     "key": "password_rules",
-     "english": "At least 8 characters, with an uppercase letter, a lowercase letter and a number.",
-     "current": "Al menos 8 caracteres, con una mayúscula, una minúscula y un número.",
      "note": "Only in the Android app.",
      "plural": false
     },
@@ -9209,16 +8839,6 @@
      "plural": false
     },
     {
-     "id": "e21882a45d",
-     "group": "check",
-     "where": "Android",
-     "key": "units_value",
-     "english": "Units: %1$s",
-     "current": "Unidades: %1$s",
-     "note": "Only in the Android app.",
-     "plural": false
-    },
-    {
      "id": "cfad800ce6",
      "group": "check",
      "where": "Android",
@@ -9235,16 +8855,6 @@
      "key": "workspaces",
      "english": "Workspaces",
      "current": "Espacios de trabajo",
-     "note": "Only in the Android app.",
-     "plural": false
-    },
-    {
-     "id": "dec4605078",
-     "group": "check",
-     "where": "Android",
-     "key": "yield_amount",
-     "english": "Yield %1$s",
-     "current": "Rentabilidad %1$s",
      "note": "Only in the Android app.",
      "plural": false
     },
@@ -9597,13 +9207,43 @@
      "current": "Con la verificación en dos pasos, quien conozca tu contraseña no podrá abrir tu cuenta: cada inicio de sesión también necesita un código de tu correo o de una app de autenticación, como Google Authenticator. Puedes cambiarlo cuando quieras en Ajustes → Verificación en dos pasos.",
      "note": "Only in the Android app.",
      "plural": false
+    },
+    {
+     "id": "4def2fc57e",
+     "group": "check",
+     "where": "Android",
+     "key": "translation_review_title",
+     "english": "Open browser?",
+     "current": "¿Abrir el navegador?",
+     "note": "Only in the Android app.",
+     "plural": false
+    },
+    {
+     "id": "119ddf6c82",
+     "group": "check",
+     "where": "Android",
+     "key": "translation_review_open",
+     "english": "Open browser",
+     "current": "Abrir navegador",
+     "note": "Only in the Android app.",
+     "plural": false
+    },
+    {
+     "id": "64a14247bf",
+     "group": "check",
+     "where": "Android",
+     "key": "translation_review_message",
+     "english": "The translation review page opens in your browser, outside Property Asset.",
+     "current": "La página de revisión de traducciones se abre en tu navegador, fuera de Property Asset.",
+     "note": "Only in the Android app.",
+     "plural": false
     }
    ]
   },
   {
    "code": "fr",
    "native": "Français",
-   "name": "two_step_offer_body",
+   "name": "French",
    "dir": "ltr",
    "site": "https://propertyasset.space/fr/",
    "has_site": true,
@@ -9970,16 +9610,6 @@
      "plural": false
     },
     {
-     "id": "3d60be15a5",
-     "group": "check",
-     "where": "Android",
-     "key": "currency",
-     "english": "Currency (e.g. USD)",
-     "current": "Devise (par ex. EUR)",
-     "note": "Only in the Android app.",
-     "plural": false
-    },
-    {
      "id": "930bce208f",
      "group": "check",
      "where": "Android",
@@ -10090,42 +9720,12 @@
      "plural": false
     },
     {
-     "id": "4dbe7d01cb",
-     "group": "check",
-     "where": "Android",
-     "key": "expenses_amount",
-     "english": "Expenses %1$s",
-     "current": "Dépenses %1$s",
-     "note": "Only in the Android app.",
-     "plural": false
-    },
-    {
-     "id": "672a659e16",
-     "group": "check",
-     "where": "Android",
-     "key": "income_amount",
-     "english": "Income %1$s",
-     "current": "Revenus %1$s",
-     "note": "Only in the Android app.",
-     "plural": false
-    },
-    {
      "id": "32ed3ce8cf",
      "group": "check",
      "where": "Android",
      "key": "monthly",
      "english": "By month",
      "current": "Par mois",
-     "note": "Only in the Android app.",
-     "plural": false
-    },
-    {
-     "id": "1d7ddff7ca",
-     "group": "check",
-     "where": "Android",
-     "key": "net_amount",
-     "english": "Net %1$s",
-     "current": "Net %1$s",
      "note": "Only in the Android app.",
      "plural": false
     },
@@ -10186,16 +9786,6 @@
      "key": "paid_or_received",
      "english": "Paid or received",
      "current": "Payé ou reçu",
-     "note": "Only in the Android app.",
-     "plural": false
-    },
-    {
-     "id": "75d157ab33",
-     "group": "check",
-     "where": "Android",
-     "key": "password_rules",
-     "english": "At least 8 characters, with an uppercase letter, a lowercase letter and a number.",
-     "current": "Au moins 8 caractères, avec une majuscule, une minuscule et un chiffre.",
      "note": "Only in the Android app.",
      "plural": false
     },
@@ -10300,16 +9890,6 @@
      "plural": false
     },
     {
-     "id": "e21882a45d",
-     "group": "check",
-     "where": "Android",
-     "key": "units_value",
-     "english": "Units: %1$s",
-     "current": "Lots : %1$s",
-     "note": "Only in the Android app.",
-     "plural": false
-    },
-    {
      "id": "cfad800ce6",
      "group": "check",
      "where": "Android",
@@ -10326,16 +9906,6 @@
      "key": "workspaces",
      "english": "Workspaces",
      "current": "Espaces de travail",
-     "note": "Only in the Android app.",
-     "plural": false
-    },
-    {
-     "id": "dec4605078",
-     "group": "check",
-     "where": "Android",
-     "key": "yield_amount",
-     "english": "Yield %1$s",
-     "current": "Rendement %1$s",
      "note": "Only in the Android app.",
      "plural": false
     },
@@ -10688,13 +10258,43 @@
      "current": "Avec la validation en deux étapes, quelqu’un qui connaît votre mot de passe ne peut toujours pas ouvrir votre compte : chaque connexion demande aussi un code reçu par e-mail ou affiché dans une app d’authentification, comme Google Authenticator. Vous pouvez changer cela à tout moment dans Réglages → Validation en deux étapes.",
      "note": "Only in the Android app.",
      "plural": false
+    },
+    {
+     "id": "4def2fc57e",
+     "group": "check",
+     "where": "Android",
+     "key": "translation_review_title",
+     "english": "Open browser?",
+     "current": "Ouvrir le navigateur ?",
+     "note": "Only in the Android app.",
+     "plural": false
+    },
+    {
+     "id": "119ddf6c82",
+     "group": "check",
+     "where": "Android",
+     "key": "translation_review_open",
+     "english": "Open browser",
+     "current": "Ouvrir le navigateur",
+     "note": "Only in the Android app.",
+     "plural": false
+    },
+    {
+     "id": "64a14247bf",
+     "group": "check",
+     "where": "Android",
+     "key": "translation_review_message",
+     "english": "The translation review page opens in your browser, outside Property Asset.",
+     "current": "La page de relecture des traductions s'ouvre dans votre navigateur, en dehors de Property Asset.",
+     "note": "Only in the Android app.",
+     "plural": false
     }
    ]
   },
   {
    "code": "de",
    "native": "Deutsch",
-   "name": "two_step_offer_body",
+   "name": "German",
    "dir": "ltr",
    "site": "https://propertyasset.space/de/",
    "has_site": true,
@@ -11061,16 +10661,6 @@
      "plural": false
     },
     {
-     "id": "3d60be15a5",
-     "group": "check",
-     "where": "Android",
-     "key": "currency",
-     "english": "Currency (e.g. USD)",
-     "current": "Währung (z. B. EUR)",
-     "note": "Only in the Android app.",
-     "plural": false
-    },
-    {
      "id": "930bce208f",
      "group": "check",
      "where": "Android",
@@ -11181,42 +10771,12 @@
      "plural": false
     },
     {
-     "id": "4dbe7d01cb",
-     "group": "check",
-     "where": "Android",
-     "key": "expenses_amount",
-     "english": "Expenses %1$s",
-     "current": "Ausgaben %1$s",
-     "note": "Only in the Android app.",
-     "plural": false
-    },
-    {
-     "id": "672a659e16",
-     "group": "check",
-     "where": "Android",
-     "key": "income_amount",
-     "english": "Income %1$s",
-     "current": "Einnahmen %1$s",
-     "note": "Only in the Android app.",
-     "plural": false
-    },
-    {
      "id": "32ed3ce8cf",
      "group": "check",
      "where": "Android",
      "key": "monthly",
      "english": "By month",
      "current": "Nach Monat",
-     "note": "Only in the Android app.",
-     "plural": false
-    },
-    {
-     "id": "1d7ddff7ca",
-     "group": "check",
-     "where": "Android",
-     "key": "net_amount",
-     "english": "Net %1$s",
-     "current": "Netto %1$s",
      "note": "Only in the Android app.",
      "plural": false
     },
@@ -11277,16 +10837,6 @@
      "key": "paid_or_received",
      "english": "Paid or received",
      "current": "Bezahlt oder erhalten",
-     "note": "Only in the Android app.",
-     "plural": false
-    },
-    {
-     "id": "75d157ab33",
-     "group": "check",
-     "where": "Android",
-     "key": "password_rules",
-     "english": "At least 8 characters, with an uppercase letter, a lowercase letter and a number.",
-     "current": "Mindestens 8 Zeichen, mit einem Groß- und einem Kleinbuchstaben und einer Zahl.",
      "note": "Only in the Android app.",
      "plural": false
     },
@@ -11391,16 +10941,6 @@
      "plural": false
     },
     {
-     "id": "e21882a45d",
-     "group": "check",
-     "where": "Android",
-     "key": "units_value",
-     "english": "Units: %1$s",
-     "current": "Einheiten: %1$s",
-     "note": "Only in the Android app.",
-     "plural": false
-    },
-    {
      "id": "cfad800ce6",
      "group": "check",
      "where": "Android",
@@ -11417,16 +10957,6 @@
      "key": "workspaces",
      "english": "Workspaces",
      "current": "Arbeitsbereiche",
-     "note": "Only in the Android app.",
-     "plural": false
-    },
-    {
-     "id": "dec4605078",
-     "group": "check",
-     "where": "Android",
-     "key": "yield_amount",
-     "english": "Yield %1$s",
-     "current": "Rendite %1$s",
      "note": "Only in the Android app.",
      "plural": false
     },
@@ -11779,13 +11309,43 @@
      "current": "Mit der Bestätigung in zwei Schritten kann niemand, der dein Passwort kennt, dein Konto öffnen: Jede Anmeldung braucht zusätzlich einen Code aus deiner E-Mail oder einer Authentifizierungs-App wie Google Authenticator. Du kannst das jederzeit unter Einstellungen → Bestätigung in zwei Schritten ändern.",
      "note": "Only in the Android app.",
      "plural": false
+    },
+    {
+     "id": "4def2fc57e",
+     "group": "check",
+     "where": "Android",
+     "key": "translation_review_title",
+     "english": "Open browser?",
+     "current": "Browser öffnen?",
+     "note": "Only in the Android app.",
+     "plural": false
+    },
+    {
+     "id": "119ddf6c82",
+     "group": "check",
+     "where": "Android",
+     "key": "translation_review_open",
+     "english": "Open browser",
+     "current": "Browser öffnen",
+     "note": "Only in the Android app.",
+     "plural": false
+    },
+    {
+     "id": "64a14247bf",
+     "group": "check",
+     "where": "Android",
+     "key": "translation_review_message",
+     "english": "The translation review page opens in your browser, outside Property Asset.",
+     "current": "Die Seite zur Prüfung der Übersetzungen öffnet sich in deinem Browser, außerhalb von Property Asset.",
+     "note": "Only in the Android app.",
+     "plural": false
     }
    ]
   },
   {
    "code": "it",
    "native": "Italiano",
-   "name": "two_step_offer_body",
+   "name": "Italian",
    "dir": "ltr",
    "site": "https://propertyasset.space/it/",
    "has_site": true,
@@ -12152,16 +11712,6 @@
      "plural": false
     },
     {
-     "id": "3d60be15a5",
-     "group": "check",
-     "where": "Android",
-     "key": "currency",
-     "english": "Currency (e.g. USD)",
-     "current": "Valuta (ad es. EUR)",
-     "note": "Only in the Android app.",
-     "plural": false
-    },
-    {
      "id": "930bce208f",
      "group": "check",
      "where": "Android",
@@ -12272,42 +11822,12 @@
      "plural": false
     },
     {
-     "id": "4dbe7d01cb",
-     "group": "check",
-     "where": "Android",
-     "key": "expenses_amount",
-     "english": "Expenses %1$s",
-     "current": "Spese %1$s",
-     "note": "Only in the Android app.",
-     "plural": false
-    },
-    {
-     "id": "672a659e16",
-     "group": "check",
-     "where": "Android",
-     "key": "income_amount",
-     "english": "Income %1$s",
-     "current": "Entrate %1$s",
-     "note": "Only in the Android app.",
-     "plural": false
-    },
-    {
      "id": "32ed3ce8cf",
      "group": "check",
      "where": "Android",
      "key": "monthly",
      "english": "By month",
      "current": "Per mese",
-     "note": "Only in the Android app.",
-     "plural": false
-    },
-    {
-     "id": "1d7ddff7ca",
-     "group": "check",
-     "where": "Android",
-     "key": "net_amount",
-     "english": "Net %1$s",
-     "current": "Netto %1$s",
      "note": "Only in the Android app.",
      "plural": false
     },
@@ -12368,16 +11888,6 @@
      "key": "paid_or_received",
      "english": "Paid or received",
      "current": "Pagato o incassato",
-     "note": "Only in the Android app.",
-     "plural": false
-    },
-    {
-     "id": "75d157ab33",
-     "group": "check",
-     "where": "Android",
-     "key": "password_rules",
-     "english": "At least 8 characters, with an uppercase letter, a lowercase letter and a number.",
-     "current": "Almeno 8 caratteri, con una maiuscola, una minuscola e un numero.",
      "note": "Only in the Android app.",
      "plural": false
     },
@@ -12482,16 +11992,6 @@
      "plural": false
     },
     {
-     "id": "e21882a45d",
-     "group": "check",
-     "where": "Android",
-     "key": "units_value",
-     "english": "Units: %1$s",
-     "current": "Unità: %1$s",
-     "note": "Only in the Android app.",
-     "plural": false
-    },
-    {
      "id": "cfad800ce6",
      "group": "check",
      "where": "Android",
@@ -12508,16 +12008,6 @@
      "key": "workspaces",
      "english": "Workspaces",
      "current": "Spazi di lavoro",
-     "note": "Only in the Android app.",
-     "plural": false
-    },
-    {
-     "id": "dec4605078",
-     "group": "check",
-     "where": "Android",
-     "key": "yield_amount",
-     "english": "Yield %1$s",
-     "current": "Rendimento %1$s",
      "note": "Only in the Android app.",
      "plural": false
     },
@@ -12870,13 +12360,43 @@
      "current": "Con la verifica in due passaggi, chi scopre la tua password non può comunque aprire il tuo account: ogni accesso richiede anche un codice dalla tua email o da un'app di autenticazione, come Google Authenticator. Puoi cambiarlo quando vuoi in Impostazioni → Verifica in due passaggi.",
      "note": "Only in the Android app.",
      "plural": false
+    },
+    {
+     "id": "4def2fc57e",
+     "group": "check",
+     "where": "Android",
+     "key": "translation_review_title",
+     "english": "Open browser?",
+     "current": "Aprire il browser?",
+     "note": "Only in the Android app.",
+     "plural": false
+    },
+    {
+     "id": "119ddf6c82",
+     "group": "check",
+     "where": "Android",
+     "key": "translation_review_open",
+     "english": "Open browser",
+     "current": "Apri il browser",
+     "note": "Only in the Android app.",
+     "plural": false
+    },
+    {
+     "id": "64a14247bf",
+     "group": "check",
+     "where": "Android",
+     "key": "translation_review_message",
+     "english": "The translation review page opens in your browser, outside Property Asset.",
+     "current": "La pagina di revisione delle traduzioni si apre nel browser, fuori da Property Asset.",
+     "note": "Only in the Android app.",
+     "plural": false
     }
    ]
   },
   {
    "code": "sv",
    "native": "Svenska",
-   "name": "two_step_offer_body",
+   "name": "Swedish",
    "dir": "ltr",
    "site": "https://propertyasset.space/sv/",
    "has_site": true,
@@ -13243,16 +12763,6 @@
      "plural": false
     },
     {
-     "id": "3d60be15a5",
-     "group": "check",
-     "where": "Android",
-     "key": "currency",
-     "english": "Currency (e.g. USD)",
-     "current": "Valuta (t.ex. SEK)",
-     "note": "Only in the Android app.",
-     "plural": false
-    },
-    {
      "id": "930bce208f",
      "group": "check",
      "where": "Android",
@@ -13363,42 +12873,12 @@
      "plural": false
     },
     {
-     "id": "4dbe7d01cb",
-     "group": "check",
-     "where": "Android",
-     "key": "expenses_amount",
-     "english": "Expenses %1$s",
-     "current": "Kostnader %1$s",
-     "note": "Only in the Android app.",
-     "plural": false
-    },
-    {
-     "id": "672a659e16",
-     "group": "check",
-     "where": "Android",
-     "key": "income_amount",
-     "english": "Income %1$s",
-     "current": "Intäkter %1$s",
-     "note": "Only in the Android app.",
-     "plural": false
-    },
-    {
      "id": "32ed3ce8cf",
      "group": "check",
      "where": "Android",
      "key": "monthly",
      "english": "By month",
      "current": "Per månad",
-     "note": "Only in the Android app.",
-     "plural": false
-    },
-    {
-     "id": "1d7ddff7ca",
-     "group": "check",
-     "where": "Android",
-     "key": "net_amount",
-     "english": "Net %1$s",
-     "current": "Netto %1$s",
      "note": "Only in the Android app.",
      "plural": false
     },
@@ -13459,16 +12939,6 @@
      "key": "paid_or_received",
      "english": "Paid or received",
      "current": "Betald eller mottagen",
-     "note": "Only in the Android app.",
-     "plural": false
-    },
-    {
-     "id": "75d157ab33",
-     "group": "check",
-     "where": "Android",
-     "key": "password_rules",
-     "english": "At least 8 characters, with an uppercase letter, a lowercase letter and a number.",
-     "current": "Minst 8 tecken, med en versal, en gemen och en siffra.",
      "note": "Only in the Android app.",
      "plural": false
     },
@@ -13573,16 +13043,6 @@
      "plural": false
     },
     {
-     "id": "e21882a45d",
-     "group": "check",
-     "where": "Android",
-     "key": "units_value",
-     "english": "Units: %1$s",
-     "current": "Enheter: %1$s",
-     "note": "Only in the Android app.",
-     "plural": false
-    },
-    {
      "id": "cfad800ce6",
      "group": "check",
      "where": "Android",
@@ -13599,16 +13059,6 @@
      "key": "workspaces",
      "english": "Workspaces",
      "current": "Arbetsytor",
-     "note": "Only in the Android app.",
-     "plural": false
-    },
-    {
-     "id": "dec4605078",
-     "group": "check",
-     "where": "Android",
-     "key": "yield_amount",
-     "english": "Yield %1$s",
-     "current": "Avkastning %1$s",
      "note": "Only in the Android app.",
      "plural": false
     },
@@ -13961,13 +13411,43 @@
      "current": "Med tvåstegsverifiering kan den som får reda på ditt lösenord ändå inte öppna ditt konto: varje inloggning kräver också en kod från din mejl eller en autentiseringsapp, till exempel Google Authenticator. Du kan ändra detta när som helst under Inställningar → Tvåstegsverifiering.",
      "note": "Only in the Android app.",
      "plural": false
+    },
+    {
+     "id": "4def2fc57e",
+     "group": "check",
+     "where": "Android",
+     "key": "translation_review_title",
+     "english": "Open browser?",
+     "current": "Öppna webbläsaren?",
+     "note": "Only in the Android app.",
+     "plural": false
+    },
+    {
+     "id": "119ddf6c82",
+     "group": "check",
+     "where": "Android",
+     "key": "translation_review_open",
+     "english": "Open browser",
+     "current": "Öppna webbläsare",
+     "note": "Only in the Android app.",
+     "plural": false
+    },
+    {
+     "id": "64a14247bf",
+     "group": "check",
+     "where": "Android",
+     "key": "translation_review_message",
+     "english": "The translation review page opens in your browser, outside Property Asset.",
+     "current": "Sidan för granskning av översättningar öppnas i webbläsaren, utanför Property Asset.",
+     "note": "Only in the Android app.",
+     "plural": false
     }
    ]
   },
   {
    "code": "da",
    "native": "Dansk",
-   "name": "two_step_offer_body",
+   "name": "Danish",
    "dir": "ltr",
    "site": "https://propertyasset.space/da/",
    "has_site": true,
@@ -14334,16 +13814,6 @@
      "plural": false
     },
     {
-     "id": "3d60be15a5",
-     "group": "check",
-     "where": "Android",
-     "key": "currency",
-     "english": "Currency (e.g. USD)",
-     "current": "Valuta (f.eks. DKK)",
-     "note": "Only in the Android app.",
-     "plural": false
-    },
-    {
      "id": "930bce208f",
      "group": "check",
      "where": "Android",
@@ -14454,42 +13924,12 @@
      "plural": false
     },
     {
-     "id": "4dbe7d01cb",
-     "group": "check",
-     "where": "Android",
-     "key": "expenses_amount",
-     "english": "Expenses %1$s",
-     "current": "Udgifter %1$s",
-     "note": "Only in the Android app.",
-     "plural": false
-    },
-    {
-     "id": "672a659e16",
-     "group": "check",
-     "where": "Android",
-     "key": "income_amount",
-     "english": "Income %1$s",
-     "current": "Indtægter %1$s",
-     "note": "Only in the Android app.",
-     "plural": false
-    },
-    {
      "id": "32ed3ce8cf",
      "group": "check",
      "where": "Android",
      "key": "monthly",
      "english": "By month",
      "current": "Efter måned",
-     "note": "Only in the Android app.",
-     "plural": false
-    },
-    {
-     "id": "1d7ddff7ca",
-     "group": "check",
-     "where": "Android",
-     "key": "net_amount",
-     "english": "Net %1$s",
-     "current": "Netto %1$s",
      "note": "Only in the Android app.",
      "plural": false
     },
@@ -14550,16 +13990,6 @@
      "key": "paid_or_received",
      "english": "Paid or received",
      "current": "Betalt eller modtaget",
-     "note": "Only in the Android app.",
-     "plural": false
-    },
-    {
-     "id": "75d157ab33",
-     "group": "check",
-     "where": "Android",
-     "key": "password_rules",
-     "english": "At least 8 characters, with an uppercase letter, a lowercase letter and a number.",
-     "current": "Mindst 8 tegn med et stort bogstav, et lille bogstav og et tal.",
      "note": "Only in the Android app.",
      "plural": false
     },
@@ -14664,16 +14094,6 @@
      "plural": false
     },
     {
-     "id": "e21882a45d",
-     "group": "check",
-     "where": "Android",
-     "key": "units_value",
-     "english": "Units: %1$s",
-     "current": "Enheder: %1$s",
-     "note": "Only in the Android app.",
-     "plural": false
-    },
-    {
      "id": "cfad800ce6",
      "group": "check",
      "where": "Android",
@@ -14690,16 +14110,6 @@
      "key": "workspaces",
      "english": "Workspaces",
      "current": "Arbejdsområder",
-     "note": "Only in the Android app.",
-     "plural": false
-    },
-    {
-     "id": "dec4605078",
-     "group": "check",
-     "where": "Android",
-     "key": "yield_amount",
-     "english": "Yield %1$s",
-     "current": "Afkast %1$s",
      "note": "Only in the Android app.",
      "plural": false
     },
@@ -15052,13 +14462,43 @@
      "current": "Med totrinsbekræftelse kan en person, der kender din adgangskode, stadig ikke åbne din konto: Hvert login kræver også en kode fra din e-mail eller en godkendelsesapp, fx Google Authenticator. Du kan altid ændre det under Indstillinger → Totrinsbekræftelse.",
      "note": "Only in the Android app.",
      "plural": false
+    },
+    {
+     "id": "4def2fc57e",
+     "group": "check",
+     "where": "Android",
+     "key": "translation_review_title",
+     "english": "Open browser?",
+     "current": "Åbn browseren?",
+     "note": "Only in the Android app.",
+     "plural": false
+    },
+    {
+     "id": "119ddf6c82",
+     "group": "check",
+     "where": "Android",
+     "key": "translation_review_open",
+     "english": "Open browser",
+     "current": "Åbn browser",
+     "note": "Only in the Android app.",
+     "plural": false
+    },
+    {
+     "id": "64a14247bf",
+     "group": "check",
+     "where": "Android",
+     "key": "translation_review_message",
+     "english": "The translation review page opens in your browser, outside Property Asset.",
+     "current": "Siden til gennemgang af oversættelser åbner i din browser uden for Property Asset.",
+     "note": "Only in the Android app.",
+     "plural": false
     }
    ]
   },
   {
    "code": "nb",
    "native": "Norsk bokmål",
-   "name": "two_step_offer_body",
+   "name": "Norwegian (Bokmål)",
    "dir": "ltr",
    "site": "https://propertyasset.space/nb/",
    "has_site": true,
@@ -15425,16 +14865,6 @@
      "plural": false
     },
     {
-     "id": "3d60be15a5",
-     "group": "check",
-     "where": "Android",
-     "key": "currency",
-     "english": "Currency (e.g. USD)",
-     "current": "Valuta (f.eks. NOK)",
-     "note": "Only in the Android app.",
-     "plural": false
-    },
-    {
      "id": "930bce208f",
      "group": "check",
      "where": "Android",
@@ -15545,42 +14975,12 @@
      "plural": false
     },
     {
-     "id": "4dbe7d01cb",
-     "group": "check",
-     "where": "Android",
-     "key": "expenses_amount",
-     "english": "Expenses %1$s",
-     "current": "Utgifter %1$s",
-     "note": "Only in the Android app.",
-     "plural": false
-    },
-    {
-     "id": "672a659e16",
-     "group": "check",
-     "where": "Android",
-     "key": "income_amount",
-     "english": "Income %1$s",
-     "current": "Inntekter %1$s",
-     "note": "Only in the Android app.",
-     "plural": false
-    },
-    {
      "id": "32ed3ce8cf",
      "group": "check",
      "where": "Android",
      "key": "monthly",
      "english": "By month",
      "current": "Etter måned",
-     "note": "Only in the Android app.",
-     "plural": false
-    },
-    {
-     "id": "1d7ddff7ca",
-     "group": "check",
-     "where": "Android",
-     "key": "net_amount",
-     "english": "Net %1$s",
-     "current": "Netto %1$s",
      "note": "Only in the Android app.",
      "plural": false
     },
@@ -15641,16 +15041,6 @@
      "key": "paid_or_received",
      "english": "Paid or received",
      "current": "Betalt eller mottatt",
-     "note": "Only in the Android app.",
-     "plural": false
-    },
-    {
-     "id": "75d157ab33",
-     "group": "check",
-     "where": "Android",
-     "key": "password_rules",
-     "english": "At least 8 characters, with an uppercase letter, a lowercase letter and a number.",
-     "current": "Minst 8 tegn, med en stor bokstav, en liten bokstav og et tall.",
      "note": "Only in the Android app.",
      "plural": false
     },
@@ -15755,16 +15145,6 @@
      "plural": false
     },
     {
-     "id": "e21882a45d",
-     "group": "check",
-     "where": "Android",
-     "key": "units_value",
-     "english": "Units: %1$s",
-     "current": "Enheter: %1$s",
-     "note": "Only in the Android app.",
-     "plural": false
-    },
-    {
      "id": "cfad800ce6",
      "group": "check",
      "where": "Android",
@@ -15781,16 +15161,6 @@
      "key": "workspaces",
      "english": "Workspaces",
      "current": "Arbeidsområder",
-     "note": "Only in the Android app.",
-     "plural": false
-    },
-    {
-     "id": "dec4605078",
-     "group": "check",
-     "where": "Android",
-     "key": "yield_amount",
-     "english": "Yield %1$s",
-     "current": "Avkastning %1$s",
      "note": "Only in the Android app.",
      "plural": false
     },
@@ -16143,13 +15513,43 @@
      "current": "Med totrinnsbekreftelse kan ikke den som får vite passordet ditt, åpne kontoen din likevel: Hver pålogging krever også en kode fra e-posten din eller en autentiseringsapp, for eksempel Google Authenticator. Du kan endre dette når som helst under Innstillinger → Totrinnsbekreftelse.",
      "note": "Only in the Android app.",
      "plural": false
+    },
+    {
+     "id": "4def2fc57e",
+     "group": "check",
+     "where": "Android",
+     "key": "translation_review_title",
+     "english": "Open browser?",
+     "current": "Åpne nettleseren?",
+     "note": "Only in the Android app.",
+     "plural": false
+    },
+    {
+     "id": "119ddf6c82",
+     "group": "check",
+     "where": "Android",
+     "key": "translation_review_open",
+     "english": "Open browser",
+     "current": "Åpne nettleser",
+     "note": "Only in the Android app.",
+     "plural": false
+    },
+    {
+     "id": "64a14247bf",
+     "group": "check",
+     "where": "Android",
+     "key": "translation_review_message",
+     "english": "The translation review page opens in your browser, outside Property Asset.",
+     "current": "Siden for gjennomgang av oversettelser åpnes i nettleseren, utenfor Property Asset.",
+     "note": "Only in the Android app.",
+     "plural": false
     }
    ]
   },
   {
    "code": "fi",
    "native": "Suomi",
-   "name": "two_step_offer_body",
+   "name": "Finnish",
    "dir": "ltr",
    "site": "https://propertyasset.space/fi/",
    "has_site": true,
@@ -16516,16 +15916,6 @@
      "plural": false
     },
     {
-     "id": "3d60be15a5",
-     "group": "check",
-     "where": "Android",
-     "key": "currency",
-     "english": "Currency (e.g. USD)",
-     "current": "Valuutta (esim. EUR)",
-     "note": "Only in the Android app.",
-     "plural": false
-    },
-    {
      "id": "930bce208f",
      "group": "check",
      "where": "Android",
@@ -16636,42 +16026,12 @@
      "plural": false
     },
     {
-     "id": "4dbe7d01cb",
-     "group": "check",
-     "where": "Android",
-     "key": "expenses_amount",
-     "english": "Expenses %1$s",
-     "current": "Menot %1$s",
-     "note": "Only in the Android app.",
-     "plural": false
-    },
-    {
-     "id": "672a659e16",
-     "group": "check",
-     "where": "Android",
-     "key": "income_amount",
-     "english": "Income %1$s",
-     "current": "Tulot %1$s",
-     "note": "Only in the Android app.",
-     "plural": false
-    },
-    {
      "id": "32ed3ce8cf",
      "group": "check",
      "where": "Android",
      "key": "monthly",
      "english": "By month",
      "current": "Kuukausittain",
-     "note": "Only in the Android app.",
-     "plural": false
-    },
-    {
-     "id": "1d7ddff7ca",
-     "group": "check",
-     "where": "Android",
-     "key": "net_amount",
-     "english": "Net %1$s",
-     "current": "Netto %1$s",
      "note": "Only in the Android app.",
      "plural": false
     },
@@ -16732,16 +16092,6 @@
      "key": "paid_or_received",
      "english": "Paid or received",
      "current": "Maksettu tai saatu",
-     "note": "Only in the Android app.",
-     "plural": false
-    },
-    {
-     "id": "75d157ab33",
-     "group": "check",
-     "where": "Android",
-     "key": "password_rules",
-     "english": "At least 8 characters, with an uppercase letter, a lowercase letter and a number.",
-     "current": "Vähintään 8 merkkiä, joissa on iso kirjain, pieni kirjain ja numero.",
      "note": "Only in the Android app.",
      "plural": false
     },
@@ -16846,16 +16196,6 @@
      "plural": false
     },
     {
-     "id": "e21882a45d",
-     "group": "check",
-     "where": "Android",
-     "key": "units_value",
-     "english": "Units: %1$s",
-     "current": "Yksiköt: %1$s",
-     "note": "Only in the Android app.",
-     "plural": false
-    },
-    {
      "id": "cfad800ce6",
      "group": "check",
      "where": "Android",
@@ -16872,16 +16212,6 @@
      "key": "workspaces",
      "english": "Workspaces",
      "current": "Työtilat",
-     "note": "Only in the Android app.",
-     "plural": false
-    },
-    {
-     "id": "dec4605078",
-     "group": "check",
-     "where": "Android",
-     "key": "yield_amount",
-     "english": "Yield %1$s",
-     "current": "Tuotto %1$s",
      "note": "Only in the Android app.",
      "plural": false
     },
@@ -17234,13 +16564,43 @@
      "current": "Kaksivaiheisen vahvistuksen ansiosta salasanasi tietävä ei silti pääse tilillesi: jokainen kirjautuminen vaatii myös koodin sähköpostistasi tai todennussovelluksesta, kuten Google Authenticatorista. Voit muuttaa tätä milloin tahansa kohdassa Asetukset → Kaksivaiheinen vahvistus.",
      "note": "Only in the Android app.",
      "plural": false
+    },
+    {
+     "id": "4def2fc57e",
+     "group": "check",
+     "where": "Android",
+     "key": "translation_review_title",
+     "english": "Open browser?",
+     "current": "Avataanko selain?",
+     "note": "Only in the Android app.",
+     "plural": false
+    },
+    {
+     "id": "119ddf6c82",
+     "group": "check",
+     "where": "Android",
+     "key": "translation_review_open",
+     "english": "Open browser",
+     "current": "Avaa selain",
+     "note": "Only in the Android app.",
+     "plural": false
+    },
+    {
+     "id": "64a14247bf",
+     "group": "check",
+     "where": "Android",
+     "key": "translation_review_message",
+     "english": "The translation review page opens in your browser, outside Property Asset.",
+     "current": "Käännösten tarkistussivu avautuu selaimessa, Property Assetin ulkopuolella.",
+     "note": "Only in the Android app.",
+     "plural": false
     }
    ]
   },
   {
    "code": "nl",
    "native": "Nederlands",
-   "name": "two_step_offer_body",
+   "name": "Dutch",
    "dir": "ltr",
    "site": "https://propertyasset.space/nl/",
    "has_site": true,
@@ -17607,16 +16967,6 @@
      "plural": false
     },
     {
-     "id": "3d60be15a5",
-     "group": "check",
-     "where": "Android",
-     "key": "currency",
-     "english": "Currency (e.g. USD)",
-     "current": "Valuta (bijv. EUR)",
-     "note": "Only in the Android app.",
-     "plural": false
-    },
-    {
      "id": "930bce208f",
      "group": "check",
      "where": "Android",
@@ -17727,42 +17077,12 @@
      "plural": false
     },
     {
-     "id": "4dbe7d01cb",
-     "group": "check",
-     "where": "Android",
-     "key": "expenses_amount",
-     "english": "Expenses %1$s",
-     "current": "Uitgaven %1$s",
-     "note": "Only in the Android app.",
-     "plural": false
-    },
-    {
-     "id": "672a659e16",
-     "group": "check",
-     "where": "Android",
-     "key": "income_amount",
-     "english": "Income %1$s",
-     "current": "Inkomsten %1$s",
-     "note": "Only in the Android app.",
-     "plural": false
-    },
-    {
      "id": "32ed3ce8cf",
      "group": "check",
      "where": "Android",
      "key": "monthly",
      "english": "By month",
      "current": "Per maand",
-     "note": "Only in the Android app.",
-     "plural": false
-    },
-    {
-     "id": "1d7ddff7ca",
-     "group": "check",
-     "where": "Android",
-     "key": "net_amount",
-     "english": "Net %1$s",
-     "current": "Netto %1$s",
      "note": "Only in the Android app.",
      "plural": false
     },
@@ -17823,16 +17143,6 @@
      "key": "paid_or_received",
      "english": "Paid or received",
      "current": "Betaald of ontvangen",
-     "note": "Only in the Android app.",
-     "plural": false
-    },
-    {
-     "id": "75d157ab33",
-     "group": "check",
-     "where": "Android",
-     "key": "password_rules",
-     "english": "At least 8 characters, with an uppercase letter, a lowercase letter and a number.",
-     "current": "Minstens 8 tekens, met een hoofdletter, een kleine letter en een cijfer.",
      "note": "Only in the Android app.",
      "plural": false
     },
@@ -17937,16 +17247,6 @@
      "plural": false
     },
     {
-     "id": "e21882a45d",
-     "group": "check",
-     "where": "Android",
-     "key": "units_value",
-     "english": "Units: %1$s",
-     "current": "Units: %1$s",
-     "note": "Only in the Android app.",
-     "plural": false
-    },
-    {
      "id": "cfad800ce6",
      "group": "check",
      "where": "Android",
@@ -17963,16 +17263,6 @@
      "key": "workspaces",
      "english": "Workspaces",
      "current": "Werkruimtes",
-     "note": "Only in the Android app.",
-     "plural": false
-    },
-    {
-     "id": "dec4605078",
-     "group": "check",
-     "where": "Android",
-     "key": "yield_amount",
-     "english": "Yield %1$s",
-     "current": "Rendement %1$s",
      "note": "Only in the Android app.",
      "plural": false
     },
@@ -18325,13 +17615,43 @@
      "current": "Met verificatie in twee stappen kan iemand die je wachtwoord kent nog steeds je account niet openen: elke keer inloggen vraagt ook een code uit je e-mail of een authenticator-app, zoals Google Authenticator. Je kunt dit altijd wijzigen via Instellingen → Verificatie in twee stappen.",
      "note": "Only in the Android app.",
      "plural": false
+    },
+    {
+     "id": "4def2fc57e",
+     "group": "check",
+     "where": "Android",
+     "key": "translation_review_title",
+     "english": "Open browser?",
+     "current": "Browser openen?",
+     "note": "Only in the Android app.",
+     "plural": false
+    },
+    {
+     "id": "119ddf6c82",
+     "group": "check",
+     "where": "Android",
+     "key": "translation_review_open",
+     "english": "Open browser",
+     "current": "Open browser",
+     "note": "Only in the Android app.",
+     "plural": false
+    },
+    {
+     "id": "64a14247bf",
+     "group": "check",
+     "where": "Android",
+     "key": "translation_review_message",
+     "english": "The translation review page opens in your browser, outside Property Asset.",
+     "current": "De pagina om vertalingen na te kijken opent in je browser, buiten Property Asset.",
+     "note": "Only in the Android app.",
+     "plural": false
     }
    ]
   },
   {
    "code": "pl",
    "native": "Polski",
-   "name": "two_step_offer_body",
+   "name": "Polish",
    "dir": "ltr",
    "site": "https://propertyasset.space/pl/",
    "has_site": true,
@@ -18698,16 +18018,6 @@
      "plural": false
     },
     {
-     "id": "3d60be15a5",
-     "group": "check",
-     "where": "Android",
-     "key": "currency",
-     "english": "Currency (e.g. USD)",
-     "current": "Waluta (np. PLN)",
-     "note": "Only in the Android app.",
-     "plural": false
-    },
-    {
      "id": "930bce208f",
      "group": "check",
      "where": "Android",
@@ -18818,42 +18128,12 @@
      "plural": false
     },
     {
-     "id": "4dbe7d01cb",
-     "group": "check",
-     "where": "Android",
-     "key": "expenses_amount",
-     "english": "Expenses %1$s",
-     "current": "Wydatki %1$s",
-     "note": "Only in the Android app.",
-     "plural": false
-    },
-    {
-     "id": "672a659e16",
-     "group": "check",
-     "where": "Android",
-     "key": "income_amount",
-     "english": "Income %1$s",
-     "current": "Przychody %1$s",
-     "note": "Only in the Android app.",
-     "plural": false
-    },
-    {
      "id": "32ed3ce8cf",
      "group": "check",
      "where": "Android",
      "key": "monthly",
      "english": "By month",
      "current": "Według miesięcy",
-     "note": "Only in the Android app.",
-     "plural": false
-    },
-    {
-     "id": "1d7ddff7ca",
-     "group": "check",
-     "where": "Android",
-     "key": "net_amount",
-     "english": "Net %1$s",
-     "current": "Netto %1$s",
      "note": "Only in the Android app.",
      "plural": false
     },
@@ -18914,16 +18194,6 @@
      "key": "paid_or_received",
      "english": "Paid or received",
      "current": "Zapłacone lub otrzymane",
-     "note": "Only in the Android app.",
-     "plural": false
-    },
-    {
-     "id": "75d157ab33",
-     "group": "check",
-     "where": "Android",
-     "key": "password_rules",
-     "english": "At least 8 characters, with an uppercase letter, a lowercase letter and a number.",
-     "current": "Co najmniej 8 znaków, w tym wielka litera, mała litera i cyfra.",
      "note": "Only in the Android app.",
      "plural": false
     },
@@ -19028,16 +18298,6 @@
      "plural": false
     },
     {
-     "id": "e21882a45d",
-     "group": "check",
-     "where": "Android",
-     "key": "units_value",
-     "english": "Units: %1$s",
-     "current": "Lokale: %1$s",
-     "note": "Only in the Android app.",
-     "plural": false
-    },
-    {
      "id": "cfad800ce6",
      "group": "check",
      "where": "Android",
@@ -19054,16 +18314,6 @@
      "key": "workspaces",
      "english": "Workspaces",
      "current": "Przestrzenie robocze",
-     "note": "Only in the Android app.",
-     "plural": false
-    },
-    {
-     "id": "dec4605078",
-     "group": "check",
-     "where": "Android",
-     "key": "yield_amount",
-     "english": "Yield %1$s",
-     "current": "Rentowność %1$s",
      "note": "Only in the Android app.",
      "plural": false
     },
@@ -19416,13 +18666,43 @@
      "current": "Dzięki weryfikacji dwuetapowej osoba, która pozna twoje hasło, nadal nie otworzy konta: każde logowanie wymaga też kodu z e-maila lub aplikacji uwierzytelniającej, np. Google Authenticator. Możesz to zmienić w dowolnej chwili w Ustawienia → Weryfikacja dwuetapowa.",
      "note": "Only in the Android app.",
      "plural": false
+    },
+    {
+     "id": "4def2fc57e",
+     "group": "check",
+     "where": "Android",
+     "key": "translation_review_title",
+     "english": "Open browser?",
+     "current": "Otworzyć przeglądarkę?",
+     "note": "Only in the Android app.",
+     "plural": false
+    },
+    {
+     "id": "119ddf6c82",
+     "group": "check",
+     "where": "Android",
+     "key": "translation_review_open",
+     "english": "Open browser",
+     "current": "Otwórz przeglądarkę",
+     "note": "Only in the Android app.",
+     "plural": false
+    },
+    {
+     "id": "64a14247bf",
+     "group": "check",
+     "where": "Android",
+     "key": "translation_review_message",
+     "english": "The translation review page opens in your browser, outside Property Asset.",
+     "current": "Strona sprawdzania tłumaczeń otworzy się w przeglądarce, poza Property Asset.",
+     "note": "Only in the Android app.",
+     "plural": false
     }
    ]
   },
   {
    "code": "ko",
    "native": "한국어",
-   "name": "two_step_offer_body",
+   "name": "Korean",
    "dir": "ltr",
    "site": "https://propertyasset.space/ko/",
    "has_site": true,
@@ -19789,16 +19069,6 @@
      "plural": false
     },
     {
-     "id": "3d60be15a5",
-     "group": "check",
-     "where": "Android",
-     "key": "currency",
-     "english": "Currency (e.g. USD)",
-     "current": "통화(예: KRW)",
-     "note": "Only in the Android app.",
-     "plural": false
-    },
-    {
      "id": "930bce208f",
      "group": "check",
      "where": "Android",
@@ -19909,42 +19179,12 @@
      "plural": false
     },
     {
-     "id": "4dbe7d01cb",
-     "group": "check",
-     "where": "Android",
-     "key": "expenses_amount",
-     "english": "Expenses %1$s",
-     "current": "지출 %1$s",
-     "note": "Only in the Android app.",
-     "plural": false
-    },
-    {
-     "id": "672a659e16",
-     "group": "check",
-     "where": "Android",
-     "key": "income_amount",
-     "english": "Income %1$s",
-     "current": "수입 %1$s",
-     "note": "Only in the Android app.",
-     "plural": false
-    },
-    {
      "id": "32ed3ce8cf",
      "group": "check",
      "where": "Android",
      "key": "monthly",
      "english": "By month",
      "current": "월별",
-     "note": "Only in the Android app.",
-     "plural": false
-    },
-    {
-     "id": "1d7ddff7ca",
-     "group": "check",
-     "where": "Android",
-     "key": "net_amount",
-     "english": "Net %1$s",
-     "current": "순액 %1$s",
      "note": "Only in the Android app.",
      "plural": false
     },
@@ -20005,16 +19245,6 @@
      "key": "paid_or_received",
      "english": "Paid or received",
      "current": "지급 또는 수령",
-     "note": "Only in the Android app.",
-     "plural": false
-    },
-    {
-     "id": "75d157ab33",
-     "group": "check",
-     "where": "Android",
-     "key": "password_rules",
-     "english": "At least 8 characters, with an uppercase letter, a lowercase letter and a number.",
-     "current": "8자 이상이며 대문자, 소문자, 숫자를 포함해야 합니다.",
      "note": "Only in the Android app.",
      "plural": false
     },
@@ -20119,16 +19349,6 @@
      "plural": false
     },
     {
-     "id": "e21882a45d",
-     "group": "check",
-     "where": "Android",
-     "key": "units_value",
-     "english": "Units: %1$s",
-     "current": "호실: %1$s",
-     "note": "Only in the Android app.",
-     "plural": false
-    },
-    {
      "id": "cfad800ce6",
      "group": "check",
      "where": "Android",
@@ -20145,16 +19365,6 @@
      "key": "workspaces",
      "english": "Workspaces",
      "current": "워크스페이스",
-     "note": "Only in the Android app.",
-     "plural": false
-    },
-    {
-     "id": "dec4605078",
-     "group": "check",
-     "where": "Android",
-     "key": "yield_amount",
-     "english": "Yield %1$s",
-     "current": "수익률 %1$s",
      "note": "Only in the Android app.",
      "plural": false
     },
@@ -20507,13 +19717,43 @@
      "current": "2단계 인증을 사용하면 누군가 암호를 알아내도 계정을 열 수 없습니다. 로그인할 때마다 이메일이나 Google Authenticator 같은 인증 앱의 코드가 필요합니다. 언제든지 설정 → 2단계 인증에서 변경할 수 있습니다.",
      "note": "Only in the Android app.",
      "plural": false
+    },
+    {
+     "id": "4def2fc57e",
+     "group": "check",
+     "where": "Android",
+     "key": "translation_review_title",
+     "english": "Open browser?",
+     "current": "브라우저를 열까요?",
+     "note": "Only in the Android app.",
+     "plural": false
+    },
+    {
+     "id": "119ddf6c82",
+     "group": "check",
+     "where": "Android",
+     "key": "translation_review_open",
+     "english": "Open browser",
+     "current": "브라우저 열기",
+     "note": "Only in the Android app.",
+     "plural": false
+    },
+    {
+     "id": "64a14247bf",
+     "group": "check",
+     "where": "Android",
+     "key": "translation_review_message",
+     "english": "The translation review page opens in your browser, outside Property Asset.",
+     "current": "번역 검토 페이지가 Property Asset 밖의 브라우저에서 열립니다.",
+     "note": "Only in the Android app.",
+     "plural": false
     }
    ]
   },
   {
    "code": "tr",
    "native": "Türkçe",
-   "name": "two_step_offer_body",
+   "name": "Turkish",
    "dir": "ltr",
    "site": "https://propertyasset.space/tr/",
    "has_site": true,
@@ -20880,16 +20120,6 @@
      "plural": false
     },
     {
-     "id": "3d60be15a5",
-     "group": "check",
-     "where": "Android",
-     "key": "currency",
-     "english": "Currency (e.g. USD)",
-     "current": "Para birimi (ör. TRY)",
-     "note": "Only in the Android app.",
-     "plural": false
-    },
-    {
      "id": "930bce208f",
      "group": "check",
      "where": "Android",
@@ -21000,42 +20230,12 @@
      "plural": false
     },
     {
-     "id": "4dbe7d01cb",
-     "group": "check",
-     "where": "Android",
-     "key": "expenses_amount",
-     "english": "Expenses %1$s",
-     "current": "Giderler %1$s",
-     "note": "Only in the Android app.",
-     "plural": false
-    },
-    {
-     "id": "672a659e16",
-     "group": "check",
-     "where": "Android",
-     "key": "income_amount",
-     "english": "Income %1$s",
-     "current": "Gelirler %1$s",
-     "note": "Only in the Android app.",
-     "plural": false
-    },
-    {
      "id": "32ed3ce8cf",
      "group": "check",
      "where": "Android",
      "key": "monthly",
      "english": "By month",
      "current": "Aylara göre",
-     "note": "Only in the Android app.",
-     "plural": false
-    },
-    {
-     "id": "1d7ddff7ca",
-     "group": "check",
-     "where": "Android",
-     "key": "net_amount",
-     "english": "Net %1$s",
-     "current": "Net %1$s",
      "note": "Only in the Android app.",
      "plural": false
     },
@@ -21096,16 +20296,6 @@
      "key": "paid_or_received",
      "english": "Paid or received",
      "current": "Ödendi veya alındı",
-     "note": "Only in the Android app.",
-     "plural": false
-    },
-    {
-     "id": "75d157ab33",
-     "group": "check",
-     "where": "Android",
-     "key": "password_rules",
-     "english": "At least 8 characters, with an uppercase letter, a lowercase letter and a number.",
-     "current": "En az 8 karakter, bir büyük harf, bir küçük harf ve bir rakam.",
      "note": "Only in the Android app.",
      "plural": false
     },
@@ -21210,16 +20400,6 @@
      "plural": false
     },
     {
-     "id": "e21882a45d",
-     "group": "check",
-     "where": "Android",
-     "key": "units_value",
-     "english": "Units: %1$s",
-     "current": "Birimler: %1$s",
-     "note": "Only in the Android app.",
-     "plural": false
-    },
-    {
      "id": "cfad800ce6",
      "group": "check",
      "where": "Android",
@@ -21236,16 +20416,6 @@
      "key": "workspaces",
      "english": "Workspaces",
      "current": "Çalışma alanları",
-     "note": "Only in the Android app.",
-     "plural": false
-    },
-    {
-     "id": "dec4605078",
-     "group": "check",
-     "where": "Android",
-     "key": "yield_amount",
-     "english": "Yield %1$s",
-     "current": "Getiri %1$s",
      "note": "Only in the Android app.",
      "plural": false
     },
@@ -21598,13 +20768,43 @@
      "current": "İki adımlı doğrulamayla, parolanızı öğrenen biri yine de hesabınızı açamaz: her giriş ayrıca e-postanızdan veya Google Authenticator gibi bir kimlik doğrulayıcı uygulamadan bir kod gerektirir. Bunu istediğiniz zaman Ayarlar → İki Adımlı Doğrulama'dan değiştirebilirsiniz.",
      "note": "Only in the Android app.",
      "plural": false
+    },
+    {
+     "id": "4def2fc57e",
+     "group": "check",
+     "where": "Android",
+     "key": "translation_review_title",
+     "english": "Open browser?",
+     "current": "Tarayıcı açılsın mı?",
+     "note": "Only in the Android app.",
+     "plural": false
+    },
+    {
+     "id": "119ddf6c82",
+     "group": "check",
+     "where": "Android",
+     "key": "translation_review_open",
+     "english": "Open browser",
+     "current": "Tarayıcıyı aç",
+     "note": "Only in the Android app.",
+     "plural": false
+    },
+    {
+     "id": "64a14247bf",
+     "group": "check",
+     "where": "Android",
+     "key": "translation_review_message",
+     "english": "The translation review page opens in your browser, outside Property Asset.",
+     "current": "Çeviri inceleme sayfası Property Asset dışında, tarayıcınızda açılır.",
+     "note": "Only in the Android app.",
+     "plural": false
     }
    ]
   },
   {
    "code": "mr",
    "native": "मराठी",
-   "name": "two_step_offer_body",
+   "name": "Marathi",
    "dir": "ltr",
    "site": "https://propertyasset.space/mr/",
    "has_site": true,
@@ -21971,16 +21171,6 @@
      "plural": false
     },
     {
-     "id": "3d60be15a5",
-     "group": "check",
-     "where": "Android",
-     "key": "currency",
-     "english": "Currency (e.g. USD)",
-     "current": "चलन (उदा. INR)",
-     "note": "Only in the Android app.",
-     "plural": false
-    },
-    {
      "id": "930bce208f",
      "group": "check",
      "where": "Android",
@@ -22091,42 +21281,12 @@
      "plural": false
     },
     {
-     "id": "4dbe7d01cb",
-     "group": "check",
-     "where": "Android",
-     "key": "expenses_amount",
-     "english": "Expenses %1$s",
-     "current": "खर्च %1$s",
-     "note": "Only in the Android app.",
-     "plural": false
-    },
-    {
-     "id": "672a659e16",
-     "group": "check",
-     "where": "Android",
-     "key": "income_amount",
-     "english": "Income %1$s",
-     "current": "उत्पन्न %1$s",
-     "note": "Only in the Android app.",
-     "plural": false
-    },
-    {
      "id": "32ed3ce8cf",
      "group": "check",
      "where": "Android",
      "key": "monthly",
      "english": "By month",
      "current": "महिन्यानुसार",
-     "note": "Only in the Android app.",
-     "plural": false
-    },
-    {
-     "id": "1d7ddff7ca",
-     "group": "check",
-     "where": "Android",
-     "key": "net_amount",
-     "english": "Net %1$s",
-     "current": "निव्वळ %1$s",
      "note": "Only in the Android app.",
      "plural": false
     },
@@ -22187,16 +21347,6 @@
      "key": "paid_or_received",
      "english": "Paid or received",
      "current": "दिले किंवा मिळाले",
-     "note": "Only in the Android app.",
-     "plural": false
-    },
-    {
-     "id": "75d157ab33",
-     "group": "check",
-     "where": "Android",
-     "key": "password_rules",
-     "english": "At least 8 characters, with an uppercase letter, a lowercase letter and a number.",
-     "current": "किमान 8 अक्षरे, ज्यात एक कॅपिटल अक्षर, एक लहान अक्षर आणि एक अंक असेल.",
      "note": "Only in the Android app.",
      "plural": false
     },
@@ -22301,16 +21451,6 @@
      "plural": false
     },
     {
-     "id": "e21882a45d",
-     "group": "check",
-     "where": "Android",
-     "key": "units_value",
-     "english": "Units: %1$s",
-     "current": "युनिट्स: %1$s",
-     "note": "Only in the Android app.",
-     "plural": false
-    },
-    {
      "id": "cfad800ce6",
      "group": "check",
      "where": "Android",
@@ -22327,16 +21467,6 @@
      "key": "workspaces",
      "english": "Workspaces",
      "current": "वर्कस्पेस",
-     "note": "Only in the Android app.",
-     "plural": false
-    },
-    {
-     "id": "dec4605078",
-     "group": "check",
-     "where": "Android",
-     "key": "yield_amount",
-     "english": "Yield %1$s",
-     "current": "परतावा %1$s",
      "note": "Only in the Android app.",
      "plural": false
     },
@@ -22689,13 +21819,43 @@
      "current": "दोन-टप्पी पडताळणीमुळे, तुमचा पासवर्ड कळलेली व्यक्तीही तुमचे खाते उघडू शकत नाही: प्रत्येक साइन इनला तुमच्या ईमेलमधून किंवा Google Authenticator सारख्या ऑथेंटिकेटर ॲपमधून कोडही लागतो. तुम्ही हे कधीही सेटिंग्ज → दोन-टप्पी पडताळणी मध्ये बदलू शकता.",
      "note": "Only in the Android app.",
      "plural": false
+    },
+    {
+     "id": "4def2fc57e",
+     "group": "check",
+     "where": "Android",
+     "key": "translation_review_title",
+     "english": "Open browser?",
+     "current": "ब्राउझर उघडायचा?",
+     "note": "Only in the Android app.",
+     "plural": false
+    },
+    {
+     "id": "119ddf6c82",
+     "group": "check",
+     "where": "Android",
+     "key": "translation_review_open",
+     "english": "Open browser",
+     "current": "ब्राउझर उघडा",
+     "note": "Only in the Android app.",
+     "plural": false
+    },
+    {
+     "id": "64a14247bf",
+     "group": "check",
+     "where": "Android",
+     "key": "translation_review_message",
+     "english": "The translation review page opens in your browser, outside Property Asset.",
+     "current": "भाषांतर पुनरावलोकनाचे पेज Property Asset च्या बाहेर, तुमच्या ब्राउझरमध्ये उघडेल.",
+     "note": "Only in the Android app.",
+     "plural": false
     }
    ]
   },
   {
    "code": "gu",
    "native": "ગુજરાતી",
-   "name": "two_step_offer_body",
+   "name": "Gujarati",
    "dir": "ltr",
    "site": "https://propertyasset.space/gu/",
    "has_site": true,
@@ -23062,16 +22222,6 @@
      "plural": false
     },
     {
-     "id": "3d60be15a5",
-     "group": "check",
-     "where": "Android",
-     "key": "currency",
-     "english": "Currency (e.g. USD)",
-     "current": "ચલણ (દા.ત. INR)",
-     "note": "Only in the Android app.",
-     "plural": false
-    },
-    {
      "id": "930bce208f",
      "group": "check",
      "where": "Android",
@@ -23182,42 +22332,12 @@
      "plural": false
     },
     {
-     "id": "4dbe7d01cb",
-     "group": "check",
-     "where": "Android",
-     "key": "expenses_amount",
-     "english": "Expenses %1$s",
-     "current": "ખર્ચ %1$s",
-     "note": "Only in the Android app.",
-     "plural": false
-    },
-    {
-     "id": "672a659e16",
-     "group": "check",
-     "where": "Android",
-     "key": "income_amount",
-     "english": "Income %1$s",
-     "current": "આવક %1$s",
-     "note": "Only in the Android app.",
-     "plural": false
-    },
-    {
      "id": "32ed3ce8cf",
      "group": "check",
      "where": "Android",
      "key": "monthly",
      "english": "By month",
      "current": "મહિના મુજબ",
-     "note": "Only in the Android app.",
-     "plural": false
-    },
-    {
-     "id": "1d7ddff7ca",
-     "group": "check",
-     "where": "Android",
-     "key": "net_amount",
-     "english": "Net %1$s",
-     "current": "ચોખ્ખું %1$s",
      "note": "Only in the Android app.",
      "plural": false
     },
@@ -23278,16 +22398,6 @@
      "key": "paid_or_received",
      "english": "Paid or received",
      "current": "ચૂકવેલ કે મળેલ",
-     "note": "Only in the Android app.",
-     "plural": false
-    },
-    {
-     "id": "75d157ab33",
-     "group": "check",
-     "where": "Android",
-     "key": "password_rules",
-     "english": "At least 8 characters, with an uppercase letter, a lowercase letter and a number.",
-     "current": "ઓછામાં ઓછા 8 અક્ષર, જેમાં એક કેપિટલ અક્ષર, એક નાનો અક્ષર અને એક અંક હોય.",
      "note": "Only in the Android app.",
      "plural": false
     },
@@ -23392,16 +22502,6 @@
      "plural": false
     },
     {
-     "id": "e21882a45d",
-     "group": "check",
-     "where": "Android",
-     "key": "units_value",
-     "english": "Units: %1$s",
-     "current": "યુનિટ્સ: %1$s",
-     "note": "Only in the Android app.",
-     "plural": false
-    },
-    {
      "id": "cfad800ce6",
      "group": "check",
      "where": "Android",
@@ -23418,16 +22518,6 @@
      "key": "workspaces",
      "english": "Workspaces",
      "current": "વર્કસ્પેસ",
-     "note": "Only in the Android app.",
-     "plural": false
-    },
-    {
-     "id": "dec4605078",
-     "group": "check",
-     "where": "Android",
-     "key": "yield_amount",
-     "english": "Yield %1$s",
-     "current": "વળતર %1$s",
      "note": "Only in the Android app.",
      "plural": false
     },
@@ -23780,13 +22870,43 @@
      "current": "બે-પગલાંની ચકાસણી સાથે, તમારો પાસવર્ડ જાણનાર વ્યક્તિ પણ તમારું એકાઉન્ટ ખોલી શકતી નથી: દરેક સાઇન ઇન માટે તમારા ઇમેઇલ અથવા Google Authenticator જેવી ઑથેન્ટિકેટર ઍપમાંથી કોડ પણ જોઈએ. તમે આ ગમે ત્યારે સેટિંગ્સ → બે-પગલાંની ચકાસણી માં બદલી શકો છો.",
      "note": "Only in the Android app.",
      "plural": false
+    },
+    {
+     "id": "4def2fc57e",
+     "group": "check",
+     "where": "Android",
+     "key": "translation_review_title",
+     "english": "Open browser?",
+     "current": "બ્રાઉઝર ખોલવું છે?",
+     "note": "Only in the Android app.",
+     "plural": false
+    },
+    {
+     "id": "119ddf6c82",
+     "group": "check",
+     "where": "Android",
+     "key": "translation_review_open",
+     "english": "Open browser",
+     "current": "બ્રાઉઝર ખોલો",
+     "note": "Only in the Android app.",
+     "plural": false
+    },
+    {
+     "id": "64a14247bf",
+     "group": "check",
+     "where": "Android",
+     "key": "translation_review_message",
+     "english": "The translation review page opens in your browser, outside Property Asset.",
+     "current": "અનુવાદ સમીક્ષાનું પેજ Property Assetની બહાર, તમારા બ્રાઉઝરમાં ખૂલશે.",
+     "note": "Only in the Android app.",
+     "plural": false
     }
    ]
   },
   {
    "code": "yue-Hant",
    "native": "粵語（繁體）",
-   "name": "two_step_offer_body",
+   "name": "Cantonese (Traditional)",
    "dir": "ltr",
    "site": "https://propertyasset.space/yue-hant/",
    "has_site": true,
@@ -24153,16 +23273,6 @@
      "plural": false
     },
     {
-     "id": "3d60be15a5",
-     "group": "check",
-     "where": "Android",
-     "key": "currency",
-     "english": "Currency (e.g. USD)",
-     "current": "貨幣（例如 HKD）",
-     "note": "Only in the Android app.",
-     "plural": false
-    },
-    {
      "id": "930bce208f",
      "group": "check",
      "where": "Android",
@@ -24273,42 +23383,12 @@
      "plural": false
     },
     {
-     "id": "4dbe7d01cb",
-     "group": "check",
-     "where": "Android",
-     "key": "expenses_amount",
-     "english": "Expenses %1$s",
-     "current": "支出 %1$s",
-     "note": "Only in the Android app.",
-     "plural": false
-    },
-    {
-     "id": "672a659e16",
-     "group": "check",
-     "where": "Android",
-     "key": "income_amount",
-     "english": "Income %1$s",
-     "current": "收入 %1$s",
-     "note": "Only in the Android app.",
-     "plural": false
-    },
-    {
      "id": "32ed3ce8cf",
      "group": "check",
      "where": "Android",
      "key": "monthly",
      "english": "By month",
      "current": "按月",
-     "note": "Only in the Android app.",
-     "plural": false
-    },
-    {
-     "id": "1d7ddff7ca",
-     "group": "check",
-     "where": "Android",
-     "key": "net_amount",
-     "english": "Net %1$s",
-     "current": "淨額 %1$s",
      "note": "Only in the Android app.",
      "plural": false
     },
@@ -24369,16 +23449,6 @@
      "key": "paid_or_received",
      "english": "Paid or received",
      "current": "已付或已收",
-     "note": "Only in the Android app.",
-     "plural": false
-    },
-    {
-     "id": "75d157ab33",
-     "group": "check",
-     "where": "Android",
-     "key": "password_rules",
-     "english": "At least 8 characters, with an uppercase letter, a lowercase letter and a number.",
-     "current": "最少 8 個字元，要有大楷、細楷同數字。",
      "note": "Only in the Android app.",
      "plural": false
     },
@@ -24483,16 +23553,6 @@
      "plural": false
     },
     {
-     "id": "e21882a45d",
-     "group": "check",
-     "where": "Android",
-     "key": "units_value",
-     "english": "Units: %1$s",
-     "current": "單位：%1$s",
-     "note": "Only in the Android app.",
-     "plural": false
-    },
-    {
      "id": "cfad800ce6",
      "group": "check",
      "where": "Android",
@@ -24509,16 +23569,6 @@
      "key": "workspaces",
      "english": "Workspaces",
      "current": "工作區",
-     "note": "Only in the Android app.",
-     "plural": false
-    },
-    {
-     "id": "dec4605078",
-     "group": "check",
-     "where": "Android",
-     "key": "yield_amount",
-     "english": "Yield %1$s",
-     "current": "回報率 %1$s",
      "note": "Only in the Android app.",
      "plural": false
     },
@@ -24869,6 +23919,36 @@
      "key": "two_step_offer_body",
      "english": "With two-step verification, someone who learns your password still can't open your account: each sign-in also needs a code from your email or an authenticator app, such as Google Authenticator. You can change this anytime in Settings → Two-Step Verification.",
      "current": "開咗雙重驗證，就算有人知道你嘅密碼都打唔開你嘅帳戶：每次登入都要多一個驗證碼，嚟自你嘅電郵或者驗證器 App（例如 Google Authenticator）。你隨時可以喺「設定 → 雙重驗證」更改。",
+     "note": "Only in the Android app.",
+     "plural": false
+    },
+    {
+     "id": "4def2fc57e",
+     "group": "check",
+     "where": "Android",
+     "key": "translation_review_title",
+     "english": "Open browser?",
+     "current": "開瀏覽器？",
+     "note": "Only in the Android app.",
+     "plural": false
+    },
+    {
+     "id": "119ddf6c82",
+     "group": "check",
+     "where": "Android",
+     "key": "translation_review_open",
+     "english": "Open browser",
+     "current": "開瀏覽器",
+     "note": "Only in the Android app.",
+     "plural": false
+    },
+    {
+     "id": "64a14247bf",
+     "group": "check",
+     "where": "Android",
+     "key": "translation_review_message",
+     "english": "The translation review page opens in your browser, outside Property Asset.",
+     "current": "翻譯檢查頁面會喺瀏覽器打開，離開 Property Asset。",
      "note": "Only in the Android app.",
      "plural": false
     }

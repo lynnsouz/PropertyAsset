@@ -32,8 +32,11 @@ function t(key, vars = {}) {
   const text = ui?.[uiLang]?.[key] ?? ui?.en?.[key] ?? key;
   return text.replace(/\{(\w+)\}/g, (m, name) => (name in vars ? String(vars[name]) : m));
 }
+// The app links here with ?lang=<its language> (Workspace → Settings): that language is shown first.
+const linked = new URLSearchParams(location.search).get("lang");
 function guessLanguage() {
   if (saved.ui && ui[saved.ui]) return saved.ui;
+  if (linked && ui[linked]) return linked;
   const codes = Object.keys(ui);
   for (const wanted of navigator.languages || [navigator.language]) {
     const w = wanted.toLowerCase();
@@ -80,9 +83,10 @@ function specs(text) { return [...text.matchAll(SPEC)].map((m) => m[1]).sort().j
 
 function renderStart() {
   $("reviewer").value = saved.reviewer || "";
-  $("langs").replaceChildren(...data.languages.map((l) => {
+  const first = data.languages.filter((l) => l.code === linked);
+  $("langs").replaceChildren(...[...first, ...data.languages.filter((l) => l.code !== linked)].map((l) => {
     const b = document.createElement("button");
-    b.type = "button"; b.className = "lang-btn";
+    b.type = "button"; b.className = l.code === linked ? "lang-btn linked" : "lang-btn";
     const done = Object.keys(saved.answers?.[l.code] || {}).length;
     b.innerHTML = `<span class="native"></span><small></small>`;
     if (l.reviewed || done) {

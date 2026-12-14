@@ -38,6 +38,7 @@ input:focus, textarea:focus { outline: 3px solid var(--gold); outline-offset: 1p
   font: inherit; color: var(--text); background: var(--surface); border: 1px solid var(--line);
   border-radius: 14px; padding: .8rem 1rem; cursor: pointer; }
 .lang-btn:hover { border-color: var(--accent); }
+.lang-btn.linked { border-color: var(--accent); }
 .lang-btn .native { font-size: 1.2rem; font-weight: 600; }
 .lang-btn small { color: var(--muted); }
 .lang-btn .resume { color: var(--accent); font-size: .78rem; font-weight: 600; }

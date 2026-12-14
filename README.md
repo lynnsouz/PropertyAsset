@@ -56,4 +56,5 @@ check the key terms and flagged strings of their language one at a time (from `r
 `submit_translation_review`, which also keeps a copy). They can still open a pre-filled GitHub issue in this
 repository or copy their answers instead. The form's own texts
 are in `review/ui.json`, in every app language; it opens in the reviewer's browser language and has a
-language picker in its header. The answers it sends stay in English.
+language picker in its header. The answers it sends stay in English. The apps link to it under Workspace → Settings → Language (Android: Settings), with
+`?lang=<code>` when they run in a translation: the page then opens in that language and lists it first.

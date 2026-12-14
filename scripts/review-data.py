@@ -213,9 +213,9 @@ def main() -> None:
                 current, plural = app_text(catalog, key, code)
                 items.append(item("check", "App", key, current, note, plural, key))
         # Texts only the Android app has (written for it, not taken from iOS).
-        for name, current in android.get(code, {}).items():
-            if name in android_english:
-                items.append(item("check", "Android", android_english[name], current, "Only in the Android app.", False, name))
+        for string, current in android.get(code, {}).items():
+            if string in android_english:
+                items.append(item("check", "Android", android_english[string], current, "Only in the Android app.", False, string))
         languages.append({"code": code, "native": native, "name": name, "dir": direction,
                           "site": f"{SITE}{code.lower()}/" if web else SITE, "has_site": web is not None, "reviewed": REVIEWED.get(code), "items": items})
     out = ROOT / "review" / "data.json"
