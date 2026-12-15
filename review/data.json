@@ -9247,7 +9247,7 @@
    "dir": "ltr",
    "site": "https://propertyasset.space/fr/",
    "has_site": true,
-   "reviewed": null,
+   "reviewed": "2026-12-15",
    "items": [
     {
      "id": "eebb95a1a0",
@@ -9505,7 +9505,7 @@
      "where": "App",
      "key": "Every",
      "english": "Every",
-     "current": "Tous les",
+     "current": "Chaque",
      "note": "Label of the picker for how often something repeats.",
      "plural": false
     },
@@ -9655,7 +9655,7 @@
      "where": "Android",
      "key": "error_conflict",
      "english": "This was changed or deleted on another device. Reload and try again.",
-     "current": "Cet élément a été modifié ou supprimé sur un autre appareil. Rechargez et réessayez.",
+     "current": "Cet élément a été modifié ou supprimé sur un autre appareil. Veuillez actualiser et réessayer.",
      "note": "Only in the Android app.",
      "plural": false
     },
@@ -9715,7 +9715,7 @@
      "where": "Android",
      "key": "error_sample_exists",
      "english": "You already have a sample portfolio.",
-     "current": "Vous avez déjà un portefeuille d’exemple.",
+     "current": "Vous avez déjà des données d’exemple.",
      "note": "Only in the Android app.",
      "plural": false
     },
@@ -9775,7 +9775,7 @@
      "where": "Android",
      "key": "onboarding_message",
      "english": "Create a workspace for your properties, or look around a sample portfolio first.",
-     "current": "Créez un espace de travail pour vos biens, ou découvrez d’abord un portefeuille d’exemple.",
+     "current": "Créez un espace de travail pour vos biens, ou découvrez d’abord l’app avec des données d’exemple.",
      "note": "Only in the Android app.",
      "plural": false
     },
@@ -9865,7 +9865,7 @@
      "where": "Android",
      "key": "try_sample",
      "english": "Try a Sample Portfolio",
-     "current": "Essayer un portefeuille d’exemple",
+     "current": "Essayer avec des données d’exemple",
      "note": "Only in the Android app.",
      "plural": false
     },
