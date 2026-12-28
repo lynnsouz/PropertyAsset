@@ -15553,7 +15553,7 @@
    "dir": "ltr",
    "site": "https://propertyasset.space/fi/",
    "has_site": true,
-   "reviewed": null,
+   "reviewed": "2026-12-28",
    "items": [
     {
      "id": "eebb95a1a0",
@@ -15691,7 +15691,7 @@
      "where": "App",
      "key": "Every cent, in any currency",
      "english": "Every cent, in any currency",
-     "current": "Jokainen sentti, missä tahansa valuutassa",
+     "current": "Jokainen sentti, valuutasta riippumatta",
      "note": "Idiom. It should read naturally and not tie the app to one currency.",
      "plural": false
     },
@@ -15701,7 +15701,7 @@
      "where": "Website",
      "key": "hero_title",
      "english": "Every property, every owner, every cent. In one place.",
-     "current": "Jokainen kiinteistö, jokainen omistaja, jokainen sentti. Yhdessä paikassa.",
+     "current": "Jokainen kiinteistö, omistaja ja sentti. Yhdessä paikassa.",
      "note": "The website's headline: the same idiom.",
      "plural": false
     },
@@ -15721,7 +15721,7 @@
      "where": "App",
      "key": "Deleted %@ of %@ on %@ (%@)",
      "english": "Deleted %@ of %@ on %@ (%@)",
-     "current": "%@ / %@ poistettu %@ (%@)",
+     "current": "Poistettu: %@ %@, %@ (%@)",
      "note": "Activity history. The placeholders are, in order: income or expense, the amount, the date, the property.",
      "plural": false
     },
@@ -15811,7 +15811,7 @@
      "where": "App",
      "key": "Every",
      "english": "Every",
-     "current": "Joka",
+     "current": "Toistoväli",
      "note": "Label of the picker for how often something repeats.",
      "plural": false
     },
@@ -15851,7 +15851,7 @@
      "where": "Android",
      "key": "add_recurring",
      "english": "Add Recurring",
-     "current": "Lisää toistuva",
+     "current": "Lisää toistuva erä",
      "note": "Only in the Android app.",
      "plural": false
     },
@@ -15871,7 +15871,7 @@
      "where": "Android",
      "key": "by_property",
      "english": "By property",
-     "current": "Kohteittain",
+     "current": "Kiinteistöittäin",
      "note": "Only in the Android app.",
      "plural": false
     },
@@ -15901,7 +15901,7 @@
      "where": "Android",
      "key": "confirm_email_title",
      "english": "Confirm your email",
-     "current": "Vahvista sähköpostisi",
+     "current": "Vahvista sähköpostiosoitteesi",
      "note": "Only in the Android app.",
      "plural": false
     },
@@ -15941,7 +15941,7 @@
      "where": "Android",
      "key": "delete_recurring_title",
      "english": "Delete this recurring item?",
-     "current": "Poistetaanko tämä toistuva tapahtuma?",
+     "current": "Poistetaanko tämä toistuva erä?",
      "note": "Only in the Android app.",
      "plural": false
     },
@@ -15961,7 +15961,7 @@
      "where": "Android",
      "key": "error_conflict",
      "english": "This was changed or deleted on another device. Reload and try again.",
-     "current": "Tätä on muutettu tai se on poistettu toisella laitteella. Lataa uudelleen ja yritä uudestaan.",
+     "current": "Tätä on muutettu tai se on poistettu toisella laitteella. Päivitä näkymä ja yritä uudelleen.",
      "note": "Only in the Android app.",
      "plural": false
     },
@@ -15971,7 +15971,7 @@
      "where": "Android",
      "key": "error_email_not_confirmed",
      "english": "Confirm your email first: check your inbox for the code.",
-     "current": "Vahvista ensin sähköpostisi: koodi on saapuneissa viesteissäsi.",
+     "current": "Vahvista ensin sähköpostiosoitteesi: koodi on saapuneissa viesteissäsi.",
      "note": "Only in the Android app.",
      "plural": false
     },
@@ -16001,7 +16001,7 @@
      "where": "Android",
      "key": "error_not_signed_in",
      "english": "You've been signed out. Sign in again.",
-     "current": "Sinut on kirjattu ulos. Kirjaudu uudelleen sisään.",
+     "current": "Sinut on kirjattu ulos. Kirjaudu sisään uudelleen.",
      "note": "Only in the Android app.",
      "plural": false
     },
@@ -16011,7 +16011,7 @@
      "where": "Android",
      "key": "error_password_weak",
      "english": "Choose a stronger password: at least 8 characters, with an uppercase letter, a lowercase letter and a number.",
-     "current": "Valitse vahvempi salasana: vähintään 8 merkkiä, joissa on iso kirjain, pieni kirjain ja numero.",
+     "current": "Valitse vahvempi salasana: vähintään 8 merkkiä, mukaan lukien iso kirjain, pieni kirjain ja numero.",
      "note": "Only in the Android app.",
      "plural": false
     },
@@ -16051,7 +16051,7 @@
      "where": "Android",
      "key": "no_properties",
      "english": "No properties yet. Add your first one with the + button.",
-     "current": "Ei vielä kohteita. Lisää ensimmäinen +-painikkeella.",
+     "current": "Ei vielä kiinteistöjä. Lisää ensimmäinen +-painikkeella.",
      "note": "Only in the Android app.",
      "plural": false
     },
@@ -16061,7 +16061,7 @@
      "where": "Android",
      "key": "no_recurring",
      "english": "Nothing recurring yet. Add rent, mortgage payments or fees that repeat.",
-     "current": "Ei vielä toistuvia. Lisää vuokrat, lainanlyhennykset tai toistuvat maksut.",
+     "current": "Ei vielä toistuvia eriä. Lisää toistuvat vuokrat, lainanlyhennykset tai maksut.",
      "note": "Only in the Android app.",
      "plural": false
     },
@@ -16081,7 +16081,7 @@
      "where": "Android",
      "key": "onboarding_message",
      "english": "Create a workspace for your properties, or look around a sample portfolio first.",
-     "current": "Luo kohteillesi työtila tai tutustu ensin esimerkkisalkkuun.",
+     "current": "Luo kiinteistöillesi työtila tai tutustu ensin esimerkkisalkkuun.",
      "note": "Only in the Android app.",
      "plural": false
     },
@@ -16371,7 +16371,7 @@
      "where": "Android",
      "key": "export_statement",
      "english": "Export statement",
-     "current": "Vie tiliote",
+     "current": "Vie kiinteistön raportti",
      "note": "Only in the Android app.",
      "plural": false
     },
@@ -16451,7 +16451,7 @@
      "where": "Android",
      "key": "tax_settings_not_shared",
      "english": "Couldn't save the tax form for everyone in this workspace.",
-     "current": "Verolomaketta ei voitu tallentaa kaikille tämän työtilan jäsenille.",
+     "current": "Verolomaketta ei voitu tallentaa kaikille tässä työtilassa.",
      "note": "Only in the Android app.",
      "plural": false
     },
@@ -16471,7 +16471,7 @@
      "where": "Android",
      "key": "tax_option_receipts",
      "english": "Mark expenses without a receipt",
-     "current": "Merkitse menot, joilla ei ole kuittia",
+     "current": "Merkitse kuitittomat menot",
      "note": "Only in the Android app.",
      "plural": false
     },
@@ -16501,7 +16501,7 @@
      "where": "Android",
      "key": "app_lock_offer_message",
      "english": "Your properties and finances stay private even if someone else picks up your phone. You can change this anytime in Settings → App Lock.",
-     "current": "Kiinteistösi ja taloutesi pysyvät yksityisinä, vaikka joku muu ottaisi puhelimesi. Voit muuttaa tätä milloin tahansa kohdassa Asetukset → Apin lukitus.",
+     "current": "Kiinteistösi ja taloustietosi pysyvät yksityisinä, vaikka joku muu saisi puhelimesi käsiinsä. Voit muuttaa tätä milloin tahansa kohdassa Asetukset → Sovelluksen lukitus.",
      "note": "Only in the Android app.",
      "plural": false
     },
@@ -16511,7 +16511,7 @@
      "where": "Android",
      "key": "app_lock_unavailable",
      "english": "Set a screen lock for this device in Settings to use App Lock.",
-     "current": "Aseta laitteelle näytön lukitus Asetuksissa, jotta voit käyttää apin lukitusta.",
+     "current": "Aseta laitteelle näytön lukitus asetuksissa, jotta voit käyttää sovelluksen lukitusta.",
      "note": "Only in the Android app.",
      "plural": false
     },
